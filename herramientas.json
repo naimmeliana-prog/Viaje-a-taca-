@@ -2913,7 +2913,7 @@
     "tipo": "Optimización de modelos",
     "precio": "Pago",
     "descripcion": "Acelera la inferencia de modelos LLM en servidores.",
-    "web": "https://openai.com/jalapeno",
+    "web": "",
     "funciones": [
       "Eficiencia",
       "Precisión"
@@ -2929,7 +2929,8 @@
     "fecha_agregado": "2026-06-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "limite_gratis": "Sin plan gratuito"
+    "limite_gratis": "Sin plan gratuito",
+    "intentos_web": 1
   },
   {
     "nombre": "Graphify",
@@ -22372,7 +22373,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 7
+    "intentos_web": 8
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22380,7 +22381,7 @@
     "tipo": "Ciberseguridad",
     "precio": "Pago",
     "descripcion": "Modelo de IA que identifica vulnerabilidades de software, genera exploits y sugiere parches de seguridad.",
-    "web": "https://openai.com/gpt-6-cyber",
+    "web": "",
     "funciones": [
       "Detección de vulnerabilidades",
       "Generación de exploits",
@@ -22402,7 +22403,8 @@
     "pago": true,
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "ERNIE 5.5 Flash Base",
@@ -22701,14 +22703,14 @@
     ],
     "etica": "Al ser una herramienta gratuita basada en navegador, puede recopilar datos de uso y comportamiento para mejorar el servicio. Los diseños compartidos públicamente podrían ser reutilizados por otros usuarios sin atribución.",
     "limite_gratis": "El acceso gratuito incluye todas las funciones básicas de construcción y exportación, con almacenamiento limitado en la nube.",
-    "web": "https://www.producthunt.com/products/snaptiles",
+    "web": "https://www.snaptilespuzzle.com/en/home.html",
     "id": "snaptiles-b1122b",
     "gratis": true,
     "pago": false,
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 8
+    "intentos_web": 9
   },
   {
     "nombre": "Seamcult",
@@ -22770,7 +22772,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 8
+    "intentos_web": 9
   },
   {
     "nombre": "Quest",
@@ -23727,7 +23729,7 @@
     "fecha_agregado": "2026-11-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "Pixel Office",
@@ -23766,7 +23768,7 @@
     "tipo": "Chatbot / Asistente",
     "precio": "Freemium",
     "descripcion": "Modelo de voz conversacional en tiempo real para llamadas telefónicas ruidosas y de alto riesgo, disponible en fase preliminar empresarial.",
-    "web": "",
+    "web": "https://www.tofuhq.com/",
     "funciones": [
       "Reconocimiento de voz en entornos ruidosos",
       "Respuesta conversacional instantánea",
@@ -23789,7 +23791,7 @@
     "fecha_agregado": "2026-11-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Rakazo",
@@ -23921,7 +23923,7 @@
     "tipo": "Generación de UI",
     "precio": "Gratuito",
     "descripcion": "Colección de más de 50 comportamientos de UI accesibles para React, Vue y Svelte que los agentes de codificación pueden componer para crear interfaces funcionales.",
-    "web": "",
+    "web": "https://vercel.com/ai-sdk",
     "funciones": [
       "Componentes UI reutilizables",
       "Accesibilidad incorporada",
@@ -23944,7 +23946,7 @@
     "fecha_agregado": "2026-11-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "LongCat-2.5",
@@ -24243,7 +24245,7 @@
     "fecha_agregado": "2026-11-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "CodeDesign v3",
@@ -24371,7 +24373,7 @@
     "tipo": "Modelo de Lenguaje (LLM) / Código abierto",
     "precio": "Gratuito",
     "descripcion": "Modelo de 27B parámetros optimizado mediante técnicas avanzadas de post-entrenamiento (DPO/RLHF) para lograr alto rendimiento en razonamiento y código sin requerir pre-entrenamiento masivo desde cero.",
-    "web": "https://huggingface.co/DaisyRose-27B",
+    "web": "",
     "funciones": [
       "Generación de texto y código de alta calidad",
       "Razonamiento complejo y seguimiento de instrucciones",
@@ -24393,7 +24395,8 @@
     "pago": false,
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "MyMems",
@@ -24484,7 +24487,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Tecla",
@@ -24546,7 +24549,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Teaflask",
@@ -24573,6 +24576,278 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-20",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Glassmail",
+    "compania": "Glassmail",
+    "tipo": "Productividad / Correo electrónico",
+    "precio": "Freemium",
+    "descripcion": "Aplicación de correo para Mac que integra inteligencia artificial procesada localmente para gestionar la bandeja de entrada sin enviar datos a la nube.",
+    "web": "https://glassmail.app",
+    "funciones": [
+      "Prioriza y organiza correos automáticamente",
+      "Resume mensajes y conversaciones",
+      "Ayuda a redactar respuestas",
+      "Busca correos con procesamiento local",
+      "Filtra ruido y notificaciones innecesarias"
+    ],
+    "caracteristicas": [
+      "Procesamiento de IA en local",
+      "Enfoque en privacidad",
+      "Integración con macOS",
+      "Sin envío de datos a la nube",
+      "Interfaz de correo simplificada"
+    ],
+    "etica": "El procesamiento local reduce la exposición de datos personales, aunque pueden existir sesgos en las priorizaciones y recomendaciones de la IA.",
+    "limite_gratis": "El plan gratuito suele incluir funciones básicas de organización y un límite de cuentas o de acciones de IA.",
+    "id": "glassmail-ce6d88",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "AlterContacts",
+    "compania": "AlterContacts",
+    "tipo": "Agentes IA / CRM",
+    "precio": "Freemium",
+    "descripcion": "Asistente de IA para gestión de relaciones con clientes que anticipa acciones y gestiona interacciones de forma proactiva para equipos comerciales.",
+    "web": "https://altercontacts.com",
+    "funciones": [
+      "Anticipa acciones comerciales",
+      "Automatiza seguimientos",
+      "Prioriza contactos y oportunidades",
+      "Genera resúmenes de interacciones",
+      "Sugiere próximos pasos"
+    ],
+    "caracteristicas": [
+      "Gestión proactiva de relaciones",
+      "Integración con CRM",
+      "Automatización de interacciones",
+      "Analítica de clientes"
+    ],
+    "etica": "El uso de datos de clientes exige consentimiento, minimización y control de sesgos en la priorización de contactos.",
+    "limite_gratis": "El plan gratuito suele limitar el número de contactos, usuarios o automatizaciones disponibles.",
+    "id": "altercontacts-5b92db",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Shipyard",
+    "compania": "Shipyard",
+    "tipo": "Agentes IA / Automatización",
+    "precio": "Freemium",
+    "descripcion": "Herramienta que utiliza el protocolo MCP para conectar modelos de IA como Claude, Cursor y Codex y automatizar integraciones entre servicios.",
+    "web": "https://shipyard.com",
+    "funciones": [
+      "Conecta modelos de IA mediante MCP",
+      "Automatiza integraciones entre servicios",
+      "Crea flujos de trabajo reutilizables",
+      "Orquesta agentes y herramientas",
+      "Monitoriza ejecuciones y conexiones"
+    ],
+    "caracteristicas": [
+      "Compatible con MCP",
+      "Soporte multi-modelo",
+      "Automatización de integraciones",
+      "Diseño para desarrolladores"
+    ],
+    "etica": "La conexión entre modelos y servicios requiere proteger credenciales, datos y permisos para evitar accesos indebidos o flujos opacos.",
+    "limite_gratis": "El plan gratuito suele ofrecer un número limitado de conexiones, ejecuciones o integraciones.",
+    "id": "shipyard-2b6a02",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Bison-1",
+    "compania": "Baseten",
+    "tipo": "Modelo de IA / Toma de decisiones",
+    "precio": "Gratuito",
+    "descripcion": "Modelo de decisión de código abierto basado en Gemma 4, orientado a tareas de toma de decisiones en aplicaciones de IA.",
+    "web": "https://baseten.co",
+    "funciones": [
+      "Evalúa opciones y recomienda decisiones",
+      "Se integra en aplicaciones mediante API",
+      "Permite despliegue local con pesos abiertos",
+      "Facilita ajuste fino para dominios específicos",
+      "Puntúa escenarios complejos"
+    ],
+    "caracteristicas": [
+      "Código abierto",
+      "Basado en Gemma 4",
+      "76 en AA Decision Index v2.1",
+      "Enfocado en toma de decisiones",
+      "Compatible con despliegues propios"
+    ],
+    "etica": "Al ser abierto, favorece la transparencia, pero las decisiones automatizadas pueden heredar sesgos y requieren supervisión humana.",
+    "limite_gratis": "El modelo puede descargarse y usarse sin coste de licencia, aunque el alojamiento o soporte empresarial puede tener coste.",
+    "id": "bison-1-cecdee",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Groundhog-1",
+    "compania": "Baseten",
+    "tipo": "Modelo de IA / Toma de decisiones",
+    "precio": "Gratuito",
+    "descripcion": "Modelo de decisión de código abierto basado en Gemma 4, lanzado por Baseten y complementario a Bison-1 para tareas de decisión.",
+    "web": "https://baseten.co",
+    "funciones": [
+      "Apoya decisiones en aplicaciones de IA",
+      "Evalúa alternativas y riesgos",
+      "Se integra mediante API o despliegue local",
+      "Permite personalización con datos propios",
+      "Complementa flujos basados en Bison-1"
+    ],
+    "caracteristicas": [
+      "Código abierto",
+      "Basado en Gemma 4",
+      "Lanzado por Baseten",
+      "Orientado a decisiones",
+      "Complementario a Bison-1"
+    ],
+    "etica": "La apertura facilita auditoría, pero el uso responsable exige mitigar sesgos y mantener supervisión en decisiones críticas.",
+    "limite_gratis": "Al ser un modelo abierto, su descarga es gratuita; el uso productivo puede requerir infraestructura o soporte.",
+    "id": "groundhog-1-7e6c2d",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Stitch Loop",
+    "descripcion": "Agente de IA de Google que detecta incidencias, envía correcciones y supervisa métricas para mantener la fiabilidad del software.",
+    "compania": "Google",
+    "tipo": "Agentes IA / Desarrollo de software",
+    "precio": "Pago",
+    "funciones": [
+      "Detecta problemas en producción",
+      "Genera y envía correcciones",
+      "Monitoriza métricas clave",
+      "Automatiza despliegues o fixes",
+      "Observa resultados tras cada cambio"
+    ],
+    "caracteristicas": [
+      "Agente autónomo",
+      "Orientado a fiabilidad",
+      "Integración con métricas",
+      "Automatización de correcciones",
+      "Ecosistema Google"
+    ],
+    "etica": "La automatización de cambios en producción requiere trazabilidad, control humano y protección de datos operativos para evitar impactos no deseados.",
+    "limite_gratis": "Sin plan gratuito",
+    "web": "https://stitch.withgoogle.com/home",
+    "id": "stitch-loop-a48976",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "AI Context Flow MCP",
+    "descripcion": "Sistema de memoria y contexto controlado que se sincroniza con agentes, herramientas y equipos para mantener información compartida.",
+    "compania": "AI Context Flow",
+    "tipo": "Agentes IA / Memoria y contexto",
+    "precio": "Freemium",
+    "funciones": [
+      "Almacena contexto reutilizable",
+      "Sincroniza memoria entre agentes",
+      "Controla permisos de acceso",
+      "Conecta herramientas mediante MCP",
+      "Facilita colaboración entre equipos"
+    ],
+    "caracteristicas": [
+      "Memoria centralizada",
+      "Sincronización multiagente",
+      "Control de acceso",
+      "Compatible con MCP",
+      "Pensado para equipos"
+    ],
+    "etica": "La memoria compartida debe contar con consentimiento, control de acceso y políticas claras para evitar fugas de información o sesgos acumulados.",
+    "limite_gratis": "El plan gratuito suele limitar la cantidad de memoria, agentes o integraciones sincronizadas.",
+    "web": "https://www.producthunt.com/products/ai-context-flow",
+    "id": "ai-context-flow-mcp-2a1e47",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "SuperMailbox",
+    "descripcion": "Bandeja de entrada unificada que reúne correos de distintas cuentas y los prepara para ser gestionados con inteligencia artificial.",
+    "compania": "SuperMailbox",
+    "tipo": "Productividad / Correo electrónico",
+    "precio": "Freemium",
+    "funciones": [
+      "Unifica varias cuentas de correo",
+      "Resume mensajes importantes",
+      "Ayuda a redactar respuestas",
+      "Busca correos de forma inteligente",
+      "Prioriza la bandeja de entrada"
+    ],
+    "caracteristicas": [
+      "Inbox unificado",
+      "Preparado para IA",
+      "Gestión multi-cuenta",
+      "Búsqueda avanzada",
+      "Interfaz simplificada"
+    ],
+    "etica": "La centralización del correo aumenta la responsabilidad sobre la privacidad; el proveedor debe proteger los mensajes y evitar usos indebidos.",
+    "limite_gratis": "El plan gratuito suele permitir una o pocas cuentas y limitar funciones avanzadas de IA.",
+    "web": "https://www.producthunt.com/products/supermailbox",
+    "id": "supermailbox-624d6d",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Exa Websets V2",
+    "descripcion": "Permite construir conjuntos de datos personalizados a partir de la web en vivo, con mayor velocidad para alimentar aplicaciones de IA.",
+    "compania": "Exa",
+    "tipo": "Datos / Investigación para IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Crea datasets desde la web",
+      "Actualiza datos en tiempo casi real",
+      "Filtra fuentes por criterios",
+      "Exporta resultados para IA",
+      "Automatiza recopilación de información"
+    ],
+    "caracteristicas": [
+      "Datos de web en vivo",
+      "Construcción de datasets",
+      "Mayor velocidad",
+      "Personalización de fuentes",
+      "Pensado para IA"
+    ],
+    "etica": "La recopilación web debe respetar derechos de autor, términos de uso y privacidad, evitando sesgos en las fuentes seleccionadas.",
+    "limite_gratis": "El plan gratuito suele ofrecer créditos o consultas limitadas para crear y actualizar datasets.",
+    "web": "https://exa.ai/websets",
+    "id": "exa-websets-v2-e81e4c",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-22",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
