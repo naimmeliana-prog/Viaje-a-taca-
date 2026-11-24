@@ -1,54 +1,117 @@
 {
-  "actualizado": "2026-11-22T02:51:36Z",
+  "actualizado": "2026-11-24T06:40:33Z",
   "novedades": [
     {
-      "titulo": "Phishing escrito con IA: por qué los correos falsos ya no tienen faltas y qué señales siguen delatándolos",
-      "resumen": "ENISA y Europol alertan de que la IA pule el phishing. El remitente real, el dominio y la urgencia siguen delatándolo.La noticia Phishing escrito con IA: por qué los correos falsos ya no tienen faltas y qué señales sigue",
-      "enlace": "https://wwwhatsnew.com/2026/11/22/phishing-escrito-con-ia-senales-detectar/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-21T23:00:00Z"
+      "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto",
+      "resumen": "El uso de inteligencia artificial en el trabajo puede entrar en conflicto con las reglas de la empresa. En el caso de un programador informático, ha supuesto, junto con otros incumplimientos, un despido disciplinario (se",
+      "enlace": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores",
+      "medio": "Genbeta",
+      "fecha": "2026-11-23T16:00:49Z"
     },
     {
-      "titulo": "Gemini ya deja importar tu historial de otras apps de IA para no empezar de cero",
-      "resumen": "Gemini ya permite importar tu contexto, preferencias e historial de chats desde otras apps de IA con un resumen y un ZIP. Google no detalla la privacidad.La noticia Gemini ya deja importar tu historial de otras apps de I",
-      "enlace": "https://wwwhatsnew.com/2026/11/21/gemini-importar-historial-conversaciones-otras-apps-ia/",
+      "titulo": "Los grandes bancos de EE. UU. empiezan a bloquear a los agentes de IA que acceden a tus cuentas",
+      "resumen": "Cinco grandes bancos de EE. UU., entre ellos JPMorgan, Citi y Bank of America, bloquean a los agentes de IA de terceros por miedo a que muevan dinero.La noticia Los grandes bancos de EE. UU. empiezan a bloquear a los age",
+      "enlace": "https://wwwhatsnew.com/2026/11/23/bancos-eeuu-bloquean-agentes-ia-cuentas-clientes/",
       "medio": "WWWhat's new",
-      "fecha": "2026-11-21T13:00:00Z"
+      "fecha": "2026-11-23T14:00:00Z"
     },
     {
-      "titulo": "Sin cabeza y con 500 millones más: el robot de Genesis AI con el que Europa quiere dar un puñetazo en la robótica",
+      "titulo": "Qué es Artex, la IA principal sospechosa del ciberataque a la Comisión Europea que tiene en alerta al FBI",
+      "resumen": "Con el avance de la IA generativa, son cada vez más los usuarios, empresas e instituciones que utilizan herramientas basadas en esta tecnología en sus procesos cotidianos. Sus virtudes también han destacado especialmente",
+      "enlace": "https://www.xataka.com/seguridad/que-artex-herramienta-ia-que-busca-fallos-seguridad-sola-que-preocupa-a-empresas-gobiernos",
+      "medio": "Xataka",
+      "fecha": "2026-11-23T13:27:00Z"
+    },
+    {
+      "titulo": "Un anuncio inmobiliario usa IA para convertir una cabaña en ruinas en una casa idílica",
+      "resumen": "Un anuncio en Zillow usó imágenes de IA para mostrar una casa idílica que en realidad era una cabaña en ruinas con un boquete en la pared.La noticia Un anuncio inmobiliario usa IA para convertir una cabaña en ruinas en u",
+      "enlace": "https://wwwhatsnew.com/2026/11/23/anuncio-inmobiliario-ia-cabana-ruinas-casa-idilica/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-23T13:00:00Z"
+    },
+    {
+      "titulo": "Le he pedido a Instinct que vigile el precio de un móvil hasta Black Friday. Si baja 200 euros, lo compra él",
+      "resumen": "Se acerca uno de los días más importantes para todos los que buscamos las mejores gangas en tecnología: el Black Friday. Yo no tenía pensado comprar nada esta semana, aunque sí hay un móvil al que le tengo echado el ojo:",
+      "enlace": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-instinct-que-vigile-precio-movil-black-friday-baja-200-euros-compra",
+      "medio": "Xataka",
+      "fecha": "2026-11-23T12:30:00Z"
+    },
+    {
+      "titulo": "OpenAI le ha puesto un número a la inteligencia de sus modelos. Y quiere que toda la industria pacte dónde parar",
+      "resumen": "La competencia por desarrollar nuevos modelos de IA es cada vez más encarnizada, no en vano vemos lanzamientos importantes casi cada semana. Gemini 4 con sus diferentes versiones, Anthropic y su Fable 5.2... Y OpenAI no ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/openai-le-ha-puesto-numero-a-inteligencia-sus-modelos-quiere-que-toda-industria-pacte-donde-parar",
+      "medio": "Xataka",
+      "fecha": "2026-11-23T12:07:19Z"
+    },
+    {
+      "titulo": "\"Apple no está hecha para la IA\". Mark Gurman avisa de que corren el riesgo de perder la guerra",
+      "resumen": "Desde 2024 Apple corre detrás de la inteligencia artificial. Apple Intelligence llegó con cierto retraso respecto a la competencia y la nueva Siri AI mejora mucho a la anterior, pero sigue estando por detrás del resto de",
+      "enlace": "https://www.applesfera.com/servicios-apple/apple-no-esta-hecha-para-ia-mark-gurman-avisa-que-corren-riesgo-perder-guerra",
+      "medio": "Applesfera",
+      "fecha": "2026-11-23T10:00:52Z"
+    },
+    {
+      "titulo": "Google termina de lanzar Gemini 4 con Neon: el nuevo modelo que cubre el vacío entre potencia y velocidad",
+      "resumen": "Durante los últimos meses, el desarrollo de inteligencia artificial generativa ha estado marcado por una dicotomía incómoda para empresas y desarrolladores. Por un lado, existían modelos de gran tamaño capaces de resolve",
+      "enlace": "https://blogthinkbig.com/gemini-4-neon-nuevo-modelo-ia-google",
+      "medio": "Think Big",
+      "fecha": "2026-11-23T09:37:00Z"
+    },
+    {
+      "titulo": "Signal limita las capturas de pantalla en el móvil para frenar la vigilancia de la IA",
+      "resumen": "Signal restringe las capturas de pantalla en Android e iOS para frenar a los agentes de IA que escanean la pantalla. La medida se puede desactivar.La noticia Signal limita las capturas de pantalla en el móvil para frenar",
+      "enlace": "https://wwwhatsnew.com/2026/11/23/signal-limita-capturas-pantalla-movil-vigilancia-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-23T03:00:00Z"
+    },
+    {
+      "titulo": "Conectan quince cultivos de neuronas humanas en una «colmena» que, según sus creadores, supera a una IA en una tarea",
+      "resumen": "Cortical Labs conecta quince cultivos de neuronas humanas en un sistema que, según un preprint sin revisar, superó a una IA clásica en una tarea.La noticia Conectan quince cultivos de neuronas humanas en una «colmena» qu",
+      "enlace": "https://wwwhatsnew.com/2026/11/23/cortical-labs-hive-quince-cultivos-neuronas-supera-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-23T01:00:00Z"
+    },
+    {
+      "titulo": "Etsy aclara que no entrenará una IA capaz de copiar a sus vendedores tras la fuga de artesanos",
+      "resumen": "Etsy aclara que no usará el contenido de sus vendedores para entrenar una IA que copie su trabajo, tras la fuga de artesanos por una cláusula nueva.La noticia Etsy aclara que no entrenará una IA capaz de copiar a sus ven",
+      "enlace": "https://wwwhatsnew.com/2026/11/22/etsy-aclara-no-entrenar-ia-copiar-vendedores/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-22T21:00:00Z"
+    },
+    {
+      "titulo": "España aprueba un decreto para acelerar la IA y los chips y reducir su dependencia tecnológica",
+      "resumen": "España aprueba un decreto para acelerar la IA, los chips y la cuántica, con hasta 20 centros de interés nacional. El texto no incluye dinero nuevo.La noticia España aprueba un decreto para acelerar la IA y los chips y re",
+      "enlace": "https://wwwhatsnew.com/2026/11/22/espana-decreto-acelerar-ia-chips-centros-interes-nacional/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-22T19:00:00Z"
+    },
+    {
+      "titulo": "Google multiplica sus modelos de Gemini y deja a los programadores sin saber cuál elegir",
+      "resumen": "Seguirle la pista a los modelos de IA, sus diferentes versiones y las compañías que están detrás es prácticamente imposible. Salimos a LLM casi semanal. No solo eso, después viene Google y renueva por completo su catálog",
+      "enlace": "https://www.xataka.com/robotica-e-ia/google-ha-convertido-gemini-tabla-periodica-problema-que-ahora-hay-dos-modelos-programacion-ninguna-pista-cual-elegir",
+      "medio": "Xataka",
+      "fecha": "2026-11-22T13:00:00Z"
+    },
+    {
+      "titulo": "'GTA VI' nos asoma a una realidad: es quizá el último gran videojuego de la historia desarrollado prácticamente sin IA",
+      "resumen": "GTA VI, el nuevo mastodóntico título de Rockstar Games, ya está disponible para PS5 y Xbox Series X|S en tiendas, y llega para convertirse en la producción más cara y ambiciosa que la industria haya visto jamás. También ",
+      "enlace": "https://www.xataka.com/videojuegos/gta-vi-ultimo-gran-juego-desarrollado-usar-ia",
+      "medio": "Xataka",
+      "fecha": "2026-11-22T12:30:00Z"
+    },
+    {
+      "titulo": "Un matemático de Anthropic afirma haber demostrado la hipótesis de Riemann con ayuda de Claude",
+      "resumen": "Un matemático de Anthropic afirma haber demostrado la hipótesis de Riemann con ayuda de Claude. Lean la da por válida; falta la explicación humana.La noticia Un matemático de Anthropic afirma haber demostrado la hipótesi",
+      "enlace": "https://wwwhatsnew.com/2026/11/22/anthropic-matematico-afirma-demostrar-hipotesis-riemann-claude/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-22T11:00:00Z"
+    },
+    {
+      "titulo": "Europa apuesta 500 millones por este robot sin cabeza para competir en robótica",
       "resumen": "No es la primera vez que hablamos de Genesis AI, la startup de robótica creada en 2024 por Zhou Xian y Théophile Gervet, pero el pasado martes 17 de noviembre dio un paso de gigante cerrando una ronda de financiación de ",
       "enlace": "https://www.xataka.com/robotica-e-ia/cabeza-500-millones-robot-genesis-ai-que-europa-quiere-dar-punetazo-robotica",
       "medio": "Xataka",
-      "fecha": "2026-11-21T11:00:25Z"
-    },
-    {
-      "titulo": "ChatGPT lleva sus espacios colaborativos a los usuarios Plus, antes reservados a los planes caros",
-      "resumen": "OpenAI abre los Espacios colaborativos de ChatGPT a los usuarios Plus (20 $/mes), antes solo en los planes caros. Aún no permiten usar los Dots dentro.La noticia ChatGPT lleva sus espacios colaborativos a los usuarios Pl",
-      "enlace": "https://wwwhatsnew.com/2026/11/21/chatgpt-espacios-colaborativos-plus-openai/",
-      "medio": "WWWhat's new",
       "fecha": "2026-11-21T11:00:00Z"
-    },
-    {
-      "titulo": "OpenAI empieza a abrir sus agentes autónomos Dots a los usuarios de ChatGPT Plus",
-      "resumen": "OpenAI prueba sus agentes autónomos Dots con parte de los usuarios de ChatGPT Plus (20 $/mes) y los abre a Business Standard en EE. UU. No llegan a Europa.La noticia OpenAI empieza a abrir sus agentes autónomos Dots a lo",
-      "enlace": "https://wwwhatsnew.com/2026/11/21/openai-dots-agentes-autonomos-chatgpt-plus-prueba/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-21T01:00:00Z"
-    },
-    {
-      "titulo": "Un estudio pone a los grandes modelos de IA a elegir objetivos militares y casi todos acaban marcando civiles, ambulancias y soldados rendidos",
-      "resumen": "Un estudio de Vals puso a los grandes modelos de IA a elegir objetivos militares y casi todos marcaron civiles, ambulancias y soldados rendidos.La noticia Un estudio pone a los grandes modelos de IA a elegir objetivos mi",
-      "enlace": "https://wwwhatsnew.com/2026/11/20/estudio-ia-objetivos-militares-civiles-ambulancias-videojuego/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-20T15:00:00Z"
-    },
-    {
-      "titulo": "Google contrata a Blue Origin para lanzar sus primeros satélites de IA de gran capacidad en 2029",
-      "resumen": "Google contrata a Blue Origin para lanzar en 2029, con el New Glenn, sus primeros satélites de IA con chips TPU del Proyecto Suncatcher.La noticia Google contrata a Blue Origin para lanzar sus primeros satélites de IA de",
-      "enlace": "https://wwwhatsnew.com/2026/11/20/google-blue-origin-suncatcher-satelites-ia-2029/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-20T13:00:00Z"
     },
     {
       "titulo": "El CAIO busca ganar peso en las decisiones de inversión en torno a la IA",
@@ -70,27 +133,6 @@
       "enlace": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-ia-podria-comprimir-siglo-progreso-medico-decada",
       "medio": "Xataka",
       "fecha": "2026-11-20T10:09:45Z"
-    },
-    {
-      "titulo": "Canva permitirá apagar casi todas sus funciones de IA generativa, y hasta reducir cuánta aparece en tu biblioteca",
-      "resumen": "Canva permitirá desactivar casi toda su IA generativa con un interruptor y reducir cuánta aparece en tu biblioteca. El borrado de fondos sigue activo.La noticia Canva permitirá apagar casi todas sus funciones de IA gener",
-      "enlace": "https://wwwhatsnew.com/2026/11/20/canva-desactivar-funciones-ia-generativa-interruptor/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-20T09:00:00Z"
-    },
-    {
-      "titulo": "Copilot en Windows 11 ya diagnostica qué le pasa a tu PC, pero deja que lo arregles tú",
-      "resumen": "Copilot en Windows 11 ya diagnostica problemas del PC y explica sus causas en unos 30 segundos, pero no los repara: te deja a ti los pasos de la solución.La noticia Copilot en Windows 11 ya diagnostica qué le pasa a tu P",
-      "enlace": "https://wwwhatsnew.com/2026/11/20/copilot-windows-11-diagnostica-problemas-pc-no-repara/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-20T07:00:00Z"
-    },
-    {
-      "titulo": "Anthropic debuta en el Nasdaq con la mayor salida a bolsa de la historia, y una paradoja de fondo",
-      "resumen": "Anthropic, creadora de Claude, debuta en el Nasdaq (ANT) con la mayor salida a bolsa de la historia: 83 $/acción y valoración de entre 1,5 y 2 billones.La noticia Anthropic debuta en el Nasdaq con la mayor salida a bolsa",
-      "enlace": "https://wwwhatsnew.com/2026/11/20/anthropic-ipo-nasdaq-mayor-salida-bolsa-historia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-20T03:00:00Z"
     },
     {
       "titulo": "El negocio circular de Anthropic: Amazon y Google son accionistas, proveedores y canal de venta a la vez",
@@ -135,20 +177,6 @@
       "fecha": "2026-11-18T10:19:14Z"
     },
     {
-      "titulo": "Pusieron a unos agentes de IA a jugar al Minecraft y crearon algo para lo que no estaban diseñadas: la burocracia",
-      "resumen": "La psicología del juego estudia cómo el acto de jugar influye en el desarrollo cognitivo, emocional, social y neurológico del ser humano. Por eso, el juego es uno de los entornos preferidos por los investigadores de IA p",
-      "enlace": "https://www.xataka.com/robotica-e-ia/pusieron-a-unos-agentes-ia-a-jugar-al-minecraft-crearon-algo-no-estaban-disenadas-burocracia",
-      "medio": "Xataka",
-      "fecha": "2026-11-17T17:01:22Z"
-    },
-    {
-      "titulo": "He convertido una presentación en una web con Gemini Notebook. Solo tuve que pedírselo",
-      "resumen": "Los cuadernos de Gemini son una de las mejores funciones de la IA si necesitas trabajar sobre tus propios documentos. He usado Gemini Notebook (el antiguo NotebookLM, que Google rebautizó en julio) para documentos de est",
-      "enlace": "https://www.xataka.com/robotica-e-ia/he-convertido-presentacion-web-gemini-notebook-solo-tuve-que-pedirselo",
-      "medio": "Xataka",
-      "fecha": "2026-11-17T16:45:24Z"
-    },
-    {
       "titulo": "Gonzalo (29 años), instalador de placas solares y empresario: \"Una instalación básica de 6 paneles cuesta unos 4.000 €\"",
       "resumen": "Aunque instalar placas solares en tu casa parece una inversión difícil de asumir, sobre todo si nunca has pedido un presupuesto y no sabes cuánto tendrás que gastar, lo cierto es que el precio de una instalación básica e",
       "enlace": "https://www.genbeta.com/actualidad/gonzalo-29-anos-instalador-placas-solares-empresario-instalacion-basica-6-paneles-cuesta-unos-4-000-eur",
@@ -163,25 +191,11 @@
       "fecha": "2026-11-17T16:00:00Z"
     },
     {
-      "titulo": "Nvidia es el Super Glue de la industria de la IA. Sin Huang al frente, temen que sea pegamento de barra",
-      "resumen": "Nvidia no sólo vende los chips con los que se entrena la IA. Estos últimos años, y gracias a un muy buen ojo por parte de su&nbsp;exCEO Jensen Huang para adelantarse al futuro, la compañía ha avalado, comprado capacidad ",
-      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-super-glue-industria-ia-huang-al-frente-temen-que-sea-pegamento-barra",
-      "medio": "Xataka",
-      "fecha": "2026-11-17T15:31:21Z"
-    },
-    {
       "titulo": "Los robots humanoides de Xiaomi trabajan un turno completo de ocho horas en su fábrica de coches eléctricos",
       "resumen": "Xiaomi ha publicado un vídeo en X en el que dos de sus robots humanoides cubren un turno de ocho horas en su fábrica de coches eléctricos, clasificando los embellecedores laterales de la consola central. Según la compañí",
       "enlace": "https://www.genbeta.com/actualidad/robots-humanoides-xiaomi-trabajan-turno-completo-ocho-horas-su-fabrica-coches-electricos",
       "medio": "Genbeta",
       "fecha": "2026-11-17T13:01:27Z"
-    },
-    {
-      "titulo": "Alguien ha creado un modelo de IA que cabe en un disquete y funciona en un 486 con MS-DOS. Lo ha programado otra IA",
-      "resumen": "Lo de ejecutar modelos de lenguaje en local es una cosa; hacerlo en un hardware antiquísimo es otra completamente distinta y muchos aficionados lo han convertido prácticamente en un deporte. Un usuario de Reddit compartí",
-      "enlace": "https://www.xataka.com/robotica-e-ia/alguien-ha-creado-modelo-ia-que-disquete-funciona-486-ms-dos-ha-programado-otra-ia",
-      "medio": "Xataka",
-      "fecha": "2026-11-17T13:01:26Z"
     },
     {
       "titulo": "Redes neuronales artificiales: el motor de la inteligencia artificial",
@@ -191,28 +205,21 @@
       "fecha": "2026-11-17T11:51:47Z"
     },
     {
-      "titulo": "Google tiene una idea para que programar con IA gaste menos: que el modelo caro solo piense y el barato haga el trabajo",
-      "resumen": "Las herramientas de programación tienen un selector de modelos para elegir uno u otro según la tarea. ¿Un programa sencillo? Suele servir con lo más básico. Que, de rebote, es también lo más rápido y económico. ¿Quieres ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/google-tiene-idea-programar-ia-gaste-que-modelo-caro-solo-piense-barato-haga-trabajo",
-      "medio": "Xataka",
-      "fecha": "2026-11-17T08:01:25Z"
-    },
-    {
       "titulo": "MC MUTUAL incorpora una plataforma IA para definir su modelo de gobernanza",
       "resumen": "La mutua colaboradora con la Seguridad Social desarrolla, con el apoyo de la consultora tecnológica SEIDOR, una plataforma basada en Azure AI de Microsoft L'articolo MC MUTUAL incorpora una plataforma IA para definir su ",
       "enlace": "https://www.computing.es/inteligencia-artificial/mc-mutual-incorpora-una-plataforma-ia-para-definir-su-modelo-de-gobernanza/",
       "medio": "Computing.es",
       "fecha": "2026-11-16T15:26:15Z"
-    },
-    {
-      "titulo": "Mac Studio M5 Ultra (256 GB), análisis: un mes intentando encontrar los límites de una máquina casi sin límites",
-      "resumen": "Hay una pregunta obvia cuando uno se sienta delante del ordenador más caro y potente que jamás ha probado: ¿para qué quiere nadie pagar más de 16.000 euros por un Mac Studio con 256 GB de memoria unificada? La respuesta ",
-      "enlace": "https://www.xataka.com/analisis/mac-studio-m5-ultra-256-gb-analisis-review-caracteristicas-precio-especificaciones",
-      "medio": "Xataka",
-      "fecha": "2026-11-16T12:00:00Z"
     }
   ],
   "etica": [
+    {
+      "titulo": "Signal limita las capturas de pantalla en el móvil para frenar la vigilancia de la IA",
+      "resumen": "Signal restringe las capturas de pantalla en Android e iOS para frenar a los agentes de IA que escanean la pantalla. La medida se puede desactivar.La noticia Signal limita las capturas de pantalla en el móvil para frenar",
+      "enlace": "https://wwwhatsnew.com/2026/11/23/signal-limita-capturas-pantalla-movil-vigilancia-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-23T03:00:00Z"
+    },
     {
       "titulo": "Un estudio pone a los grandes modelos de IA a elegir objetivos militares y casi todos acaban marcando civiles, ambulancias y soldados rendidos",
       "resumen": "Un estudio de Vals puso a los grandes modelos de IA a elegir objetivos militares y casi todos marcaron civiles, ambulancias y soldados rendidos.La noticia Un estudio pone a los grandes modelos de IA a elegir objetivos mi",
@@ -345,13 +352,6 @@
       "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
       "medio": "Xataka Android",
       "fecha": "2025-12-15T10:00:00Z"
-    },
-    {
-      "titulo": "Un hacker encontró riesgos en una baliza V16 muy vendida, la Help Flash IoT. Vodafone y la empresa fabricante han aclarado qué pasa",
-      "resumen": "Con el propósito de \"lograr una mejor en cuanto la seguridad vial y la reducción de accidentes\", ha nacido el dispositivo V16 que a partir del 1 de enero va a reemplazar a los tradicionales triángulos de preseñalización ",
-      "enlace": "https://www.genbeta.com/actualidad/creadores-baliza-v16-dgt-que-vodafone-vende-responden-al-escandalo-privacidad-que-experto-ha-destapado",
-      "medio": "Genbeta",
-      "fecha": "2025-12-11T12:32:00Z"
     }
   ]
 }

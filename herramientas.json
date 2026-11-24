@@ -2930,7 +2930,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Sin plan gratuito",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Graphify",
@@ -4637,7 +4637,7 @@
       "Rendimiento optimizado para navegadores"
     ],
     "etica": "Promueve el uso responsable de la IA en interfaces web, con enfoque en transparencia y control del usuario final.",
-    "web": "https://userpersona.dev/",
+    "web": "",
     "tipo": "Chatbot / Asistente",
     "compania": "WebMCP",
     "id": "persona-js-bb119b",
@@ -22373,7 +22373,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 8
+    "intentos_web": 9
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22381,7 +22381,7 @@
     "tipo": "Ciberseguridad",
     "precio": "Pago",
     "descripcion": "Modelo de IA que identifica vulnerabilidades de software, genera exploits y sugiere parches de seguridad.",
-    "web": "",
+    "web": "https://openai.com/index/gpt-4/",
     "funciones": [
       "Detección de vulnerabilidades",
       "Generación de exploits",
@@ -22404,7 +22404,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "ERNIE 5.5 Flash Base",
@@ -22772,7 +22772,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 9
+    "intentos_web": 10
   },
   {
     "nombre": "Quest",
@@ -23729,7 +23729,7 @@
     "fecha_agregado": "2026-11-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 6
   },
   {
     "nombre": "Pixel Office",
@@ -24245,7 +24245,7 @@
     "fecha_agregado": "2026-11-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "CodeDesign v3",
@@ -24396,7 +24396,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "MyMems",
@@ -24487,7 +24487,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Tecla",
@@ -24549,7 +24549,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Teaflask",
@@ -24788,7 +24788,7 @@
     "fecha_agregado": "2026-11-22",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "SuperMailbox",
@@ -24819,7 +24819,7 @@
     "fecha_agregado": "2026-11-22",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Exa Websets V2",
@@ -24848,6 +24848,220 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Gauth Personal Study Agent",
+    "compania": "Gauth",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "descripcion": "Agente de estudio impulsado por IA que identifica dónde le cuesta aprender al estudiante y personaliza la ayuda para reforzar esos puntos débiles.",
+    "web": "https://www.gauth.co",
+    "funciones": [
+      "Detección automática de dificultades de aprendizaje",
+      "Personalización del contenido de estudio",
+      "Seguimiento del progreso académico",
+      "Recomendación de ejercicios adaptados",
+      "Resolución de dudas en tiempo real"
+    ],
+    "caracteristicas": [
+      "Memoria contextual de errores del estudiante",
+      "Adaptación dinámica del nivel de dificultad",
+      "Interfaz orientada a estudiantes",
+      "Análisis de patrones de estudio",
+      "Disponible en dispositivos móviles"
+    ],
+    "etica": "El almacenamiento de datos de rendimiento estudiantil implica riesgos de privacidad si no se protegen adecuadamente; la personalización podría reforzar sesgos si los datos de entrenamiento no son diversos.",
+    "limite_gratis": "El plan gratuito permite acceder a funciones básicas de estudio, pero limita el número de consultas personalizadas y el historial avanzado.",
+    "id": "gauth-personal-study-agent-9d9a03",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Frostbite",
+    "compania": "Frostbite Labs",
+    "tipo": "Agentes IA",
+    "precio": "Pago",
+    "descripcion": "Procesador CPU diseñado mediante inteligencia artificial para ejecutar redes de interacción, llevado de concepto teórico a fabricación física.",
+    "web": "https://architectlabs.ai",
+    "funciones": [
+      "Ejecución de redes de interacción optimizadas por IA",
+      "Procesamiento de cargas de trabajo de inteligencia artificial",
+      "Aceleración de inferencia en edge computing",
+      "Gestión de memoria para modelos de IA",
+      "Comunicación de bajo latencia entre nodos"
+    ],
+    "caracteristicas": [
+      "Arquitectura generada por IA",
+      "Diseño de teoría a fabricación",
+      "Optimización de interconexiones",
+      "Alto rendimiento en redes neuronales",
+      "Eficiencia energética mejorada"
+    ],
+    "etica": "El diseño de hardware por IA puede opacar decisiones de arquitectura y concentrar poder computacional; su fabricación conlleva un impacto ambiental significativo.",
+    "limite_gratis": "Sin plan gratuito",
+    "id": "frostbite-5d1801",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Chat with Work",
+    "compania": "Chat with Work Europe",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Freemium",
+    "descripcion": "Plataforma de bots de inteligencia artificial para el mundo laboral en Europa, que facilita la comunicación y la automatización de tareas en entornos empresariales.",
+    "web": "https://www.chatwithwork.com",
+    "funciones": [
+      "Asistente conversacional para equipos",
+      "Automatización de flujos de trabajo",
+      "Integración con herramientas empresariales",
+      "Gestión de tareas y recordatorios",
+      "Respuesta a consultas internas"
+    ],
+    "caracteristicas": [
+      "Enfocado en el mercado europeo",
+      "Cumplimiento con normativa laboral y GDPR",
+      "Bots especializados por departamento",
+      "Interfaz de chat empresarial",
+      "Soporte multilingüe"
+    ],
+    "etica": "El uso de bots laborales debe respetar la privacidad de los empleados y evitar la vigilancia excesiva; los datos de conversación pueden contener información empresarial sensible.",
+    "limite_gratis": "El plan gratuito ofrece bots básicos para equipos pequeños, con límite en el número de usuarios y mensajes mensuales.",
+    "id": "chat-with-work-23d31f",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Replit Missions",
+    "descripcion": "Funcionalidad de Replit que permite establecer un presupuesto y coordinar equipos de agentes de inteligencia artificial para completar tareas de desarrollo de software.",
+    "compania": "Replit",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Asignación de presupuesto a agentes IA",
+      "Coordinación de equipos de agentes autónomos",
+      "Desarrollo de software asistido por IA",
+      "Seguimiento del progreso de misiones",
+      "Integración con el entorno Replit"
+    ],
+    "caracteristicas": [
+      "Control de costos por uso de agentes",
+      "Colaboración entre múltiples agentes IA",
+      "Entorno de desarrollo en la nube",
+      "Ejecución autónoma de tareas de código",
+      "Tablero de gestión de misiones"
+    ],
+    "etica": "La autonomía de agentes de programación puede generar código con vulnerabilidades o sesgos; el control de presupuesto evita gastos imprevistos pero requiere supervisión humana.",
+    "limite_gratis": "El plan gratuito permite usar Replit Missions con un presupuesto limitado y un número reducido de agentes simultáneos.",
+    "web": "https://www.producthunt.com/products/replit",
+    "id": "replit-missions-7081d5",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Dog Translator SuperTranslator",
+    "descripcion": "Aplicación que afirma traducir los sonidos de los perros al inglés, permitiendo simular una conversación con mascotas de forma entretenida.",
+    "compania": "SuperTranslator Labs",
+    "tipo": "Productividad",
+    "precio": "Gratuito",
+    "funciones": [
+      "Traducción de ladridos a inglés",
+      "Grabación de sonidos caninos",
+      "Reproducción de respuestas en voz de perro",
+      "Historial de traducciones",
+      "Compartir traducciones en redes sociales"
+    ],
+    "caracteristicas": [
+      "Interfaz sencilla para dueños de mascotas",
+      "Detección de audio en tiempo real",
+      "Base de datos de sonidos de perros",
+      "Modo entretenimiento",
+      "Disponible para dispositivos móviles"
+    ],
+    "etica": "Se trata de una aplicación de entretenimiento sin validez científica; puede generar expectativas falsas sobre la comunicación animal y recopilar datos de audio de los usuarios.",
+    "limite_gratis": "La versión gratuita incluye traducciones básicas con anuncios y limita el número de traducciones diarias.",
+    "web": "https://www.producthunt.com/products/dog-translator-supertranslator",
+    "id": "dog-translator-supertranslator-b099bf",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Motionflare",
+    "descripcion": "Herramienta de IA que convierte sitios web en videos de lanzamiento profesionales en cuestión de minutos, sin necesidad de edición manual.",
+    "compania": "Motionflare",
+    "tipo": "Generación de vídeo",
+    "precio": "Freemium",
+    "funciones": [
+      "Conversión de URL a video",
+      "Generación de videos de lanzamiento",
+      "Edición automática de escenas",
+      "Exportación en múltiples formatos",
+      "Personalización de marca y texto"
+    ],
+    "caracteristicas": [
+      "Creación rápida de videos a partir de sitios web",
+      "Plantillas de lanzamiento predefinidas",
+      "Sincronización de voz y música",
+      "Interfaz sin necesidad de edición manual",
+      "Renderizado en la nube"
+    ],
+    "etica": "La generación automática de videos puede usar contenido de terceros sin atribución adecuada; es importante respetar los derechos de autor de los sitios convertidos.",
+    "limite_gratis": "El plan gratuito permite crear un número limitado de videos al mes con marca de agua y resolución reducida.",
+    "web": "https://www.producthunt.com/products/motionflare",
+    "id": "motionflare-729403",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Tesla Self-Driving V15",
+    "descripcion": "Versión 15 del sistema de conducción autónoma de Tesla que actualiza toda la red de conducción de extremo a extremo con inteligencia artificial.",
+    "compania": "Tesla",
+    "tipo": "Agentes IA",
+    "precio": "Pago",
+    "funciones": [
+      "Conducción autónoma de extremo a extremo",
+      "Reconocimiento de entornos viales",
+      "Toma de decisiones en tiempo real",
+      "Actualizaciones inalámbricas (OTA)",
+      "Navegación sin intervención del conductor"
+    ],
+    "caracteristicas": [
+      "Red neuronal completa para conducción",
+      "Mejora continua mediante datos de flota",
+      "Integración con hardware de Tesla",
+      "Conducción en ciudad y autopista",
+      "Interfaz de visualización del entorno"
+    ],
+    "etica": "La conducción autónoma plantea dilemas de seguridad y responsabilidad en accidentes; la recopilación constante de datos del vehículo afecta la privacidad de los usuarios.",
+    "limite_gratis": "Sin plan gratuito",
+    "web": "https://www.tesla.com/",
+    "id": "tesla-self-driving-v15-d88998",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-11-24",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
