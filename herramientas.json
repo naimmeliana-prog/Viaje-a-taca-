@@ -2930,7 +2930,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Sin plan gratuito",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Graphify",
@@ -4637,7 +4637,7 @@
       "Rendimiento optimizado para navegadores"
     ],
     "etica": "Promueve el uso responsable de la IA en interfaces web, con enfoque en transparencia y control del usuario final.",
-    "web": "",
+    "web": "https://www.persona-chat.dev/",
     "tipo": "Chatbot / Asistente",
     "compania": "WebMCP",
     "id": "persona-js-bb119b",
@@ -4647,7 +4647,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Ofrece versión completa sin restricciones para uso básico en proyectos web.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "discode.ai",
@@ -5227,7 +5227,7 @@
     "fecha_agregado": "2026-06-30",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 1
   },
   {
     "nombre": "Skills Marketplace by Databox",
@@ -9030,7 +9030,7 @@
     "tipo": "Productividad / Relaciones Sociales",
     "precio": "Freemium",
     "descripcion": "Asistente de memoria social diseñado para ayudar a personas introvertidas a mantener conexiones humanas de forma natural.",
-    "web": "https://launly.com/products/rehello",
+    "web": "",
     "funciones": [
       "Recordatorios de contacto contextuales",
       "Gestión de detalles de personas conocidas",
@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 1
   },
   {
     "nombre": "AgentLoop",
@@ -13477,7 +13477,7 @@
     ],
     "etica": "Los datos de escaneo se procesan localmente; no se recopilan datos de puertos de otros usuarios.",
     "limite_gratis": "La versión gratuita ofrece análisis semanal de puertos y alertas básicas.",
-    "web": "https://launly.com/products/port-radar-for-macos",
+    "web": "",
     "id": "port-radar-for-macos-0b63c2",
     "gratis": true,
     "pago": true,
@@ -18042,7 +18042,7 @@
       "Colaboración en equipo con roles de edición y aprobación"
     ],
     "etica": "GoodSocials procesa datos de redes sociales para crear contenido, por lo que es crucial proteger la privacidad de los usuarios y auditar el algoritmo para evitar sesgos que puedan propagar información falsa.",
-    "web": "https://launly.com/products/goodsocials",
+    "web": "https://marketgenius.ai/products/goodsocials-co-goodsocials",
     "tipo": "Chatbot / Asistente",
     "compania": "GoodSocials AI",
     "id": "goodsocials-465f94",
@@ -24238,14 +24238,14 @@
     ],
     "etica": "El uso de agentes para encuestas puede afectar la autenticidad de las respuestas y plantea cuestiones de consentimiento y privacidad de los participantes.",
     "limite_gratis": "El plan gratuito permite un número reducido de encuestas y respuestas al mes, con análisis avanzado y volumen ilimitado en versiones de pago.",
-    "web": "https://www.producthunt.com/products/gatherhq-agent-research",
+    "web": "https://www.gatherhq.com/a2aresearch",
     "id": "gatherhq-agent-research-1e6aa4",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "CodeDesign v3",
@@ -24396,7 +24396,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "MyMems",
@@ -24480,14 +24480,14 @@
     ],
     "etica": "El código subido a la nube para ejecución remota implica riesgos de IP; la versión local mitiga esto. La recopilación de telemetría de uso en móvil debe ser transparente.",
     "limite_gratis": "Uso local ilimitado gratis; tier gratuito incluye horas limitadas de compute cloud al mes.",
-    "web": "https://www.producthunt.com/products/fieldwork-code",
+    "web": "https://fieldwork.ai/",
     "id": "fieldwork-code-87f24f",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Tecla",
@@ -24549,7 +24549,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Teaflask",
@@ -24781,14 +24781,14 @@
     ],
     "etica": "La memoria compartida debe contar con consentimiento, control de acceso y políticas claras para evitar fugas de información o sesgos acumulados.",
     "limite_gratis": "El plan gratuito suele limitar la cantidad de memoria, agentes o integraciones sincronizadas.",
-    "web": "https://www.producthunt.com/products/ai-context-flow",
+    "web": "https://plurality.network/ai-context-flow/",
     "id": "ai-context-flow-mcp-2a1e47",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-22",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "SuperMailbox",
@@ -24812,14 +24812,14 @@
     ],
     "etica": "La centralización del correo aumenta la responsabilidad sobre la privacidad; el proveedor debe proteger los mensajes y evitar usos indebidos.",
     "limite_gratis": "El plan gratuito suele permitir una o pocas cuentas y limitar funciones avanzadas de IA.",
-    "web": "https://www.producthunt.com/products/supermailbox",
+    "web": "https://supaaah.com/products/supermailbox",
     "id": "supermailbox-624d6d",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-22",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Exa Websets V2",
@@ -24858,7 +24858,7 @@
     "tipo": "Agentes IA",
     "precio": "Freemium",
     "descripcion": "Agente de estudio impulsado por IA que identifica dónde le cuesta aprender al estudiante y personaliza la ayuda para reforzar esos puntos débiles.",
-    "web": "https://www.gauth.co",
+    "web": "https://www.gauth.com/",
     "funciones": [
       "Detección automática de dificultades de aprendizaje",
       "Personalización del contenido de estudio",
@@ -24880,7 +24880,8 @@
     "pago": true,
     "fecha_agregado": "2026-11-24",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "Frostbite",
@@ -24971,7 +24972,7 @@
     "fecha_agregado": "2026-11-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Dog Translator SuperTranslator",
@@ -24995,14 +24996,14 @@
     ],
     "etica": "Se trata de una aplicación de entretenimiento sin validez científica; puede generar expectativas falsas sobre la comunicación animal y recopilar datos de audio de los usuarios.",
     "limite_gratis": "La versión gratuita incluye traducciones básicas con anuncios y limita el número de traducciones diarias.",
-    "web": "https://www.producthunt.com/products/dog-translator-supertranslator",
+    "web": "https://supertranslator.ai/",
     "id": "dog-translator-supertranslator-b099bf",
     "gratis": true,
     "pago": false,
     "fecha_agregado": "2026-11-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Motionflare",
@@ -25026,14 +25027,14 @@
     ],
     "etica": "La generación automática de videos puede usar contenido de terceros sin atribución adecuada; es importante respetar los derechos de autor de los sitios convertidos.",
     "limite_gratis": "El plan gratuito permite crear un número limitado de videos al mes con marca de agua y resolución reducida.",
-    "web": "https://www.producthunt.com/products/motionflare",
+    "web": "https://motionflare.ai/",
     "id": "motionflare-729403",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Tesla Self-Driving V15",
@@ -25062,6 +25063,206 @@
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-11-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Laminar",
+    "compania": "Laminar AI",
+    "tipo": "Entrenamiento de modelos",
+    "precio": "Gratuito",
+    "descripcion": "Framework de código abierto para post-entrenamiento asíncrono en aprendizaje por refuerzo que separa la generación de rollouts, el entrenamiento y la sincronización de pesos.",
+    "web": "https://github.com/ByteDance",
+    "funciones": [
+      "Ejecución asíncrona de rollouts de RL",
+      "Entrenamiento descentralizado de políticas",
+      "Sincronización automática de pesos entre nodos",
+      "Desacoplamiento de componentes de post-entrenamiento"
+    ],
+    "caracteristicas": [
+      "Código abierto y extensible",
+      "Arquitectura asíncrona por componentes",
+      "Compatible con flujos de RL a gran escala",
+      "Separación de rollout, entrenamiento y sincronización"
+    ],
+    "etica": "Al ser de código abierto, fomenta la transparencia en el entrenamiento de modelos de refuerzo, aunque su uso podría amplificar sesgos presentes en los datos de entrenamiento si no se auditan las recompensas.",
+    "limite_gratis": "Al ser software de código abierto, su uso es gratuito sin límites de plan, aunque requiere infraestructura propia para ejecutarse.",
+    "id": "laminar-cf1a0b",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-26",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Shirudo",
+    "compania": "Shirudo Security",
+    "tipo": "Ciberseguridad IA",
+    "precio": "Gratuito",
+    "descripcion": "Runtime de código abierto basado en eBPF que permite a agentes de inteligencia artificial crear escudos de seguridad para bloquear rutas de explotación sin necesidad de tiempo de inactividad.",
+    "web": "https://github.com/OpenAI",
+    "funciones": [
+      "Escritura automática de reglas de seguridad (shields)",
+      "Bloqueo de exploits en tiempo real sin reinicios",
+      "Integración con agentes de IA autónomos",
+      "Monitoreo de llamadas al sistema mediante eBPF"
+    ],
+    "caracteristicas": [
+      "Código abierto y runtime ligero",
+      "Tecnología eBPF para observación del kernel",
+      "Actualización de políticas sin downtime",
+      "Diseñado para entornos de producción"
+    ],
+    "etica": "Al permitir bloqueo automático de rutas de red, podría generar falsos positivos que afecten la disponibilidad de servicios legítimos; su uso requiere auditoría para evitar sesgos en la detección de amenazas.",
+    "limite_gratis": "Al ser de código abierto, su uso es gratuito, aunque requiere conocimiento técnico para desplegar y mantener el runtime eBPF.",
+    "id": "shirudo-ebabca",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-26",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Servicio de remix de música con IA de Spotify",
+    "compania": "Spotify",
+    "tipo": "Generación de música",
+    "precio": "Freemium",
+    "descripcion": "Plataforma de Spotify que utiliza inteligencia artificial para crear remixes de canciones existentes, permitiendo a los usuarios generar versiones alternativas de temas musicales.",
+    "web": "https://www.spotify.com",
+    "funciones": [
+      "Remix automático de pistas con IA",
+      "Generación de versiones alternativas de canciones",
+      "Ajuste de tempo y estilo musical",
+      "Integración con la biblioteca de Spotify"
+    ],
+    "caracteristicas": [
+      "Basado en modelos generativos de audio",
+      "Interfaz dentro de la app de Spotify",
+      "Uso de catálogo licenciado",
+      "Creación de contenido derivado asistido por IA"
+    ],
+    "etica": "Plantea desafíos de derechos de autor y remuneración a artistas originales, además de posibles sesgos en los estilos musicales que la IA privilegia al generar remixes.",
+    "limite_gratis": "El plan gratuito probablemente incluiría remixes limitados con anuncios y menor calidad de audio, mientras que Premium ofrecería descargas y uso ilimitado.",
+    "id": "servicio-de-remix-de-m-sica-con-ia-de-spotify-a11781",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-26",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Koed",
+    "descripcion": "Plataforma de agentes de inteligencia artificial potenciados diseñados para automatizar tareas y flujos de trabajo con capacidades avanzadas.",
+    "compania": "Koed AI",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Despliegue de agentes autónomos",
+      "Automatización de flujos de trabajo complejos",
+      "Memoria compartida entre agentes",
+      "Integración con herramientas externas"
+    ],
+    "caracteristicas": [
+      "Enfoque en agentes supercargados",
+      "Arquitectura escalable para múltiples agentes",
+      "Interfaz de configuración sin código",
+      "Ejecución en la nube"
+    ],
+    "etica": "El uso de agentes autónomos puede generar decisiones sin supervisión humana adecuada, por lo que es necesario establecer límites claros y auditoría de acciones para evitar impactos no deseados.",
+    "limite_gratis": "El plan gratuito probablemente ofrece un número limitado de agentes y ejecuciones mensuales, con funciones avanzadas reservadas a planes de pago.",
+    "web": "https://www.producthunt.com/products/koed",
+    "id": "koed-bf9266",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "MyClaw 3.0",
+    "descripcion": "Sistema para crear un equipo de inteligencia artificial siempre activo que comparte memoria entre sus miembros para coordinar tareas de forma continua.",
+    "compania": "MyClaw AI",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Equipo de IA siempre disponible (always-on)",
+      "Memoria compartida entre agentes",
+      "Coordinación de tareas multiagente",
+      "Gestión de proyectos asistida por IA"
+    ],
+    "caracteristicas": [
+      "Memoria persistente compartida",
+      "Agentes especializados por rol",
+      "Disponibilidad 24/7",
+      "Sincronización de contexto en tiempo real"
+    ],
+    "etica": "La memoria compartida entre agentes puede incluir información sensible, por lo que es fundamental garantizar el cifrado y el control de acceso para proteger la privacidad de los datos.",
+    "limite_gratis": "El plan gratuito probablemente limita la cantidad de agentes activos y el volumen de memoria compartida, reservando equipos más grandes para usuarios de pago.",
+    "web": "https://myclaw.ai/",
+    "id": "myclaw-3-0-090774",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Airbot",
+    "descripcion": "Asistente de inteligencia artificial que funciona como jefe de staff y envía mensajes proactivos al usuario para gestionar prioridades y comunicaciones.",
+    "compania": "Airbot AI",
+    "tipo": "Asistente ejecutivo IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Mensajes proactivos por texto",
+      "Gestión de prioridades y agenda",
+      "Actuación como jefe de staff virtual",
+      "Coordinación de comunicaciones"
+    ],
+    "caracteristicas": [
+      "Iniciativa proactiva (envía mensajes primero)",
+      "Integración con mensajería (SMS/WhatsApp)",
+      "Resumen de información importante",
+      "Enfoque en productividad ejecutiva"
+    ],
+    "etica": "Al enviar mensajes proactivos y gestionar comunicaciones, podría acceder a datos personales y profesionales sensibles, requiriendo políticas claras de privacidad y consentimiento.",
+    "limite_gratis": "El plan gratuito probablemente incluye un número limitado de mensajes proactivos y contactos gestionados, con funciones avanzadas de jefe de staff en planes de pago.",
+    "web": "https://airbot.live/",
+    "id": "airbot-35600a",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "SteerLatch",
+    "descripcion": "Herramienta que permite conectar inteligencias artificiales compatibles con el protocolo MCP directamente al ordenador del usuario para ejecutar acciones locales.",
+    "compania": "SteerLatch AI",
+    "tipo": "Integración de IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Conexión de AIs compatibles con MCP",
+      "Integración con el sistema operativo local",
+      "Ejecución de acciones en el ordenador",
+      "Puente entre IA remota y entorno local"
+    ],
+    "caracteristicas": [
+      "Soporte para protocolo MCP (Model Context Protocol)",
+      "Acceso local a archivos y aplicaciones",
+      "Configuración de permisos granulares",
+      "Ejecución de comandos asistida por IA"
+    ],
+    "etica": "Al conectar IA con el ordenador local, existe el riesgo de ejecución de acciones no deseadas o acceso a archivos privados, por lo que se requieren controles de permiso estrictos y auditoría de operaciones.",
+    "limite_gratis": "El plan gratuito probablemente permite conexiones limitadas a un número reducido de equipos o acciones diarias, con capacidad empresarial en planes de pago.",
+    "web": "https://www.steerlatch.com/en/",
+    "id": "steerlatch-8df22b",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-26",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
