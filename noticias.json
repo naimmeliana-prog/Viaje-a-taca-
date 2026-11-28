@@ -1,6 +1,132 @@
 {
-  "actualizado": "2026-11-26T04:41:53Z",
+  "actualizado": "2026-11-28T04:31:01Z",
   "novedades": [
+    {
+      "titulo": "Nueva York prohíbe durante cinco años la venta de juguetes con chatbots de IA",
+      "resumen": "Nueva York prohíbe cinco años vender juguetes con chatbots de IA, con multas de hasta 15.000 dólares al día. Un estudio halló que daban consejos de riesgo.La noticia Nueva York prohíbe durante cinco años la venta de jugu",
+      "enlace": "https://wwwhatsnew.com/2026/11/27/nueva-york-prohibe-juguetes-chatbots-ia-cinco-anos/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-27T20:00:00Z"
+    },
+    {
+      "titulo": "Los chips Blackwell de Nvidia no deberían estar en China, pero han aparecido en un centro de datos de Shanghái vinculado a Alice Huang",
+      "resumen": "Al menos&nbsp;dos empresas chinas&nbsp;habrían instalado&nbsp;hardware&nbsp;de Nvidia con arquitectura&nbsp;Blackwell&nbsp;en&nbsp;un centro de datos de Shanghái,&nbsp;según documentos compartidos ante los reguladores ch",
+      "enlace": "https://www.xataka.com/empresas-y-economia/chips-blackwell-nvidia-aparecen-centro-datos-shanghai-vinculado-a-alice-huang",
+      "medio": "Xataka",
+      "fecha": "2026-11-27T16:18:00Z"
+    },
+    {
+      "titulo": "Taiwán sufre la mayor fuga de capital extranjero de su historia y la IA es la gran sospechosa",
+      "resumen": "Algo pasa en la bolsa de Taiwán, porque los inversores extranjeros están retirando dinero de su mercado bursátil de forma masiva. Tal y como comparten desde Bloomberg, la causa apunta a la misma preocupación por la IA qu",
+      "enlace": "https://www.xataka.com/empresas-y-economia/taiwan-sufre-mayor-fuga-capital-extranjero-su-historia-ia-gran-sospechosa",
+      "medio": "Xataka",
+      "fecha": "2026-11-27T14:02:20Z"
+    },
+    {
+      "titulo": "GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA. Los he probado y basta cambiar unas frases para engañarlos",
+      "resumen": "Mejores modelos cada día, herramientas de programación tan buenas que te crean un proyecto de cero... La IA se ha vuelto casi imparable en cuestión de capacidades. Pero ¿quién se encarga de comprobar qué es lo que hace e",
+      "enlace": "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos",
+      "medio": "Xataka",
+      "fecha": "2026-11-27T12:00:22Z"
+    },
+    {
+      "titulo": "DXC presenta su nueva tecnología basada en Claude Mythos",
+      "resumen": "Frontier Code Assurance es el nuevo servicio gestionado de seguridad de código de DXC Technology basado en Claude Mythos L'articolo DXC presenta su nueva tecnología basada en Claude Mythos proviene da Computing.",
+      "enlace": "https://www.computing.es/seguridad/dxc-presenta-su-nueva-tecnologia-basada-en-claude-mythos/",
+      "medio": "Computing.es",
+      "fecha": "2026-11-27T10:33:45Z"
+    },
+    {
+      "titulo": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
+      "resumen": "Sacar una aplicación específica para algo que necesitas ya no es un sueño, forma parte de un vibecoding que se ha convertido en habitual. La programación se incluye en herramientas comerciales, como Claude, ChatGPT o Gem",
+      "enlace": "https://www.xataka.com/robotica-e-ia/revuelo-t3-code-programar-ia-explicado-software-open-source-que-usa-telemetria-para-identificar-al-usuario",
+      "medio": "Xataka",
+      "fecha": "2026-11-27T08:00:21Z"
+    },
+    {
+      "titulo": "La carrera por la inteligencia artificial ya no se libra solo en la Tierra: China acaba de dar otro paso desde el espacio",
+      "resumen": "Cuando hablamos del espacio, estamos acostumbrados a pensar en satélites que nos permiten anticipar el tiempo que hará mañana, comunicarnos con lugares remotos o estudiar la superficie de nuestro planeta. También en tele",
+      "enlace": "https://www.xataka.com/espacio/carrera-inteligencia-artificial-no-se-libra-solo-tierra-china-acaba-dar-otro-paso-espacio",
+      "medio": "Xataka",
+      "fecha": "2026-11-27T06:02:16Z"
+    },
+    {
+      "titulo": "\"Tenemos que prepararnos para los próximos meses\": el presidente de Microsoft alerta del riesgo de más caídas ligado a la IA",
+      "resumen": "Mantener en funcionamiento los servicios digitales que utilizamos a diario exige encontrar un equilibrio entre dos necesidades: proteger los sistemas frente a posibles ataques y garantizar que las intervenciones destinad",
+      "enlace": "https://www.xataka.com/seguridad/tenemos-que-prepararnos-para-proximos-meses-presidente-microsoft-alerta-riesgo-caidas-ligado-a-ia",
+      "medio": "Xataka",
+      "fecha": "2026-11-26T21:00:29Z"
+    },
+    {
+      "titulo": "La inseguridad se ha convertido en una condición estructural de Internet",
+      "resumen": "Llevo años escuchando la cantinela de que la ciberseguridad es, sobre todo, un problema técnico. Lo primero que nos dicen los expertos es instalar actualizaciones, usar contraseñas complejas y distintas, activar la verif",
+      "enlace": "https://www.xataka.com/opinion/inseguridad-se-ha-convertido-condicion-estructural-internet",
+      "medio": "Xataka",
+      "fecha": "2026-11-26T17:00:25Z"
+    },
+    {
+      "titulo": "Infraestructura soberana y velocidad a escala zettabyte: la estrategia de NetApp para liderar la era de la IA",
+      "resumen": "César Cernuda, presidente mundial de la compañía, inauguró una nueva edición de Insight en España, un encuentro en el que NetApp dio a conocer su hoja de ruta y sus novedades tecnológicas L'articolo Infraestructura sober",
+      "enlace": "https://www.computing.es/infraestructuras/infraestructura-soberana-y-velocidad-a-escala-zettabyte-la-estrategia-de-netapp-para-liderar-la-era-de-la-ia/",
+      "medio": "Computing.es",
+      "fecha": "2026-11-26T15:10:01Z"
+    },
+    {
+      "titulo": "Microsoft declara un «código rojo» interno tras la peor caída de la historia de Exchange Online",
+      "resumen": "Microsoft declara un «código rojo» interno tras la peor caída de Exchange Online de su historia. Su solución: más agentes de IA en plena ola de despidos.La noticia Microsoft declara un «código rojo» interno tras la peor ",
+      "enlace": "https://wwwhatsnew.com/2026/11/26/microsoft-codigo-rojo-caida-outlook-exchange-online/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-26T13:00:00Z"
+    },
+    {
+      "titulo": "Julio Saíz (Alhambra IT): «La adopción de la IA y el multicloud exigen soberanía del dato y control del ROI»",
+      "resumen": "El responsable de Desarrollo de Negocio de Alhambra IT, Julio Saíz, analiza con BPS la madurez de las organizaciones al seleccionar sus entornos en la nube L'articolo Julio Saíz (Alhambra IT): «La adopción de la IA y el ",
+      "enlace": "https://www.computing.es/cloud/julio-saiz-alhambra-it-la-adopcion-de-la-ia-y-el-multicloud-exigen-soberania-del-dato-y-control-del-roi/",
+      "medio": "Computing.es",
+      "fecha": "2026-11-26T12:40:25Z"
+    },
+    {
+      "titulo": "Tener un agente gratuito en el ordenador parecía imposible hasta que llegó OpenClaw. Un año después, casi todos han copiado su idea",
+      "resumen": "Pocos cambios han sido tan bruscos, y a la vez tan progresivos, como el que ha traído la IA. Darle conversación a ChatGPT se ha vuelto una rutina, igual que generar una imagen sintética o crear una aplicación sin saber p",
+      "enlace": "https://www.xataka.com/robotica-e-ia/hace-ano-instale-openclaw-he-matado-agentes-que-tamagotchis-sigo-convencido-que-cambio-ia",
+      "medio": "Xataka",
+      "fecha": "2026-11-26T12:00:00Z"
+    },
+    {
+      "titulo": "De la fábrica de IA a la fábrica inteligente: La próxima era de industrialización en el edge",
+      "resumen": "La IA física permite que las máquinas y los sistemas autónomos perciban su entorno, razonen y actúen en el mundo real. Esta capacidad supone un avance importante L'articolo De la fábrica de IA a la fábrica inteligente: L",
+      "enlace": "https://www.computing.es/movilidad/de-la-fabrica-de-ia-a-la-fabrica-inteligente-la-proxima-era-de-industrializacion-en-el-edge/",
+      "medio": "Computing.es",
+      "fecha": "2026-11-26T11:52:31Z"
+    },
+    {
+      "titulo": "DebunkBot: el chatbot que reduce la creencia en bulos con una conversación breve",
+      "resumen": "DebunkBot, un chatbot que rebate teorías de la conspiración, redujo la creencia en bulos un 20% de media en un estudio con 2.190 personas. Efecto duradero.La noticia DebunkBot: el chatbot que reduce la creencia en bulos ",
+      "enlace": "https://wwwhatsnew.com/2026/11/26/debunkbot-chatbot-reduce-creencia-bulos-conspiracion/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-26T11:00:00Z"
+    },
+    {
+      "titulo": "Hay un modelo de IA local que está causando furor. Se llama Inkling 2 Mini y tenemos sorpresa: no es chino",
+      "resumen": "&nbsp;El pasado 5 de noviembre Thinking Machines Lab, la startup de Mira Murati, presentaba su modelo Inkling 2 Mini sin demasiada fanfarria. En tan solo tres semanas el modelo se ha convertido en una de las sensaciones ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/hay-modelo-ia-local-que-esta-causando-furor-se-llama-inkling-2-mini-tenemos-sorpresa-no-chino",
+      "medio": "Xataka",
+      "fecha": "2026-11-26T08:15:00Z"
+    },
+    {
+      "titulo": "La IA no va solo de automatizar: va de transformar el valor del trabajo",
+      "resumen": "Jorge Alonso, Workiva, analiza cómo la IA va más allá de la automatización y el ahorro de costes para convertirse en una palanca de transformación empresarial L'articolo La IA no va solo de automatizar: va de transformar",
+      "enlace": "https://www.computing.es/inteligencia-artificial/la-ia-no-va-solo-de-automatizar-va-de-transformar-el-valor-del-trabajo/",
+      "medio": "Computing.es",
+      "fecha": "2026-11-26T08:00:00Z"
+    },
+    {
+      "titulo": "Google lanza Humanity’s First Exam, un examen que mide si la IA acierta siempre en lo fácil",
+      "resumen": "Google DeepMind lanza Humanity's First Exam, con 544 preguntas que miden no si la IA resuelve lo difícil, sino si acierta siempre en lo cotidiano.La noticia Google lanza Humanity&#8217;s First Exam, un examen que mide si",
+      "enlace": "https://wwwhatsnew.com/2026/11/26/google-humanitys-first-exam-consistencia-ia-tareas-cotidianas/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-26T05:00:00Z"
+    },
     {
       "titulo": "Tidal retirará 29 millones de canciones generadas íntegramente con IA",
       "resumen": "Tidal retirará más de 29 millones de canciones generadas íntegramente con IA desde el 9 de diciembre. El 43% de lo subido en 90 días era sintético.La noticia Tidal retirará 29 millones de canciones generadas íntegramente",
@@ -16,11 +142,11 @@
       "fecha": "2026-11-25T23:00:00Z"
     },
     {
-      "titulo": "Consultar el voto con la IA: lo que más pesa en la respuesta no es el programa electoral, eres tú",
+      "titulo": "Dos amigos hacen la misma pregunta electoral a una IA. La diferencia puede estar en lo que le contaron antes",
       "resumen": "Parecía que no iban a llegar, pero ya casi están aquí: las elecciones del 29N son el próximo domingo. Los diferentes partidos han ido lanzando propuestas, todas reunidas en sus respectivos programas electorales. Como dic",
       "enlace": "https://www.xataka.com/robotica-e-ia/consultar-voto-ia-que-pesa-respuesta-no-programa-electoral-eres-tu",
       "medio": "Xataka",
-      "fecha": "2026-11-25T18:30:28Z"
+      "fecha": "2026-11-25T18:30:00Z"
     },
     {
       "titulo": "Tareas programadas en ChatGPT, Gemini y Claude: qué puedes automatizar, en qué planes y con qué límites",
@@ -30,25 +156,11 @@
       "fecha": "2026-11-25T18:00:43Z"
     },
     {
-      "titulo": "La IA en la música era un problema y Tidal va a prohibirla. ¿Debería Apple Music hacer lo mismo?",
+      "titulo": "La música hecha por IA está desbordando las plataformas. ¿Debería Apple Music prohibirla?",
       "resumen": "Durante años, la guerra entre los servicios de música estuvo en la calidad. Tidal fue de los primeros en ofrecer música sin pérdida, Apple acabó trayéndola y Spotify siguió años yendo por libre. Pero hoy en día la guerra",
       "enlace": "https://www.applesfera.com/servicios-apple/ia-musica-era-problema-tidal-va-a-prohibirla-deberia-apple-music-hacer",
       "medio": "Applesfera",
-      "fecha": "2026-11-25T16:00:25Z"
-    },
-    {
-      "titulo": "Amazon está negociando con Meta abrirle la puerta a Muse: el verdadero problema es que una IA no se para a ver anuncios",
-      "resumen": "A finales de septiembre, quien pedía a Muse que comprase algo en Amazon se encontraba con un muro que el agente no podía traspasar. Según el gigante del ecommerce, un agente de IA no autorizado incumplía las condiciones ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/amazon-esta-negociando-meta-abrirle-puerta-a-muse-verdadero-problema-que-ia-no-se-para-a-ver-anuncios",
-      "medio": "Xataka",
-      "fecha": "2026-11-25T14:49:32Z"
-    },
-    {
-      "titulo": "Por qué vale la pena tener acceso a un modelo de IA ‘sin censura’: yo me reservo uno para las tareas más delicadas",
-      "resumen": "Tener acceso a una IA no suele ser suficiente, por diversos motivos. Si eres como yo y utilizas los modelos para multitud de tareas, el uso se agota más rápido que las patatas fritas en un buffet libre. Además, no todas ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/que-vale-pena-tener-acceso-a-modelo-ia-censura-yo-me-reservo-uno-para-tareas-delicadas",
-      "medio": "Xataka",
-      "fecha": "2026-11-25T13:30:23Z"
+      "fecha": "2026-11-25T16:00:00Z"
     },
     {
       "titulo": "La IA generativa acelera la creación de contenidos visuales en la moda ante el Black Friday",
@@ -72,13 +184,6 @@
       "fecha": "2026-11-25T07:00:00Z"
     },
     {
-      "titulo": "\"Demasiado grande para caer\": EEUU ha trazado una línea clarísima salvando a Jensen Huang y, por tanto, a Nvidia",
-      "resumen": "Tras once días marcados por las caídas bursátiles casi continuadas, el domingo por la noche, el consejo de Nvidia recibió una llamada poco habitual: la de Donald Trump. De acuerdo a lo publicado por Semafor, el president",
-      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-demasiado-grande-como-para-caer-riesgo-que-todo-ecosistema-ia-eeuu-dependa-sola-empresa",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T17:52:00Z"
-    },
-    {
       "titulo": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.",
       "resumen": "Cuando Microsoft lanzó Microsoft Adventure en 1979, la empresa apenas tenía 13 empleados y uno de ellos, Gordon Letwin, se encargó de adaptar aquel juego de aventuras de texto. Casi medio siglo después, hay videojuegos q",
       "enlace": "https://www.genbeta.com/actualidad/a-medida-que-xbox-cumple-25-anos-ceo-asha-sharma-dice-pronto-sola-persona-podra-ejercer-capacidades-que-antes-requerian-naciones-enteras",
@@ -86,67 +191,11 @@
       "fecha": "2026-11-24T17:01:03Z"
     },
     {
-      "titulo": "He vivido en el futuro de la IA para todos gracias al MSI EdgeMesa con la RTX Spark de Nvidia y 128 GB de memoria",
-      "resumen": "Probar el nuevo MSI EdgeMesa con la Nvidia RTX Spark ha sido como volver a los inicios de Internet en casa. Los recuerdos del módem “bipeando” tras un grito a mi madre para que dejara de hablar por teléfono y no ocupara ",
-      "enlace": "https://www.xataka.com/analisis/msi-edgemesa-n1x-nvidia-rtx-spark-analisis-caracteristicas-precio-especificaciones",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T16:01:02Z"
-    },
-    {
-      "titulo": "China se hizo un hueco regalando sus modelos de IA. Para competir con OpenAI y Anthropic, Z.ai lanza GLM-5.4 primero de pago",
-      "resumen": "En cuestión de laboratorios de IA, hay actualmente dos estilos principales: los que acostumbran a liberar los pesos y aquellos que prefieren mantenerlos cerrados y cobrar por usarlos. La tendencia había colocado a los la",
-      "enlace": "https://www.xataka.com/robotica-e-ia/china-se-hizo-hueco-regalando-sus-modelos-ia-para-competir-openai-anthropic-z-ai-lanza-glm-5-4-primero-pago",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T15:30:59Z"
-    },
-    {
-      "titulo": "El jefe de IA de Meta duda de que podamos controlar una superinteligencia \"1.000 veces más inteligente\". Hay quien lo llama \"locura de mierda\"",
-      "resumen": "Alexandr Wang es uno de los 'Galácticos' de la IA. Es el jefe de IA en Meta y el \"niño prodigio\" que fundó la Scale AI que Zuckerberg adquirió por 14.300 millones de dólares con el único objetivo de que Wang pusiera orde",
-      "enlace": "https://www.xataka.com/robotica-e-ia/jefe-ia-meta-duda-que-podamos-controlar-superinteligencia-1-000-veces-inteligente-hay-quien-llama-locura-mierda",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T14:31:03Z"
-    },
-    {
-      "titulo": "Antes buscaba los chollos, ahora vienen a mí: he programado a ChatGPT para que le saque partido a Black Friday",
-      "resumen": "Para los compradores compulsivos de tecnología se aproxima la fecha marcada en rojo en nuestro calendario: el Black Friday. Con los años he aprendido a ser algo más comedido en el gasto, aunque tengo claro que hay que ap",
-      "enlace": "https://www.xataka.com/robotica-e-ia/no-se-que-movil-quiero-se-como-quiero-asi-uso-chatgpt-para-encontrar-chollos-este-black-friday",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T13:30:00Z"
-    },
-    {
-      "titulo": "Carl Pei, CEO de Nothing: \"No veo ningún momento tipo iPhone para la IA de consumo a corto plazo\"",
-      "resumen": "Llevaban un tiempo rumiándolo, pero finalmente Nothing ya tiene listo su primer dispositivo diseñado en torno a la IA. En este caso son un par de auriculares inalámbricos que pueden grabar y transcribir tanto llamadas co",
-      "enlace": "https://www.xataka.com/auriculares/nuevos-auriculares-nothing-quieren-ser-tu-secretario-ia-su-ceo-advierte-no-espereis-momento-iphone",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T11:47:00Z"
-    },
-    {
-      "titulo": "Geoffrey Hinton, Nobel y \"padre\" de la IA: \"Si la historia de la humanidad fuera un día, probablemente estaríamos en el último segundo\"",
-      "resumen": "Durante décadas, algunos de los mejores científicos del mundo trabajaron para conseguir que las máquinas aprendieran a pensar. Ahora que empiezan a conseguirlo, una parte de esos mismos investigadores está pidiendo que s",
-      "enlace": "https://www.xataka.com/robotica-e-ia/geoffrey-hinton-nobel-padre-ia-historia-humanidad-fuera-dia-probablemente-estariamos-ultimo-segundo",
-      "medio": "Xataka",
-      "fecha": "2026-11-24T11:30:00Z"
-    },
-    {
       "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto",
       "resumen": "El uso de inteligencia artificial en el trabajo puede entrar en conflicto con las reglas de la empresa. En el caso de un programador informático, ha supuesto, junto con otros incumplimientos, un despido disciplinario (se",
       "enlace": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores",
       "medio": "Genbeta",
       "fecha": "2026-11-23T16:00:49Z"
-    },
-    {
-      "titulo": "Los grandes bancos de EE. UU. empiezan a bloquear a los agentes de IA que acceden a tus cuentas",
-      "resumen": "Cinco grandes bancos de EE. UU., entre ellos JPMorgan, Citi y Bank of America, bloquean a los agentes de IA de terceros por miedo a que muevan dinero.La noticia Los grandes bancos de EE. UU. empiezan a bloquear a los age",
-      "enlace": "https://wwwhatsnew.com/2026/11/23/bancos-eeuu-bloquean-agentes-ia-cuentas-clientes/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-23T14:00:00Z"
-    },
-    {
-      "titulo": "Un anuncio inmobiliario usa IA para convertir una cabaña en ruinas en una casa idílica",
-      "resumen": "Un anuncio en Zillow usó imágenes de IA para mostrar una casa idílica que en realidad era una cabaña en ruinas con un boquete en la pared.La noticia Un anuncio inmobiliario usa IA para convertir una cabaña en ruinas en u",
-      "enlace": "https://wwwhatsnew.com/2026/11/23/anuncio-inmobiliario-ia-cabana-ruinas-casa-idilica/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-23T13:00:00Z"
     },
     {
       "titulo": "\"Apple no está hecha para la IA\". Mark Gurman avisa de que corren el riesgo de perder la guerra",
@@ -161,71 +210,15 @@
       "enlace": "https://blogthinkbig.com/gemini-4-neon-nuevo-modelo-ia-google",
       "medio": "Think Big",
       "fecha": "2026-11-23T09:37:00Z"
-    },
-    {
-      "titulo": "Rusell Meyers (TrendAI): «El gran reto de los próximos años será encontrar el equilibrio entre innovación, seguridad y control ante la IA»",
-      "resumen": "Rusell Meyers, VP of Trend Research &#38; Chief Marketing Officer de TrendAI, analiza la aceleración de las ciberamenazas autónomas, la necesidad de visibilidad unificada y los cuatro pilares indispensables para la gober",
-      "enlace": "https://www.computing.es/seguridad/rusell-meyers-trendai-el-gran-reto-de-los-proximos-anos-sera-encontrar-el-equilibrio-entre-innovacion-seguridad-y-control-ante-la-ia/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-23T09:01:00Z"
-    },
-    {
-      "titulo": "Signal limita las capturas de pantalla en el móvil para frenar la vigilancia de la IA",
-      "resumen": "Signal restringe las capturas de pantalla en Android e iOS para frenar a los agentes de IA que escanean la pantalla. La medida se puede desactivar.La noticia Signal limita las capturas de pantalla en el móvil para frenar",
-      "enlace": "https://wwwhatsnew.com/2026/11/23/signal-limita-capturas-pantalla-movil-vigilancia-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-23T03:00:00Z"
-    },
-    {
-      "titulo": "El CAIO busca ganar peso en las decisiones de inversión en torno a la IA",
-      "resumen": "Los directores de IA de alto impacto logran resultados empresariales medibles en el 63% de sus proyectos de IA L'articolo El CAIO busca ganar peso en las decisiones de inversión en torno a la IA proviene da Computing.",
-      "enlace": "https://www.computing.es/cio/el-caio-busca-ganar-peso-en-las-decisiones-de-inversion-en-torno-a-la-ia/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-20T12:39:08Z"
-    },
-    {
-      "titulo": "\"Va mucho más allá de la Siri de hoy\": Apple se pone las pilas con la IA y prepara algo muy grande para 2027",
-      "resumen": "Imagina pedirle a Siri que organice un viaje y volver cuando ya esté todo resuelto: los vuelos, el transporte y hasta los cambios de última hora. Para eso todavía falta, porque Siri AI está dando sus primeros pasos. Pero",
-      "enlace": "https://www.applesfera.com/rumores/va-mucho-alla-siri-hoy-apple-se-pone-pilas-ia-prepara-algo-muy-grande-para-2027",
-      "medio": "Applesfera",
-      "fecha": "2026-11-20T10:31:34Z"
-    },
-    {
-      "titulo": "De la experimentación al impacto: El verdadero reto de adoptar la inteligencia artificial",
-      "resumen": "El verdadero desafío comienza después de su implantación: conseguir que la IA forme parte del trabajo cotidiano y genere un impacto tangible y sostenido en el negocio L'articolo De la experimentación al impacto: El verda",
-      "enlace": "https://www.computing.es/inteligencia-artificial/de-la-experimentacion-al-impacto-el-verdadero-reto-de-adoptar-la-inteligencia-artificial/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-19T12:32:11Z"
-    },
-    {
-      "titulo": "Por qué todo el mundo está obsesionado con la IA en local y por qué vas a oír hablar de ella en los próximos meses",
-      "resumen": "Si piensas en el uso habitual de la inteligencia artificial, muy probablemente te imaginas abriendo ChatGPT, entrando a Claude o usando cualquier otra herramienta que requiere de una conexión a internet. Todas ellas func",
-      "enlace": "https://blogthinkbig.com/ia-local-por-que-todo-el-mundo-esta-obsesionado-con-ella",
-      "medio": "Think Big",
-      "fecha": "2026-11-19T11:01:00Z"
-    },
-    {
-      "titulo": "\"Aquí están los 4 trabajos que resistirán a la Inteligencia Artificial\". Las predicciones de Bill Gates y el plan de Microsoft.",
-      "resumen": "La inteligencia artificial va a cambiar bastante el mercado laboral, pero Bill Gates cree que hay terrenos en los que las personas seguirán siendo necesarias, y señala cuatro: la programación, la biología, la energía y e",
-      "enlace": "https://www.genbeta.com/inteligencia-artificial/aqui-estan-4-trabajos-que-resistiran-a-inteligencia-artificial-predicciones-bill-gates-plan-microsoft",
-      "medio": "Genbeta",
-      "fecha": "2026-11-18T15:01:15Z"
     }
   ],
   "etica": [
     {
-      "titulo": "La IA en la música era un problema y Tidal va a prohibirla. ¿Debería Apple Music hacer lo mismo?",
+      "titulo": "La música hecha por IA está desbordando las plataformas. ¿Debería Apple Music prohibirla?",
       "resumen": "Durante años, la guerra entre los servicios de música estuvo en la calidad. Tidal fue de los primeros en ofrecer música sin pérdida, Apple acabó trayéndola y Spotify siguió años yendo por libre. Pero hoy en día la guerra",
       "enlace": "https://www.applesfera.com/servicios-apple/ia-musica-era-problema-tidal-va-a-prohibirla-deberia-apple-music-hacer",
       "medio": "Applesfera",
-      "fecha": "2026-11-25T16:00:25Z"
-    },
-    {
-      "titulo": "Por qué vale la pena tener acceso a un modelo de IA ‘sin censura’: yo me reservo uno para las tareas más delicadas",
-      "resumen": "Tener acceso a una IA no suele ser suficiente, por diversos motivos. Si eres como yo y utilizas los modelos para multitud de tareas, el uso se agota más rápido que las patatas fritas en un buffet libre. Además, no todas ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/que-vale-pena-tener-acceso-a-modelo-ia-censura-yo-me-reservo-uno-para-tareas-delicadas",
-      "medio": "Xataka",
-      "fecha": "2026-11-25T13:30:23Z"
+      "fecha": "2026-11-25T16:00:00Z"
     },
     {
       "titulo": "Italia impone una multa a Meta de 805 millones de euros por acceder sin consentimiento específico a las fotografías de 20 millones de usuarios",
@@ -233,13 +226,6 @@
       "enlace": "https://www.genbeta.com/redes-sociales-y-comunidades/italia-impone-multa-a-meta-805-millones-euros-acceder-consentimiento-especifico-a-fotografias-20-millones-usuarios",
       "medio": "Genbeta",
       "fecha": "2026-11-25T13:00:25Z"
-    },
-    {
-      "titulo": "Signal limita las capturas de pantalla en el móvil para frenar la vigilancia de la IA",
-      "resumen": "Signal restringe las capturas de pantalla en Android e iOS para frenar a los agentes de IA que escanean la pantalla. La medida se puede desactivar.La noticia Signal limita las capturas de pantalla en el móvil para frenar",
-      "enlace": "https://wwwhatsnew.com/2026/11/23/signal-limita-capturas-pantalla-movil-vigilancia-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-23T03:00:00Z"
     },
     {
       "titulo": "Un estudio pone a los grandes modelos de IA a elegir objetivos militares y casi todos acaban marcando civiles, ambulancias y soldados rendidos",
@@ -352,6 +338,20 @@
       "enlace": "https://www.xataka.com/robotica-e-ia/que-sepamos-agencia-que-supervisa-ia-espana-no-esta-supervisando-nada-que-tiene-laboratorio-ideas",
       "medio": "Xataka",
       "fecha": "2026-05-07T11:46:26Z"
+    },
+    {
+      "titulo": "Apple lleva años montando un sistema de salud paralelo a la sanidad pública. La pregunta es si la sanidad pública hará algo con ello",
+      "resumen": "Llevo años sin llevar reloj de ningún tipo en la muñeca. En parte por comodidad, en parte por no tener un dispositivo más con el que distraerme. Lo paradójico es que cada vez me parece más recomendable llevar o regalar u",
+      "enlace": "https://www.xataka.com/empresas-y-economia/apple-lleva-anos-montando-sistema-salud-paralelo-a-sanidad-publica-pregunta-sanidad-publica-hara-algo-ello",
+      "medio": "Xataka",
+      "fecha": "2026-03-01T10:30:56Z"
+    },
+    {
+      "titulo": "Siempre juego con los ajustes de privacidad de las apps que más uso. No esperaba tener esta consecuencia",
+      "resumen": "Desde el mítico ‘Spotify Wrapped’ a los nuevos ‘YouTube Recap’ o el resumen de Google Fotos, parece que las apps tienen mucho interés en eso de mostrarnos cómo ha sido nuestro año, qué es lo que más nos interesa o qué ha",
+      "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
+      "medio": "Xataka Android",
+      "fecha": "2025-12-15T10:00:00Z"
     }
   ]
 }
