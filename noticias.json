@@ -1,6 +1,55 @@
 {
-  "actualizado": "2026-11-28T04:31:01Z",
+  "actualizado": "2026-11-30T03:57:21Z",
   "novedades": [
+    {
+      "titulo": "El INE estrena un conector oficial para consultar sus datos con agentes de IA",
+      "resumen": "El INE publica en GitHub su servidor MCP oficial para que los agentes de IA consulten sus estadísticas (paro, IPC, demografía) en lenguaje natural.La noticia El INE estrena un conector oficial para consultar sus datos co",
+      "enlace": "https://wwwhatsnew.com/2026/11/30/ine-conector-mcp-oficial-agentes-ia-estadisticas/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-30T03:00:00Z"
+    },
+    {
+      "titulo": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+      "resumen": "El Instituto Nacional de Estadística acumula una ingente cantidad de datos públicos que ofrece a través de su web. Como muchas páginas de la administración española, la del INE no es precisamente moderna: pese a dar acce",
+      "enlace": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+      "medio": "Xataka",
+      "fecha": "2026-11-29T13:00:27Z"
+    },
+    {
+      "titulo": "Q.ANT fabrica chips que calculan con luz para recortar el enorme consumo de la IA",
+      "resumen": "La alemana Q.ANT vende un procesador fotónico que calcula con luz, al menos 30 veces más eficiente en energía que los chips de silicio, para aliviar la IA.La noticia Q.ANT fabrica chips que calculan con luz para recortar",
+      "enlace": "https://wwwhatsnew.com/2026/11/29/qant-chips-fotonicos-calculan-con-luz-consumo-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-29T11:00:00Z"
+    },
+    {
+      "titulo": "Condenan a prisión a un hombre por suplantar con IA a un streamer en una estafa con criptomonedas",
+      "resumen": "Condenan a 47 meses de cárcel a un hombre por suplantar con IA a un streamer, con voz clonada, para estafar 260.000 dólares a un proyecto de criptomoneda.La noticia Condenan a prisión a un hombre por suplantar con IA a u",
+      "enlace": "https://wwwhatsnew.com/2026/11/29/condena-suplantar-ia-streamer-estafa-criptomonedas-voz-clonada/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-28T23:00:00Z"
+    },
+    {
+      "titulo": "En silencio, China ya hace casi una de cada once memorias DRAM del mundo: la IA paga sus fábricas",
+      "resumen": "Es la época dorada para las memorias... para fabricarlas, quiero decir. Si te dedicas a la manufactura de componentes, gracias a la IA vas a vender todo lo que produzcas y más. Las gráficas de beneficios operativos de lo",
+      "enlace": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
+      "medio": "Xataka",
+      "fecha": "2026-11-28T11:00:00Z"
+    },
+    {
+      "titulo": "Un agente de IA paga un pedido de Papa John’s directamente desde la cuenta bancaria del cliente",
+      "resumen": "Un agente de IA pagó un pedido de Papa John's desde la cuenta bancaria del cliente, sin tarjeta, en una prueba de TrueLayer con la FCA británica.La noticia Un agente de IA paga un pedido de Papa John&#8217;s directamente",
+      "enlace": "https://wwwhatsnew.com/2026/11/28/agente-ia-paga-papa-johns-cuenta-bancaria-truelayer/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-28T11:00:00Z"
+    },
+    {
+      "titulo": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
+      "resumen": "El firmware es el software interno que decide lo que puedes y no puedes hacer con tu dispositivo. Es algo que los fabricantes siempre han controlado con celo, pero la inteligencia artificial está facilitando destriparlo.",
+      "enlace": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos",
+      "medio": "Xataka",
+      "fecha": "2026-11-28T09:30:31Z"
+    },
     {
       "titulo": "Nueva York prohíbe durante cinco años la venta de juguetes con chatbots de IA",
       "resumen": "Nueva York prohíbe cinco años vender juguetes con chatbots de IA, con multas de hasta 15.000 dólares al día. Un estudio halló que daban consejos de riesgo.La noticia Nueva York prohíbe durante cinco años la venta de jugu",
@@ -86,13 +135,6 @@
       "fecha": "2026-11-26T12:40:25Z"
     },
     {
-      "titulo": "Tener un agente gratuito en el ordenador parecía imposible hasta que llegó OpenClaw. Un año después, casi todos han copiado su idea",
-      "resumen": "Pocos cambios han sido tan bruscos, y a la vez tan progresivos, como el que ha traído la IA. Darle conversación a ChatGPT se ha vuelto una rutina, igual que generar una imagen sintética o crear una aplicación sin saber p",
-      "enlace": "https://www.xataka.com/robotica-e-ia/hace-ano-instale-openclaw-he-matado-agentes-que-tamagotchis-sigo-convencido-que-cambio-ia",
-      "medio": "Xataka",
-      "fecha": "2026-11-26T12:00:00Z"
-    },
-    {
       "titulo": "De la fábrica de IA a la fábrica inteligente: La próxima era de industrialización en el edge",
       "resumen": "La IA física permite que las máquinas y los sistemas autónomos perciban su entorno, razonen y actúen en el mundo real. Esta capacidad supone un avance importante L'articolo De la fábrica de IA a la fábrica inteligente: L",
       "enlace": "https://www.computing.es/movilidad/de-la-fabrica-de-ia-a-la-fabrica-inteligente-la-proxima-era-de-industrializacion-en-el-edge/",
@@ -107,13 +149,6 @@
       "fecha": "2026-11-26T11:00:00Z"
     },
     {
-      "titulo": "Hay un modelo de IA local que está causando furor. Se llama Inkling 2 Mini y tenemos sorpresa: no es chino",
-      "resumen": "&nbsp;El pasado 5 de noviembre Thinking Machines Lab, la startup de Mira Murati, presentaba su modelo Inkling 2 Mini sin demasiada fanfarria. En tan solo tres semanas el modelo se ha convertido en una de las sensaciones ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/hay-modelo-ia-local-que-esta-causando-furor-se-llama-inkling-2-mini-tenemos-sorpresa-no-chino",
-      "medio": "Xataka",
-      "fecha": "2026-11-26T08:15:00Z"
-    },
-    {
       "titulo": "La IA no va solo de automatizar: va de transformar el valor del trabajo",
       "resumen": "Jorge Alonso, Workiva, analiza cómo la IA va más allá de la automatización y el ahorro de costes para convertirse en una palanca de transformación empresarial L'articolo La IA no va solo de automatizar: va de transformar",
       "enlace": "https://www.computing.es/inteligencia-artificial/la-ia-no-va-solo-de-automatizar-va-de-transformar-el-valor-del-trabajo/",
@@ -126,34 +161,6 @@
       "enlace": "https://wwwhatsnew.com/2026/11/26/google-humanitys-first-exam-consistencia-ia-tareas-cotidianas/",
       "medio": "WWWhat's new",
       "fecha": "2026-11-26T05:00:00Z"
-    },
-    {
-      "titulo": "Tidal retirará 29 millones de canciones generadas íntegramente con IA",
-      "resumen": "Tidal retirará más de 29 millones de canciones generadas íntegramente con IA desde el 9 de diciembre. El 43% de lo subido en 90 días era sintético.La noticia Tidal retirará 29 millones de canciones generadas íntegramente",
-      "enlace": "https://wwwhatsnew.com/2026/11/26/tidal-retira-29-millones-canciones-generadas-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-26T01:00:00Z"
-    },
-    {
-      "titulo": "Anthropic lanza Skills over MCP y hace que Claude trate a un servidor como a otro agente",
-      "resumen": "Anthropic abre la beta de Skills over MCP y pasa Tasks y Elicitation a disponibilidad general al cumplir MCP dos años. Ya suma 10.000 conectores en Claude.La noticia Anthropic lanza Skills over MCP y hace que Claude trat",
-      "enlace": "https://wwwhatsnew.com/2026/11/26/anthropic-skills-over-mcp-tasks-elicitation-dos-anos/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-25T23:00:00Z"
-    },
-    {
-      "titulo": "Dos amigos hacen la misma pregunta electoral a una IA. La diferencia puede estar en lo que le contaron antes",
-      "resumen": "Parecía que no iban a llegar, pero ya casi están aquí: las elecciones del 29N son el próximo domingo. Los diferentes partidos han ido lanzando propuestas, todas reunidas en sus respectivos programas electorales. Como dic",
-      "enlace": "https://www.xataka.com/robotica-e-ia/consultar-voto-ia-que-pesa-respuesta-no-programa-electoral-eres-tu",
-      "medio": "Xataka",
-      "fecha": "2026-11-25T18:30:00Z"
-    },
-    {
-      "titulo": "Tareas programadas en ChatGPT, Gemini y Claude: qué puedes automatizar, en qué planes y con qué límites",
-      "resumen": "ChatGPT deja 3 tareas gratis; Claude las da en Pro y la versión completa de Gemini no llega a España. Límites y planes de cada uno.La noticia Tareas programadas en ChatGPT, Gemini y Claude: qué puedes automatizar, en qué",
-      "enlace": "https://wwwhatsnew.com/2026/11/25/tareas-programadas-chatgpt-gemini-claude-planes-limites/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-25T18:00:43Z"
     },
     {
       "titulo": "La música hecha por IA está desbordando las plataformas. ¿Debería Apple Music prohibirla?",
@@ -175,13 +182,6 @@
       "enlace": "https://blogthinkbig.com/mejor-ia-2027-gemini-4-claude-5-2-gpt-6-2-chatgpt",
       "medio": "Think Big",
       "fecha": "2026-11-25T07:01:00Z"
-    },
-    {
-      "titulo": "Google Fotos suma Gemini para tareas de vídeo y nuevos filtros en los álbumes compartidos",
-      "resumen": "Google Fotos incorpora Gemini para tareas de vídeo con una sola instrucción y estrena filtros por personas o mascotas en álbumes compartidos.La noticia Google Fotos suma Gemini para tareas de vídeo y nuevos filtros en lo",
-      "enlace": "https://wwwhatsnew.com/2026/11/25/google-fotos-gemini-video-filtros-albumes-compartidos/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-25T07:00:00Z"
     },
     {
       "titulo": "A medida que Xbox cumple 25 años, la CEO Asha Sharma dice: 'Pronto una sola persona podrá ejercer capacidades que antes requerían naciones enteras'.",
@@ -213,6 +213,13 @@
     }
   ],
   "etica": [
+    {
+      "titulo": "Condenan a prisión a un hombre por suplantar con IA a un streamer en una estafa con criptomonedas",
+      "resumen": "Condenan a 47 meses de cárcel a un hombre por suplantar con IA a un streamer, con voz clonada, para estafar 260.000 dólares a un proyecto de criptomoneda.La noticia Condenan a prisión a un hombre por suplantar con IA a u",
+      "enlace": "https://wwwhatsnew.com/2026/11/29/condena-suplantar-ia-streamer-estafa-criptomonedas-voz-clonada/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-11-28T23:00:00Z"
+    },
     {
       "titulo": "La música hecha por IA está desbordando las plataformas. ¿Debería Apple Music prohibirla?",
       "resumen": "Durante años, la guerra entre los servicios de música estuvo en la calidad. Tidal fue de los primeros en ofrecer música sin pérdida, Apple acabó trayéndola y Spotify siguió años yendo por libre. Pero hoy en día la guerra",
@@ -345,13 +352,6 @@
       "enlace": "https://www.xataka.com/empresas-y-economia/apple-lleva-anos-montando-sistema-salud-paralelo-a-sanidad-publica-pregunta-sanidad-publica-hara-algo-ello",
       "medio": "Xataka",
       "fecha": "2026-03-01T10:30:56Z"
-    },
-    {
-      "titulo": "Siempre juego con los ajustes de privacidad de las apps que más uso. No esperaba tener esta consecuencia",
-      "resumen": "Desde el mítico ‘Spotify Wrapped’ a los nuevos ‘YouTube Recap’ o el resumen de Google Fotos, parece que las apps tienen mucho interés en eso de mostrarnos cómo ha sido nuestro año, qué es lo que más nos interesa o qué ha",
-      "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
-      "medio": "Xataka Android",
-      "fecha": "2025-12-15T10:00:00Z"
     }
   ]
 }

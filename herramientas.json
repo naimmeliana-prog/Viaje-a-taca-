@@ -2930,7 +2930,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Sin plan gratuito",
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "Graphify",
@@ -5220,7 +5220,7 @@
     ],
     "etica": "Prioriza la transparencia en el uso de datos y minimiza sesgos en la asignación de tareas.",
     "limite_gratis": "El plan gratuito permite gestionar hasta 5 equipos y ofrece funciones básicas de automatización.",
-    "web": "https://www.clade.run/",
+    "web": "https://clade.co/",
     "id": "clade-b86c09",
     "gratis": true,
     "pago": true,
@@ -8361,7 +8361,7 @@
     "tipo": "Productividad / Gestión de documentos",
     "precio": "Freemium",
     "descripcion": "Convierte fuentes de conocimiento fragmentadas en un sistema unificado y searchable, simplificando la recuperación de información y la toma de decisiones.",
-    "web": "",
+    "web": "https://tryautomate.ai/docusmart-ai.php",
     "funciones": [
       "Indexación automática de documentos y archivos",
       "Búsqueda semántica y recuperación de contexto",
@@ -8392,7 +8392,7 @@
     "fecha_agregado": "2026-07-19",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Vertu AI Agent",
@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "AgentLoop",
@@ -22373,7 +22373,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 10
+    "intentos_web": 11
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22772,7 +22772,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 11
+    "intentos_web": 12
   },
   {
     "nombre": "Quest",
@@ -24396,7 +24396,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "MyMems",
@@ -24549,7 +24549,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 6
   },
   {
     "nombre": "Teaflask",
@@ -24965,14 +24965,14 @@
     ],
     "etica": "La autonomía de agentes de programación puede generar código con vulnerabilidades o sesgos; el control de presupuesto evita gastos imprevistos pero requiere supervisión humana.",
     "limite_gratis": "El plan gratuito permite usar Replit Missions con un presupuesto limitado y un número reducido de agentes simultáneos.",
-    "web": "https://www.producthunt.com/products/replit",
+    "web": "https://replit.com/missions",
     "id": "replit-missions-7081d5",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Dog Translator SuperTranslator",
@@ -25273,7 +25273,7 @@
     "tipo": "Generación de vídeo",
     "precio": "Freemium",
     "descripcion": "Modelo de generación de vídeo que aprovecha hardware Trainium para crear videos de alta calidad con menor coste computacional.",
-    "web": "https://aws.amazon.com/trainium",
+    "web": "",
     "funciones": [
       "Generar vídeos a partir de texto o imagen",
       "Ajustar calidad y estilo del video",
@@ -25292,7 +25292,8 @@
     "pago": true,
     "fecha_agregado": "2026-11-28",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "Depost AI",
@@ -25456,6 +25457,290 @@
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-11-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "GLM-5.4",
+    "compania": "Z.ai",
+    "tipo": "Asistente de programación",
+    "precio": "Freemium",
+    "descripcion": "Modelo de lenguaje de Z.ai basado en arquitectura loop transformer, optimizado para tareas de programación y generación de código en múltiples lenguajes.",
+    "web": "https://z.ai",
+    "funciones": [
+      "Generación de código en varios lenguajes de programación",
+      "Depuración y corrección de errores de software",
+      "Completado automático de funciones y bloques de código",
+      "Explicación de código fuente y documentación técnica"
+    ],
+    "caracteristicas": [
+      "Arquitectura loop transformer optimizada para razonamiento secuencial",
+      "Enfoque especializado en desarrollo de software",
+      "Soporte para múltiples lenguajes de programación",
+      "Inferencia eficiente para entornos de desarrollo"
+    ],
+    "etica": "Puede generar código con vulnerabilidades de seguridad si se entrena con repositorios públicos no auditados. Se recomienda revisión humana antes de desplegar en producción.",
+    "limite_gratis": "Acceso gratuito al modelo base con límites diarios de solicitudes y tokens generados.",
+    "id": "glm-5-4-2959bf",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "OCRia-nano-1",
+    "compania": "LiteParse",
+    "tipo": "Productividad",
+    "precio": "Gratuito",
+    "descripcion": "Modelo OCR de código abierto ultraligero con 8,1 millones de parámetros que funciona en CPU y extrae texto, tablas y maquetación de documentos dentro de LiteParse.",
+    "web": "https://www.llamaindex.ai",
+    "funciones": [
+      "Extracción de texto impreso y manuscrito de documentos",
+      "Detección y estructuración de tablas en imágenes",
+      "Reconocimiento de maquetación y diseño de páginas",
+      "Procesamiento de OCR en CPU sin necesidad de GPU"
+    ],
+    "caracteristicas": [
+      "Solo 8,1 millones de parámetros para bajo consumo de recursos",
+      "Ejecución nativa en CPU",
+      "Pesos abiertos y licencia permisiva",
+      "Extracción conjunta de texto, tablas y disposición"
+    ],
+    "etica": "Al procesar documentos sensibles, existe riesgo de exposición de datos personales si se usa en servicios en la nube no seguros. Su tamaño reducido limita posibles sesgos pero no elimina errores de lectura en documentos críticos.",
+    "limite_gratis": "Uso gratuito e ilimitado al ser un modelo de pesos abiertos que se ejecuta localmente en CPU.",
+    "id": "ocria-nano-1-d92602",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "ContentIn for Agents",
+    "compania": "ContentIn",
+    "tipo": "Productividad",
+    "precio": "Gratuito",
+    "descripcion": "Herramienta gratuita que permite a agentes de IA como Claude o ChatGPT programar y publicar contenido directamente en LinkedIn.",
+    "web": "https://contentin.io",
+    "funciones": [
+      "Programación de publicaciones en LinkedIn desde agentes de IA",
+      "Integración con Claude y ChatGPT para generación de contenido",
+      "Gestión de calendario de publicaciones",
+      "Publicación automática de posts y artículos"
+    ],
+    "caracteristicas": [
+      "Acceso gratuito sin costo de suscripción",
+      "Conectividad con agentes conversacionales populares",
+      "Enfoque exclusivo en la red social LinkedIn",
+      "Interfaz ligera para automatización de contenido"
+    ],
+    "etica": "Puede facilitar la generación masiva de contenido automatizado en redes sociales, aumentando el riesgo de spam o desinformación si no se supervisa la calidad de los posts.",
+    "limite_gratis": "Plan gratuito con programación ilimitada de publicaciones en LinkedIn desde agentes de IA compatibles.",
+    "id": "contentin-for-agents-03bfbc",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "LingSante-3.1-flash",
+    "compania": "LingSante AI",
+    "tipo": "Asistente médico",
+    "precio": "Gratuito",
+    "descripcion": "Modelo médico de código abierto con arquitectura MoE de 560B de parámetros totales y 25B activos por token, con ventana de contexto de 1 millón de tokens y licencia MIT.",
+    "web": "https://huggingface.co",
+    "funciones": [
+      "Respuesta a preguntas médicas y clínicas",
+      "Análisis de historias clínicas y documentos de salud",
+      "Generación de informes médicos resumidos",
+      "Asistencia en diagnóstico diferencial bajo supervisión profesional"
+    ],
+    "caracteristicas": [
+      "Arquitectura Mezcla de Expertos (MoE) con 560B totales y 25B activos",
+      "Contexto de hasta 1 millón de tokens",
+      "Pesos abiertos bajo licencia MIT",
+      "Optimizado para dominio médico y biomédico"
+    ],
+    "etica": "No debe sustituir el juicio clínico de profesionales de la salud; su uso indebido podría generar diagnósticos erróneos. El manejo de datos médicos requiere estrictos controles de privacidad y cumplimiento normativo.",
+    "limite_gratis": "Acceso gratuito y abierto a los pesos del modelo bajo licencia MIT, sin costo de licencia para uso local o comercial.",
+    "id": "lingsante-3-1-flash-e646a1",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "AdsGroom",
+    "compania": "AdsGroom",
+    "tipo": "Publicidad digital",
+    "precio": "Freemium",
+    "descripcion": "Plataforma asistida por inteligencia artificial para crear, lanzar y gestionar campañas publicitarias en Meta Ads y Google Search Ads.",
+    "web": "https://adsgroom.com",
+    "funciones": [
+      "Creación de anuncios con copy generado por IA",
+      "Gestión de campañas en Meta y Google Search Ads",
+      "Optimización automática de pujas y presupuestos",
+      "Análisis de rendimiento y recomendaciones de mejora"
+    ],
+    "caracteristicas": [
+      "Integración nativa con Meta Ads y Google Ads",
+      "Asistente de IA para redacción de anuncios",
+      "Panel unificado de gestión multicanal",
+      "Automatización de ajustes de campaña en tiempo real"
+    ],
+    "etica": "La segmentación publicitaria basada en IA puede reforzar sesgos demográficos o excluir grupos vulnerables si no se auditan los algoritmos. Los datos de campaña deben manejarse con transparencia y consentimiento del usuario.",
+    "limite_gratis": "Plan gratuito con acceso limitado a funciones básicas y un volumen reducido de cuentas publicitarias conectadas.",
+    "id": "adsgroom-928ea9",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Nemotron 3.5 Parse",
+    "compania": "NVIDIA",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "descripcion": "Modelo de NVIDIA para el análisis y extracción estructurada de documentos, con soporte para ajuste fino y optimización de inferencia rápida.",
+    "web": "https://www.nvidia.com",
+    "funciones": [
+      "Extracción estructurada de datos desde documentos",
+      "Análisis de diseño y maquetación de archivos PDF e imágenes",
+      "Ajuste fino del modelo para dominios específicos",
+      "Inferencia acelerada para procesamiento por lotes"
+    ],
+    "caracteristicas": [
+      "Desarrollado por NVIDIA con arquitectura optimizada",
+      "Datos abiertos para entrenamiento y personalización",
+      "Opciones de ajuste fino (fine-tuning)",
+      "Inferencia rápida en hardware NVIDIA"
+    ],
+    "etica": "El procesamiento automático de documentos puede exponer información personal sensible si no se aplican controles de acceso. Los modelos de extracción pueden heredar sesgos de los documentos usados en su entrenamiento.",
+    "limite_gratis": "Acceso gratuito con límites de uso en la API de NVIDIA y opciones de inferencia local sin costo para desarrolladores registrados.",
+    "id": "nemotron-3-5-parse-72a5e2",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Bobble.do",
+    "descripcion": "Aplicación para Mac que permite crear bobbleheads personalizados, probablemente con asistencia de IA, dando un toque divertido y coleccionable al escritorio.",
+    "compania": "Bobble.do",
+    "tipo": "Creatividad y diseño",
+    "precio": "Freemium",
+    "funciones": [
+      "Creación de bobbleheads personalizados para Mac",
+      "Generación de modelos 3D o ilustraciones con IA",
+      "Personalización de expresiones y accesorios",
+      "Exportación y uso como avatar o widget de escritorio"
+    ],
+    "caracteristicas": [
+      "Enfoque en entretenimiento y personalización de macOS",
+      "Posible integración de IA generativa para diseños",
+      "Interfaz ligera nativa para Mac",
+      "Formato de exportación compatible con widgets y avatares"
+    ],
+    "etica": "Al ser una herramienta lúdica de bajo riesgo, su impacto ético es limitado, aunque el uso de imágenes de personas sin consentimiento para crear bobbleheads podría plantear problemas de privacidad y derechos de imagen.",
+    "limite_gratis": "Plan gratuito con creación limitada de bobbleheads y funciones básicas de personalización para Mac.",
+    "web": "https://www.bobble.ai/en/home",
+    "id": "bobble-do-ca913f",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Skillland",
+    "descripcion": "Plataforma que evalúa y puntúa las habilidades de agentes de inteligencia artificial antes de que el usuario los instale o implemente.",
+    "compania": "Skillland",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Puntuación de capacidades de agentes IA",
+      "Evaluación de habilidades antes de la instalación",
+      "Comparativa de rendimiento entre diferentes agentes",
+      "Generación de informes de idoneidad para casos de uso"
+    ],
+    "caracteristicas": [
+      "Sistema de scoring basado en pruebas de agentes",
+      "Enfoque en validación previa a la implementación",
+      "Catálogo de habilidades de IA evaluadas",
+      "Interfaz para desarrolladores y empresas"
+    ],
+    "etica": "Los sistemas de puntuación pueden introducir sesgos en la evaluación de agentes, favoreciendo ciertos enfoques técnicos sobre otros. Es necesario transparencia en los criterios de calificación para evitar monopolios de habilidades.",
+    "limite_gratis": "Acceso gratuito a puntuaciones básicas de habilidades de agentes con número limitado de evaluaciones por mes.",
+    "web": "https://www.producthunt.com/products/skillland",
+    "id": "skillland-3f461c",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "GrayPass",
+    "descripcion": "Herramienta de seguridad que verifica quién tiene el control antes de que agentes de IA ejecuten acciones sensibles o críticas.",
+    "compania": "GrayPass",
+    "tipo": "Seguridad y gobernanza de IA",
+    "precio": "Pago",
+    "funciones": [
+      "Verificación de identidad y control previo a acciones de agentes",
+      "Auditoría de decisiones automatizadas en flujos sensibles",
+      "Bloqueo o aprobación de operaciones críticas de IA",
+      "Registro de trazabilidad de acciones ejecutadas por agentes"
+    ],
+    "caracteristicas": [
+      "Enfoque en gobernanza y control humano de agentes IA",
+      "Integración con flujos de trabajo automatizados",
+      "Validación de permisos antes de ejecución sensible",
+      "Registro inmutable de acciones de agentes"
+    ],
+    "etica": "Reduce el riesgo de acciones autónomas no deseadas, pero puede centralizar el control en manos de pocos administradores. Su implementación debe respetar la privacidad de los usuarios cuyos datos procesan los agentes.",
+    "limite_gratis": "Sin plan gratuito.",
+    "web": "https://www.producthunt.com/products/graypass",
+    "id": "graypass-6d5447",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Microsoft-Decision-1.1",
+    "descripcion": "Modelo de decisión de Microsoft, calibrado y dos veces más rápido, ahora disponible en disponibilidad general (GA) para aplicaciones de IA empresarial.",
+    "compania": "Microsoft",
+    "tipo": "Toma de decisiones automatizada",
+    "precio": "Freemium",
+    "funciones": [
+      "Toma de decisiones automatizada en flujos de trabajo",
+      "Calibración de resultados para mayor precisión",
+      "Inferencia rápida para escenarios en tiempo real",
+      "Integración con servicios de nube de Microsoft Azure"
+    ],
+    "caracteristicas": [
+      "Modelo de decisión optimizado y calibrado por Microsoft",
+      "Rendimiento 2x más rápido que versiones anteriores",
+      "Disponibilidad general (GA) para entornos de producción",
+      "Diseñado para integración en agentes y aplicaciones empresariales"
+    ],
+    "etica": "Los modelos de decisión automatizada pueden perpetuar sesgos presentes en los datos históricos si no se auditan. Su uso en decisiones críticas requiere supervisión humana y explicabilidad de los resultados.",
+    "limite_gratis": "Acceso gratuito con límites de uso en Azure AI y opciones de pago por consumo para volúmenes empresariales.",
+    "web": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision",
+    "id": "microsoft-decision-1-1-6e8286",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-11-30",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
