@@ -2913,7 +2913,7 @@
     "tipo": "Optimización de modelos",
     "precio": "Pago",
     "descripcion": "Acelera la inferencia de modelos LLM en servidores.",
-    "web": "",
+    "web": "https://jalapenodigital.com/",
     "funciones": [
       "Eficiencia",
       "Precisión"
@@ -2930,7 +2930,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Sin plan gratuito",
-    "intentos_web": 5
+    "intentos_web": 6
   },
   {
     "nombre": "Graphify",
@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "AgentLoop",
@@ -22373,7 +22373,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 11
+    "intentos_web": 12
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22772,7 +22772,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 12
+    "intentos_web": 13
   },
   {
     "nombre": "Quest",
@@ -24373,7 +24373,7 @@
     "tipo": "Modelo de Lenguaje (LLM) / Código abierto",
     "precio": "Gratuito",
     "descripcion": "Modelo de 27B parámetros optimizado mediante técnicas avanzadas de post-entrenamiento (DPO/RLHF) para lograr alto rendimiento en razonamiento y código sin requerir pre-entrenamiento masivo desde cero.",
-    "web": "",
+    "web": "https://huggingface.co/RadixArk/DaisyRose-27B",
     "funciones": [
       "Generación de texto y código de alta calidad",
       "Razonamiento complejo y seguimiento de instrucciones",
@@ -24396,7 +24396,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 6
   },
   {
     "nombre": "MyMems",
@@ -24549,7 +24549,7 @@
     "fecha_agregado": "2026-11-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 6
+    "intentos_web": 7
   },
   {
     "nombre": "Teaflask",
@@ -25273,7 +25273,7 @@
     "tipo": "Generación de vídeo",
     "precio": "Freemium",
     "descripcion": "Modelo de generación de vídeo que aprovecha hardware Trainium para crear videos de alta calidad con menor coste computacional.",
-    "web": "",
+    "web": "https://ltx-ai.com/",
     "funciones": [
       "Generar vídeos a partir de texto o imagen",
       "Ajustar calidad y estilo del video",
@@ -25293,7 +25293,7 @@
     "fecha_agregado": "2026-11-28",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Depost AI",
@@ -25579,7 +25579,7 @@
     "tipo": "Publicidad digital",
     "precio": "Freemium",
     "descripcion": "Plataforma asistida por inteligencia artificial para crear, lanzar y gestionar campañas publicitarias en Meta Ads y Google Search Ads.",
-    "web": "https://adsgroom.com",
+    "web": "",
     "funciones": [
       "Creación de anuncios con copy generado por IA",
       "Gestión de campañas en Meta y Google Search Ads",
@@ -25599,7 +25599,8 @@
     "pago": true,
     "fecha_agregado": "2026-11-30",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "Nemotron 3.5 Parse",
@@ -25678,14 +25679,14 @@
     ],
     "etica": "Los sistemas de puntuación pueden introducir sesgos en la evaluación de agentes, favoreciendo ciertos enfoques técnicos sobre otros. Es necesario transparencia en los criterios de calificación para evitar monopolios de habilidades.",
     "limite_gratis": "Acceso gratuito a puntuaciones básicas de habilidades de agentes con número limitado de evaluaciones por mes.",
-    "web": "https://www.producthunt.com/products/skillland",
+    "web": "https://skillland.io/",
     "id": "skillland-3f461c",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-30",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "GrayPass",
@@ -25707,14 +25708,14 @@
     ],
     "etica": "Reduce el riesgo de acciones autónomas no deseadas, pero puede centralizar el control en manos de pocos administradores. Su implementación debe respetar la privacidad de los usuarios cuyos datos procesan los agentes.",
     "limite_gratis": "Sin plan gratuito.",
-    "web": "https://www.producthunt.com/products/graypass",
+    "web": "https://graypass.com/",
     "id": "graypass-6d5447",
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-11-30",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Microsoft-Decision-1.1",
@@ -25741,6 +25742,130 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-11-30",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Atelier Social MCP",
+    "descripcion": "Una agente de IA que gestiona y programa automáticamente tus redes sociales, optimizando contenido y engagement.",
+    "compania": "Atelier AI",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Programación automática de publicaciones",
+      "Generación de contenido adaptado a cada plataforma",
+      "Análisis de métricas de engagement",
+      "Respuesta automática a comentarios y mensajes",
+      "Gestión multiplataforma en un solo panel"
+    ],
+    "caracteristicas": [
+      "Interfaz de agente autónomo",
+      "Integración con Instagram, Twitter, Facebook, LinkedIn",
+      "Estadísticas y reportes en tiempo real",
+      "Personalización de tono y estilo de marca",
+      "Modo humano en el bucle opcional"
+    ],
+    "etica": "Se garantiza la propiedad del contenido generado y se respetan las políticas de privacidad de cada plataforma. Sin embargo, la automatización puede requerir supervisión humana para evitar sesgos en la interacción.",
+    "limite_gratis": "El plan gratuito permite gestionar hasta 3 cuentas sociales con funciones básicas de programación y análisis.",
+    "web": "https://www.producthunt.com/products/atelier-social-mcp",
+    "id": "atelier-social-mcp-67c45b",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-02",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Landbase",
+    "descripcion": "Una plataforma que brinda a los agentes IA acceso a datos empresariales estructurados, yendo más allá de la búsqueda web tradicional.",
+    "compania": "Landbase AI",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Acceso a bases de datos empresariales internas",
+      "Búsqueda contextual y semántica de datos",
+      "API abierta para desarrolladores de IA",
+      "Integración con modelos LLM populares",
+      "Análisis de tendencias y KPIs empresariales"
+    ],
+    "caracteristicas": [
+      "Datos actualizados en tiempo real",
+      "Estructuración y etiquetado automático",
+      "Compatibilidad con múltiples agentes IA",
+      "Seguridad y control de acceso empresarial",
+      "Escalabilidad para grandes volúmenes de datos"
+    ],
+    "etica": "Se prioriza la privacidad de los datos empresariales y se implementan controles de acceso estrictos. La integración con sistemas internos requiere auditorías de seguridad periódicas.",
+    "limite_gratis": "El plan gratuito ofrece acceso limitado a 10 búsquedas de datos por mes y almacenamiento básico de consultas.",
+    "web": "https://www.landbase.com/",
+    "id": "landbase-43d212",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-02",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Wellows 2.0",
+    "descripcion": "Una herramienta que optimiza y hace seguimiento de la visibilidad de tu marca o contenido en los resultados de búsqueda de IA como ChatGPT y Google AI.",
+    "compania": "Wellows Labs",
+    "tipo": "Visibilidad en IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Seguimiento de menciones y citas en modelos de IA",
+      "Optimización de contenido para ser referenciado por IA",
+      "Informes de frecuencia de aparición en respuestas",
+      "Alertas cuando cambian las citas",
+      "Integración con estrategias SEO y contenido"
+    ],
+    "caracteristicas": [
+      "Panel de control en tiempo real",
+      "Compatibilidad con ChatGPT, Google AI y Bing AI",
+      "Historial de citas y tendencias",
+      "Recomendaciones personalizadas de contenido",
+      "Acceso API para desarrolladores"
+    ],
+    "etica": "Se promueve la transparencia sobre cómo se cita el contenido, evitando técnicas de manipulación. Se respetan las directrices de los motores de búsqueda de IA.",
+    "limite_gratis": "El plan gratuito permite monitorear hasta 5 menciones mensuales y ver informes básicos de visibilidad.",
+    "web": "https://wellows.com/",
+    "id": "wellows-2-0-643f38",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-02",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Amazon Ergo",
+    "descripcion": "El modelo de código abierto de Amazon, diseñado para generación de software con velocidad de 400+ tokens por segundo.",
+    "compania": "Amazon",
+    "tipo": "Asistente de programación",
+    "precio": "Freemium",
+    "funciones": [
+      "Generación de código a partir de descripciones",
+      "Completado inteligente de funciones y métodos",
+      "Revisión y refactorización de código",
+      "Soporte para múltiples lenguajes de programación",
+      "Integración directa con IDEs populares"
+    ],
+    "caracteristicas": [
+      "Velocidad de generación 400+ tokens/segundo",
+      "Peso abierto (open-weight) para transparencia y personalización",
+      "Entrenado con código y prácticas de Amazon",
+      "Bajas latencias en entornos de desarrollo",
+      "Licencias comerciales flexibles para código generado"
+    ],
+    "etica": "Al ser un modelo open-weight, se fomentan prácticas de uso responsable y se documentan los datos de entrenamiento. Se recomienda revisar el código generado para evitar vulnerabilidades o sesgos inherentes.",
+    "limite_gratis": "El plan gratuito incluye un número mensual de líneas de código generadas y acceso a la mayoría de lenguajes, con límites de uso para proyectos comerciales extensos.",
+    "web": "https://aws.amazon.com/products/ergo/",
+    "id": "amazon-ergo-b80f7a",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-02",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
