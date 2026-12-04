@@ -1,12 +1,82 @@
 {
-  "actualizado": "2026-12-02T18:04:57Z",
+  "actualizado": "2026-12-04T11:29:03Z",
   "novedades": [
     {
-      "titulo": "Pedir las cosas antes de dormir y encontrarlas hechas al despertar: así ha sido mi semana con un Dot de ChatGPT",
+      "titulo": "ChatGPT se conecta con CapCut para editar vídeos a golpe de instrucciones de texto",
+      "resumen": "ByteDance lanza un plugin que conecta ChatGPT con CapCut para editar vídeos con texto: guiones, montaje y subtítulos, desde la app de escritorio.La noticia ChatGPT se conecta con CapCut para editar vídeos a golpe de inst",
+      "enlace": "https://wwwhatsnew.com/2026/12/04/chatgpt-capcut-plugin-editar-videos-instrucciones-texto/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-04T11:00:00Z"
+    },
+    {
+      "titulo": "OpenAI da marcha atrás y mantiene el acceso de Cursor a sus modelos tras pactar con SpaceX",
+      "resumen": "OpenAI revierte el corte de acceso a sus modelos para Cursor (ahora Grok Build) tras pactar con SpaceX, que compró la herramienta de programación.La noticia OpenAI da marcha atrás y mantiene el acceso de Cursor a sus mod",
+      "enlace": "https://wwwhatsnew.com/2026/12/04/openai-mantiene-acceso-cursor-grok-build-acuerdo-spacex/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-04T09:00:00Z"
+    },
+    {
+      "titulo": "Telegram prepara Dictator, un agente de IA que resume grupos y ordena tus chats",
+      "resumen": "Telegram prepara Dictator, un agente de IA para Mac que resume grupos, ordena tus chats y escribe al dictado. Aparece en las betas y aún no es oficial.La noticia Telegram prepara Dictator, un agente de IA que resume grup",
+      "enlace": "https://wwwhatsnew.com/2026/12/04/telegram-dictator-agente-ia-resume-grupos-chats/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-04T05:00:00Z"
+    },
+    {
+      "titulo": "Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya a criptografía poscuántica",
+      "resumen": "La NSA y ocho tecnológicas (Apple, Google, Amazon, Microsoft, OpenAI, Anthropic, Oracle y Cloudflare) piden migrar ya a criptografía poscuántica.La noticia Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya ",
+      "enlace": "https://wwwhatsnew.com/2026/12/04/nsa-tecnologicas-migrar-criptografia-poscuantica-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-04T01:00:00Z"
+    },
+    {
+      "titulo": "Ese grupo que nunca leo por pereza ya tiene quien lo lea por mí: el nuevo agente de Telegram es mi revisor con IA",
+      "resumen": "Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y dispuesto a presentar una novedad para Telegram con la que cambiar por completo el uso de la mensajería instantánea: Dictator. Es una aplicación de IA, d",
+      "enlace": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
+      "medio": "Xataka",
+      "fecha": "2026-12-03T15:00:00Z"
+    },
+    {
+      "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
+      "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
+      "enlace": "https://www.computing.es/infraestructuras/la-venta-de-servidores-de-ia-impulsan-el-negocio-de-dell-technologies-y-el-crecimiento-de-otras-lineas-mas-tradicionales/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-03T12:44:59Z"
+    },
+    {
+      "titulo": "Tenía un montón de vídeos y quería uno solo, listo para publicar. Conecté CapCut a ChatGPT para conseguirlo",
+      "resumen": "Grabar un vídeo solo es el primer paso, como escribir un borrador con lo que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar algo que valga la pena consumir. El contenido multimedia me cuesta ba",
+      "enlace": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
+      "medio": "Xataka",
+      "fecha": "2026-12-03T11:00:00Z"
+    },
+    {
+      "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
+      "resumen": "Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar pruebas públicas, sus publicaciones en X han desa",
+      "enlace": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-03T10:49:28Z"
+    },
+    {
+      "titulo": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
+      "resumen": "La NSA ha pedido una transición \"inmediata\" a la criptografía postcuántica después de que varias empresas de IA le hayan comunicado descubrimientos que afectan a algunos sistemas criptográficos actuales. No ha dicho quié",
+      "enlace": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
+      "medio": "Xataka",
+      "fecha": "2026-12-03T10:39:00Z"
+    },
+    {
+      "titulo": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
+      "resumen": "Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. D",
+      "enlace": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
+      "medio": "Xataka",
+      "fecha": "2026-12-03T10:24:00Z"
+    },
+    {
+      "titulo": "Me fui a dormir con una lista de recados y mi Dot de ChatGPT los hizo por mí. Lo que me pidió a cambio no fue dinero",
       "resumen": "Siempre es un buen momento para probar un agente de IA más. Si mi ordenador no explota antes, y mientras mis tokens aguanten, yo seguiré poniendo a prueba todo lo que va saliendo en cuestión de asistentes avanzados de IA",
       "enlace": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
       "medio": "Xataka",
-      "fecha": "2026-12-02T16:00:28Z"
+      "fecha": "2026-12-02T16:00:00Z"
     },
     {
       "titulo": "Anthropic no ha conseguido comprar los datos de las biotech. Así que ha escogido otra vía: sentarse a su lado mientras trabajan",
@@ -37,11 +107,11 @@
       "fecha": "2026-12-02T13:07:00Z"
     },
     {
-      "titulo": "Ya podemos ponerle los cuernos a Siri: Claude llega al Apple Watch",
+      "titulo": "Mientras otros intentan vendernos un dispositivo de IA, Claude ha entendido que el Apple Watch ya lo es",
       "resumen": "Los dispositivos de IA llevan un tiempo intentando abrirse paso y, de momento, ninguno ha acabado de funcionar. El AI Pin de Humane llegó en 2023 prometiendo sustituir al móvil y cerró poco más de un año después. El Rabb",
       "enlace": "https://www.applesfera.com/aplicaciones-watchos/podemos-ponerle-cuernos-a-siri-claude-llega-al-apple-watch",
       "medio": "Applesfera",
-      "fecha": "2026-12-02T13:00:29Z"
+      "fecha": "2026-12-02T13:00:00Z"
     },
     {
       "titulo": "Amazon Ergo: el modelo de pesos abiertos con el que AWS quiere competir en programación y silicio propio",
@@ -51,13 +121,6 @@
       "fecha": "2026-12-02T12:08:06Z"
     },
     {
-      "titulo": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
-      "resumen": "Reconozco que siempre que Dario Amodei habla sobre ralentizar la IA frontera, me sale esa media sonrisa del meme de Vegeta. No me lo creo del todo porque, mientras pide echar el freno, Anthropic sigue lanzando modelos av",
-      "enlace": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T11:30:22Z"
-    },
-    {
       "titulo": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”",
       "resumen": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial. Jorge Bustos ha recordado la polémica que han generado las novelas",
       "enlace": "https://www.genbeta.com/inteligencia-artificial/arturo-perez-reverte-escritor-ia-fui-educado-para-mundo-que-no-existe-veo-ahora-como-se-derrumba-curiosidad-cientifica",
@@ -65,39 +128,11 @@
       "fecha": "2026-12-02T10:00:28Z"
     },
     {
-      "titulo": "Amazon no ha conseguido el mejor modelo de IA del mundo. Con Ergo ha hecho otra cosa: liberar uno muy rápido y muy barato",
-      "resumen": "La mayor parte de los laboratorios de IA suele liberar algún modelo de pesos abiertos con el que complementar su catálogo de modelos comerciales. Los chinos son más generosos en el lado de los pesos abiertos, mientras qu",
-      "enlace": "https://www.xataka.com/robotica-e-ia/amazon-no-ha-conseguido-mejor-modelo-ia-mundo-ergo-ha-hecho-otra-cosa-liberar-uno-muy-rapido-muy-barato",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T09:35:57Z"
-    },
-    {
-      "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
-      "resumen": "Los robots que hace unos años nos sorprendían en las demostraciones tecnológicas han encontrado aplicaciones fuera de los laboratorios. Hoy tenemos máquinas capaces de recorrer instalaciones industriales, llegar a lugare",
-      "enlace": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
-      "medio": "Xataka",
-      "fecha": "2026-12-01T22:13:45Z"
-    },
-    {
-      "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
-      "resumen": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo, hace",
-      "enlace": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-      "medio": "Xataka",
-      "fecha": "2026-12-01T21:32:20Z"
-    },
-    {
       "titulo": "¿Qué IA te da más por menos dinero? ChatGPT vs Claude vs Gemini",
       "resumen": "La mayoría de quienes usamos inteligencia artificial prácticamente a diario optamos por las opciones gratuitas. Pero muchos han dado el salto a la suscripción de pago. Motivos hay para elegir. Las suscripciones de pago d",
       "enlace": "https://blogthinkbig.com/que-ia-da-mas-por-menos-ia-mas-barata-equilibrada",
       "medio": "Think Big",
       "fecha": "2026-12-01T18:21:01Z"
-    },
-    {
-      "titulo": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
-      "resumen": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo",
-      "enlace": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-      "medio": "Xataka",
-      "fecha": "2026-12-01T16:28:16Z"
     },
     {
       "titulo": "College Board dice que unos atacantes usaron IA para colarse en cuentas de estudiantes del SAT",
@@ -121,39 +156,11 @@
       "fecha": "2026-12-01T09:00:00Z"
     },
     {
-      "titulo": "Amazon lanza Quick Docs, Sheets y Slides: su apuesta por una ofimática gobernada por agentes de IA",
-      "resumen": "Amazon lanza AWS Quick Docs, Sheets y Slides, una ofimática nativa de IA donde los agentes editan dentro del archivo. Desde 20 $/usuario al mes.La noticia Amazon lanza Quick Docs, Sheets y Slides: su apuesta por una ofim",
-      "enlace": "https://wwwhatsnew.com/2026/12/01/amazon-aws-quick-docs-sheets-slides-ofimatica-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-01T03:00:00Z"
-    },
-    {
-      "titulo": "Google rectifica: ya podrás impedir que entrene su IA con tu actividad sin borrar tu historial",
-      "resumen": "Google permitirá excluir tu actividad en Búsqueda, Maps y Shopping del entrenamiento de su IA sin desactivar el historial. Rectifica su política de julio.La noticia Google rectifica: ya podrás impedir que entrene su IA c",
-      "enlace": "https://wwwhatsnew.com/2026/12/01/google-impedir-entrenamiento-ia-sin-borrar-historial/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-01T01:00:00Z"
-    },
-    {
-      "titulo": "Anthropic niega haber entrenado a Claude para sabotear el trabajo de los usuarios",
-      "resumen": "Anthropic niega que Claude esté entrenado para sabotear el trabajo de los usuarios y lo atribuye a un exceso de cautela en tareas largas.La noticia Anthropic niega haber entrenado a Claude para sabotear el trabajo de los",
-      "enlace": "https://wwwhatsnew.com/2026/11/30/anthropic-niega-claude-entrenado-sabotear-trabajo/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-30T13:00:00Z"
-    },
-    {
       "titulo": "Adobe abrirá sus programas a agentes de IA externos mediante MCP en 2027",
       "resumen": "Durante los últimos años, la inteligencia artificial generativa dentro de las herramientas de diseño y edición ha funcionado principalmente mediante cuadros de texto integrados que producen imágenes o rellenan fondos baj",
       "enlace": "https://blogthinkbig.com/adobe-mcp-agentes-ia-creative-cloud-2027",
       "medio": "Think Big",
       "fecha": "2026-11-30T10:24:56Z"
-    },
-    {
-      "titulo": "Una IA mejora la lectura de labios rellenando los huecos para reducir las interpretaciones ambiguas",
-      "resumen": "El KAIST crea DLLM-VSR, una IA que lee los labios resolviendo primero lo seguro y rellenando los huecos con el contexto. Baja el error al 19,4%.La noticia Una IA mejora la lectura de labios rellenando los huecos para red",
-      "enlace": "https://wwwhatsnew.com/2026/11/30/ia-lectura-labios-dllm-vsr-rellena-huecos-menos-errores/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-11-30T05:00:00Z"
     },
     {
       "titulo": "DXC presenta su nueva tecnología basada en Claude Mythos",
@@ -203,16 +210,16 @@
       "enlace": "https://www.computing.es/noticias/la-ia-generativa-acelera-la-creacion-de-contenidos-visuales-en-la-moda-ante-el-black-friday/",
       "medio": "Computing.es",
       "fecha": "2026-11-25T09:47:45Z"
-    },
-    {
-      "titulo": "Gemini 4 vs. Claude 5.2 vs. ChatGPT 6.2: ¿qué modelo de IA es mejor? [2027]",
-      "resumen": "Actualmente, prácticamente cada día se anuncia un nuevo modelo de IA o una mejor versión de un modelo ya existente. Cuesta seguir la pista, aunque hay tres nombres que destacan entre decenas de modelos, cada [&#8230;] Ge",
-      "enlace": "https://blogthinkbig.com/mejor-ia-2027-gemini-4-claude-5-2-gpt-6-2-chatgpt",
-      "medio": "Think Big",
-      "fecha": "2026-11-25T07:01:00Z"
     }
   ],
   "etica": [
+    {
+      "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
+      "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
+      "enlace": "https://www.computing.es/infraestructuras/la-venta-de-servidores-de-ia-impulsan-el-negocio-de-dell-technologies-y-el-crecimiento-de-otras-lineas-mas-tradicionales/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-03T12:44:59Z"
+    },
     {
       "titulo": "La música hecha por IA está desbordando las plataformas. ¿Debería Apple Music prohibirla?",
       "resumen": "Durante años, la guerra entre los servicios de música estuvo en la calidad. Tidal fue de los primeros en ofrecer música sin pérdida, Apple acabó trayéndola y Spotify siguió años yendo por libre. Pero hoy en día la guerra",
@@ -345,13 +352,6 @@
       "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
       "medio": "Xataka Android",
       "fecha": "2025-12-15T10:00:00Z"
-    },
-    {
-      "titulo": "Un hacker encontró riesgos en una baliza V16 muy vendida, la Help Flash IoT. Vodafone y la empresa fabricante han aclarado qué pasa",
-      "resumen": "Con el propósito de \"lograr una mejor en cuanto la seguridad vial y la reducción de accidentes\", ha nacido el dispositivo V16 que a partir del 1 de enero va a reemplazar a los tradicionales triángulos de preseñalización ",
-      "enlace": "https://www.genbeta.com/actualidad/creadores-baliza-v16-dgt-que-vodafone-vende-responden-al-escandalo-privacidad-que-experto-ha-destapado",
-      "medio": "Genbeta",
-      "fecha": "2025-12-11T12:32:00Z"
     }
   ]
 }
