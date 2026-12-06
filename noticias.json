@@ -1,6 +1,62 @@
 {
-  "actualizado": "2026-12-04T11:29:03Z",
+  "actualizado": "2026-12-06T03:42:50Z",
   "novedades": [
+    {
+      "titulo": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
+      "resumen": "Sí, Siri AI existe. Tardó en llegar, pero este año por fin ha debutado. Sin embargo, en la Unión Europea solo está disponible en Mac con macOS Golden Gate. Desde macOS 27.2, se puede usar en español y es lo que llevo hac",
+      "enlace": "https://www.applesfera.com/os-x/llevo-tres-meses-usando-siri-ai-mac-evolucion-enorme-deberes-hacer",
+      "medio": "Applesfera",
+      "fecha": "2026-12-05T16:00:24Z"
+    },
+    {
+      "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+      "resumen": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los ries",
+      "enlace": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+      "medio": "Xataka",
+      "fecha": "2026-12-05T11:00:26Z"
+    },
+    {
+      "titulo": "DoorDash confirma que unos atacantes usaron herramientas de IA para llegar a los datos de sus usuarios",
+      "resumen": "DoorDash admite una brecha en la que atacantes usaron herramientas de IA. Se expusieron nombres, teléfonos y direcciones; no dice a cuántos usuarios.La noticia DoorDash confirma que unos atacantes usaron herramientas de ",
+      "enlace": "https://wwwhatsnew.com/2026/12/05/doordash-brecha-datos-ataque-herramientas-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-05T11:00:00Z"
+    },
+    {
+      "titulo": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
+      "resumen": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medid",
+      "enlace": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+      "medio": "Xataka",
+      "fecha": "2026-12-05T10:00:00Z"
+    },
+    {
+      "titulo": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
+      "resumen": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT, Gemin",
+      "enlace": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+      "medio": "Xataka",
+      "fecha": "2026-12-05T09:00:26Z"
+    },
+    {
+      "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+      "resumen": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía p",
+      "enlace": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "medio": "Xataka",
+      "fecha": "2026-12-05T07:00:25Z"
+    },
+    {
+      "titulo": "Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del juego y que el creador siga mandando",
+      "resumen": "Google Labs lanza Pillowfort: juegos 2D y 3D con Gemini 4 que editas dibujando sobre la pantalla. Gratis en 7 países, sin España por ahora.La noticia Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del ju",
+      "enlace": "https://wwwhatsnew.com/2026/12/05/pillowfort-google-labs-crear-juegos-ia-gemini-4/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-05T07:00:00Z"
+    },
+    {
+      "titulo": "Las ineficiencias en el uso de la IA podrían costar al IBEX 35 más de 4.000 millones de euros en 2026",
+      "resumen": "Un estudio de Eraneos indica que España lidera la percepción de valor de la IA, pero la falta de directrices claras y de integración en los procesos dificulta aprovechar la inversión L'articolo Las ineficiencias en el us",
+      "enlace": "https://www.computing.es/senza-categoria/las-ineficiencias-en-el-uso-de-la-ia-podrian-costar-al-ibex-35-mas-de-4-000-millones-de-euros-en-2026/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-04T11:57:55Z"
+    },
     {
       "titulo": "ChatGPT se conecta con CapCut para editar vídeos a golpe de instrucciones de texto",
       "resumen": "ByteDance lanza un plugin que conecta ChatGPT con CapCut para editar vídeos con texto: guiones, montaje y subtítulos, desde la app de escritorio.La noticia ChatGPT se conecta con CapCut para editar vídeos a golpe de inst",
@@ -79,34 +135,6 @@
       "fecha": "2026-12-02T16:00:00Z"
     },
     {
-      "titulo": "Anthropic no ha conseguido comprar los datos de las biotech. Así que ha escogido otra vía: sentarse a su lado mientras trabajan",
-      "resumen": "\"Si licenciamos nuestros datos a Anthropic, ¿qué razón tenemos para existir?\". La pregunta es de Ron Alfa, CEO de Noetik, una empresa estadounidense de biotecnología e IA, en un reportaje de The Information sobre las bio",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T15:46:23Z"
-    },
-    {
-      "titulo": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
-      "resumen": "Tener a alguien que te consigue cualquier cosa parecía algo al alcance solo de los millonarios. Y la IA ha venido a democratizarlo con sus agentes, unas herramientas que pueden mirar hasta debajo de las piedras y que no ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T14:30:00Z"
-    },
-    {
-      "titulo": "Una locutora alquila su voz a la IA. Solo le llevó un día de grabación y ahora gana casi 5.000 dólares al mes sin decir una palabra",
-      "resumen": "Durante años, los actores de doblaje han visto cómo la inteligencia artificial aprendía a imitar aquello que les permitía ganarse la vida. Para muchos, la tecnología representa una amenaza existencial para su profesión. ",
-      "enlace": "https://www.xataka.com/empresas-y-economia/locutora-gana-casi-5-000-dolares-al-mes-alquilando-su-voz-a-empresas-ia-dia-grabacion-ahora-fuente-ingresos-abrir-boca",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T14:23:00Z"
-    },
-    {
-      "titulo": "Taiwán vota a favor de recuperar la energía nuclear en plena fiebre de la IA",
-      "resumen": "Hace apenas un año y medio, Taiwán desconectó su último reactor en funcionamiento en la central de Maanshan, convirtiéndose así en una isla libre de energía nuclear. Sin embargo, los taiwaneses han acudido a las urnas pa",
-      "enlace": "https://www.xataka.com/energia/taiwan-vota-volver-a-energia-nuclear-justo-cuando-ia-dispara-consumo-electrico-sus-fabricas-chips",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T13:07:00Z"
-    },
-    {
       "titulo": "Mientras otros intentan vendernos un dispositivo de IA, Claude ha entendido que el Apple Watch ya lo es",
       "resumen": "Los dispositivos de IA llevan un tiempo intentando abrirse paso y, de momento, ninguno ha acabado de funcionar. El AI Pin de Humane llegó en 2023 prometiendo sustituir al móvil y cerró poco más de un año después. El Rabb",
       "enlace": "https://www.applesfera.com/aplicaciones-watchos/podemos-ponerle-cuernos-a-siri-claude-llega-al-apple-watch",
@@ -135,25 +163,11 @@
       "fecha": "2026-12-01T18:21:01Z"
     },
     {
-      "titulo": "College Board dice que unos atacantes usaron IA para colarse en cuentas de estudiantes del SAT",
-      "resumen": "College Board, la organización del SAT, dice que unos atacantes accedieron a cuentas de estudiantes con herramientas de IA sofisticadas. Avisó al FBI.La noticia College Board dice que unos atacantes usaron IA para colars",
-      "enlace": "https://wwwhatsnew.com/2026/12/01/college-board-atacantes-ia-cuentas-estudiantes-sat/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-01T11:00:00Z"
-    },
-    {
       "titulo": "Legora aterriza en España con su sistema agéntico que hace más eficiente la labor de la abogacía",
       "resumen": "La compañía sueca, que ya cuenta con más de 8.000 usuarios en nuestro mercado, refuerza su apuesta por el mercado nacional con una plataforma de inteligencia artificial diseñada específicamente para abogados L'articolo L",
       "enlace": "https://www.computing.es/inteligencia-artificial/legora-aterriza-en-espana-con-su-sistema-agentico-que-hace-mas-eficiente-la-labor-de-la-abogacia/",
       "medio": "Computing.es",
       "fecha": "2026-12-01T09:26:07Z"
-    },
-    {
-      "titulo": "Obsidian no mete IA en su app: deja que sean los agentes quienes aprendan a usarla",
-      "resumen": "Obsidian no integra una IA propia: publica conectores de código abierto para que el agente que elijas (Claude, ChatGPT…) lea y gestione tus notas.La noticia Obsidian no mete IA en su app: deja que sean los agentes quiene",
-      "enlace": "https://wwwhatsnew.com/2026/12/01/obsidian-conectores-agentes-ia-notas-sin-asistente-propio/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-01T09:00:00Z"
     },
     {
       "titulo": "Adobe abrirá sus programas a agentes de IA externos mediante MCP en 2027",
@@ -196,20 +210,6 @@
       "enlace": "https://www.computing.es/inteligencia-artificial/la-ia-no-va-solo-de-automatizar-va-de-transformar-el-valor-del-trabajo/",
       "medio": "Computing.es",
       "fecha": "2026-11-26T08:00:00Z"
-    },
-    {
-      "titulo": "La música hecha por IA está desbordando las plataformas. ¿Debería Apple Music prohibirla?",
-      "resumen": "Durante años, la guerra entre los servicios de música estuvo en la calidad. Tidal fue de los primeros en ofrecer música sin pérdida, Apple acabó trayéndola y Spotify siguió años yendo por libre. Pero hoy en día la guerra",
-      "enlace": "https://www.applesfera.com/servicios-apple/ia-musica-era-problema-tidal-va-a-prohibirla-deberia-apple-music-hacer",
-      "medio": "Applesfera",
-      "fecha": "2026-11-25T16:00:00Z"
-    },
-    {
-      "titulo": "La IA generativa acelera la creación de contenidos visuales en la moda ante el Black Friday",
-      "resumen": "El comercio textil español llega a la campaña de Black Friday tras encadenar caídas de ventas en septiembre y octubre, mientras firmas del sector recurren a herramientas de inteligencia artificial L'articolo La IA genera",
-      "enlace": "https://www.computing.es/noticias/la-ia-generativa-acelera-la-creacion-de-contenidos-visuales-en-la-moda-ante-el-black-friday/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-25T09:47:45Z"
     }
   ],
   "etica": [
