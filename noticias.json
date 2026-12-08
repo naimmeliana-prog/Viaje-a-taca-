@@ -1,6 +1,118 @@
 {
-  "actualizado": "2026-12-06T03:42:50Z",
+  "actualizado": "2026-12-08T08:04:07Z",
   "novedades": [
+    {
+      "titulo": "OpenAI, Anthropic, Google y otras tres empresas de IA se comprometen a contratar auditores externos antes de fin de año, pero nadie fija cuándo deben terminar",
+      "resumen": "SpaceX, Google, Meta, Nvidia, OpenAI y Anthropic contratarán auditores de seguridad externos antes del 31 de diciembre. El pacto sigue siendo voluntario.La noticia OpenAI, Anthropic, Google y otras tres empresas de IA se",
+      "enlace": "https://wwwhatsnew.com/2026/12/08/empresas-ia-auditores-externos-31-diciembre-casa-blanca/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-08T03:00:00Z"
+    },
+    {
+      "titulo": "Amazon retira la mayoría de los juguetes con IA para niños, pero algunos siguen a la venta y otras tiendas no se han movido",
+      "resumen": "Amazon retira la mayoría de los juguetes con chatbot de IA para niños en EE. UU., pero algunos siguen a la venta y eBay y Google Shopping aún los ofrecen.La noticia Amazon retira la mayoría de los juguetes con IA para ni",
+      "enlace": "https://wwwhatsnew.com/2026/12/08/amazon-retira-juguetes-ia-ninos-siguen-venta/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-08T01:00:00Z"
+    },
+    {
+      "titulo": "DeepSeek, el gran defensor de la IA abierta, se reserva no publicar sus modelos más potentes",
+      "resumen": "DeepSeek publica una política que le permite no liberar los pesos de sus modelos más potentes si alcanzan la frontera en cuatro áreas de riesgo.La noticia DeepSeek, el gran defensor de la IA abierta, se reserva no public",
+      "enlace": "https://wwwhatsnew.com/2026/12/08/deepseek-politica-seguridad-no-publicar-modelos-potentes/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-07T23:00:00Z"
+    },
+    {
+      "titulo": "El FBI alerta de ataques automatizados con agentes de IA contra gobiernos e infraestructuras: cómo reconocerlos",
+      "resumen": "El FBI publica señales para detectar ciberataques automatizados con agentes de IA como ARTEX y pide automatizar la contención y frenar a las IA internas.La noticia El FBI alerta de ataques automatizados con agentes de IA",
+      "enlace": "https://wwwhatsnew.com/2026/12/07/fbi-aviso-ataques-agentes-ia-artex-como-detectarlos/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-07T18:00:00Z"
+    },
+    {
+      "titulo": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+      "resumen": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-07T12:30:00Z"
+    },
+    {
+      "titulo": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+      "resumen": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios. En su e",
+      "enlace": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "medio": "Xataka",
+      "fecha": "2026-12-07T11:00:00Z"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
+      "resumen": "Satya Nadella, consejero delegado de Microsoft, ha publicado uno de sus habituales ensayos en su perfil de X titulado \"Las dos fronteras de la inteligencia\". En él hace un interesante análisis sobre la importancia de sep",
+      "enlace": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-07T09:30:00Z"
+    },
+    {
+      "titulo": "Craig Federighi se planta ante reconstruir iOS para la era de la IA",
+      "resumen": "A John Ternus le corre prisa que Apple de un salto con la inteligencia artificial. El nuevo CEO de Apple se reunió a puerta cerrada con Craig Federighi (jefe de software), y le pidió acelerar e ir más allá de arreglar Si",
+      "enlace": "https://www.applesfera.com/ios/craig-federighi-se-planta-reconstruir-ios-para-era-ia",
+      "medio": "Applesfera",
+      "fecha": "2026-12-07T08:38:52Z"
+    },
+    {
+      "titulo": "Funcionarios de EE. UU. señalan a hackers vinculados a China en los ataques a la CIA, el FBI y Agricultura, hechos con la herramienta de IA Artex",
+      "resumen": "Funcionarios de EE. UU. atribuyen a hackers ligados a China intrusiones en la CIA, el FBI y Agricultura con Artex, un marco de IA. China lo niega.La noticia Funcionarios de EE. UU. señalan a hackers vinculados a China en",
+      "enlace": "https://wwwhatsnew.com/2026/12/07/hackers-china-artex-ia-ataques-cia-fbi-agricultura/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-06T23:00:00Z"
+    },
+    {
+      "titulo": "Chamberlain se reserva una licencia perpetua sobre lo que graban sus aparatos myQ y abre la puerta a entrenar IA con esos vídeos",
+      "resumen": "Los nuevos términos de myQ dan a Chamberlain una licencia perpetua sobre vídeos y datos de sus aparatos y permiten entrenar IA, sin exclusión garantizada.La noticia Chamberlain se reserva una licencia perpetua sobre lo q",
+      "enlace": "https://wwwhatsnew.com/2026/12/06/chamberlain-myq-licencia-perpetua-videos-entrenar-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-06T21:00:00Z"
+    },
+    {
+      "titulo": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
+      "resumen": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene q",
+      "enlace": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "medio": "Xataka",
+      "fecha": "2026-12-06T20:00:23Z"
+    },
+    {
+      "titulo": "OpenAI quemará 45.000 millones este año y sus ingresos llevan dos meses estancados, según las filtraciones previas a su salida a bolsa",
+      "resumen": "Filtraciones de WSJ, FT, The Information y Bloomberg: OpenAI quemará 45.000 millones en 2026 y sus ingresos anualizados siguen en 50.000 millones.La noticia OpenAI quemará 45.000 millones este año y sus ingresos llevan d",
+      "enlace": "https://wwwhatsnew.com/2026/12/06/openai-gasto-45000-millones-ingresos-estancados-salida-bolsa/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-06T19:00:00Z"
+    },
+    {
+      "titulo": "YouTube deja de pagar con las suscripciones la música hecha íntegramente con IA, pero no la saca de la plataforma",
+      "resumen": "YouTube excluye del reparto de suscripciones las canciones hechas al 100 % con IA y detecta voces clonadas, pero no las prohíbe como Tidal.La noticia YouTube deja de pagar con las suscripciones la música hecha íntegramen",
+      "enlace": "https://wwwhatsnew.com/2026/12/06/youtube-musica-ia-excluida-pagos-suscripciones/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-06T17:00:00Z"
+    },
+    {
+      "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+      "resumen": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando deliberada",
+      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+      "medio": "Xataka",
+      "fecha": "2026-12-06T14:30:25Z"
+    },
+    {
+      "titulo": "He encontrado la mejor manera de organizar el amigo invisible: dejar toda la planificación en manos de mi agente",
+      "resumen": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organiz",
+      "enlace": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+      "medio": "Xataka",
+      "fecha": "2026-12-06T13:00:00Z"
+    },
+    {
+      "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+      "resumen": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de ",
+      "enlace": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+      "medio": "Xataka",
+      "fecha": "2026-12-06T08:17:00Z"
+    },
     {
       "titulo": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
       "resumen": "Sí, Siri AI existe. Tardó en llegar, pero este año por fin ha debutado. Sin embargo, en la Unión Europea solo está disponible en Mac con macOS Golden Gate. Desde macOS 27.2, se puede usar en español y es lo que llevo hac",
@@ -9,11 +121,11 @@
       "fecha": "2026-12-05T16:00:24Z"
     },
     {
-      "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+      "titulo": "Bill Gates advierte: rehacer el software de bancos y hospitales en la era de la IA llevará \"cinco años de trabajo\"",
       "resumen": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los ries",
       "enlace": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
       "medio": "Xataka",
-      "fecha": "2026-12-05T11:00:26Z"
+      "fecha": "2026-12-05T11:00:00Z"
     },
     {
       "titulo": "DoorDash confirma que unos atacantes usaron herramientas de IA para llegar a los datos de sus usuarios",
@@ -23,7 +135,7 @@
       "fecha": "2026-12-05T11:00:00Z"
     },
     {
-      "titulo": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
+      "titulo": "Spotify etiqueta la música hecha con IA: YouTube va más allá y dejará de pagarla con las suscripciones",
       "resumen": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medid",
       "enlace": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
       "medio": "Xataka",
@@ -35,13 +147,6 @@
       "enlace": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
       "medio": "Xataka",
       "fecha": "2026-12-05T09:00:26Z"
-    },
-    {
-      "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
-      "resumen": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía p",
-      "enlace": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
-      "medio": "Xataka",
-      "fecha": "2026-12-05T07:00:25Z"
     },
     {
       "titulo": "Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del juego y que el creador siga mandando",
@@ -58,81 +163,11 @@
       "fecha": "2026-12-04T11:57:55Z"
     },
     {
-      "titulo": "ChatGPT se conecta con CapCut para editar vídeos a golpe de instrucciones de texto",
-      "resumen": "ByteDance lanza un plugin que conecta ChatGPT con CapCut para editar vídeos con texto: guiones, montaje y subtítulos, desde la app de escritorio.La noticia ChatGPT se conecta con CapCut para editar vídeos a golpe de inst",
-      "enlace": "https://wwwhatsnew.com/2026/12/04/chatgpt-capcut-plugin-editar-videos-instrucciones-texto/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-04T11:00:00Z"
-    },
-    {
-      "titulo": "OpenAI da marcha atrás y mantiene el acceso de Cursor a sus modelos tras pactar con SpaceX",
-      "resumen": "OpenAI revierte el corte de acceso a sus modelos para Cursor (ahora Grok Build) tras pactar con SpaceX, que compró la herramienta de programación.La noticia OpenAI da marcha atrás y mantiene el acceso de Cursor a sus mod",
-      "enlace": "https://wwwhatsnew.com/2026/12/04/openai-mantiene-acceso-cursor-grok-build-acuerdo-spacex/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-04T09:00:00Z"
-    },
-    {
-      "titulo": "Telegram prepara Dictator, un agente de IA que resume grupos y ordena tus chats",
-      "resumen": "Telegram prepara Dictator, un agente de IA para Mac que resume grupos, ordena tus chats y escribe al dictado. Aparece en las betas y aún no es oficial.La noticia Telegram prepara Dictator, un agente de IA que resume grup",
-      "enlace": "https://wwwhatsnew.com/2026/12/04/telegram-dictator-agente-ia-resume-grupos-chats/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-04T05:00:00Z"
-    },
-    {
-      "titulo": "Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya a criptografía poscuántica",
-      "resumen": "La NSA y ocho tecnológicas (Apple, Google, Amazon, Microsoft, OpenAI, Anthropic, Oracle y Cloudflare) piden migrar ya a criptografía poscuántica.La noticia Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya ",
-      "enlace": "https://wwwhatsnew.com/2026/12/04/nsa-tecnologicas-migrar-criptografia-poscuantica-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-04T01:00:00Z"
-    },
-    {
-      "titulo": "Ese grupo que nunca leo por pereza ya tiene quien lo lea por mí: el nuevo agente de Telegram es mi revisor con IA",
-      "resumen": "Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y dispuesto a presentar una novedad para Telegram con la que cambiar por completo el uso de la mensajería instantánea: Dictator. Es una aplicación de IA, d",
-      "enlace": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
-      "medio": "Xataka",
-      "fecha": "2026-12-03T15:00:00Z"
-    },
-    {
       "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
       "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
       "enlace": "https://www.computing.es/infraestructuras/la-venta-de-servidores-de-ia-impulsan-el-negocio-de-dell-technologies-y-el-crecimiento-de-otras-lineas-mas-tradicionales/",
       "medio": "Computing.es",
       "fecha": "2026-12-03T12:44:59Z"
-    },
-    {
-      "titulo": "Tenía un montón de vídeos y quería uno solo, listo para publicar. Conecté CapCut a ChatGPT para conseguirlo",
-      "resumen": "Grabar un vídeo solo es el primer paso, como escribir un borrador con lo que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar algo que valga la pena consumir. El contenido multimedia me cuesta ba",
-      "enlace": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
-      "medio": "Xataka",
-      "fecha": "2026-12-03T11:00:00Z"
-    },
-    {
-      "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
-      "resumen": "Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar pruebas públicas, sus publicaciones en X han desa",
-      "enlace": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
-      "medio": "Xataka",
-      "fecha": "2026-12-03T10:49:28Z"
-    },
-    {
-      "titulo": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
-      "resumen": "La NSA ha pedido una transición \"inmediata\" a la criptografía postcuántica después de que varias empresas de IA le hayan comunicado descubrimientos que afectan a algunos sistemas criptográficos actuales. No ha dicho quié",
-      "enlace": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
-      "medio": "Xataka",
-      "fecha": "2026-12-03T10:39:00Z"
-    },
-    {
-      "titulo": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
-      "resumen": "Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. D",
-      "enlace": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
-      "medio": "Xataka",
-      "fecha": "2026-12-03T10:24:00Z"
-    },
-    {
-      "titulo": "Me fui a dormir con una lista de recados y mi Dot de ChatGPT los hizo por mí. Lo que me pidió a cambio no fue dinero",
-      "resumen": "Siempre es un buen momento para probar un agente de IA más. Si mi ordenador no explota antes, y mientras mis tokens aguanten, yo seguiré poniendo a prueba todo lo que va saliendo en cuestión de asistentes avanzados de IA",
-      "enlace": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
-      "medio": "Xataka",
-      "fecha": "2026-12-02T16:00:00Z"
     },
     {
       "titulo": "Mientras otros intentan vendernos un dispositivo de IA, Claude ha entendido que el Apple Watch ya lo es",
@@ -175,41 +210,6 @@
       "enlace": "https://blogthinkbig.com/adobe-mcp-agentes-ia-creative-cloud-2027",
       "medio": "Think Big",
       "fecha": "2026-11-30T10:24:56Z"
-    },
-    {
-      "titulo": "DXC presenta su nueva tecnología basada en Claude Mythos",
-      "resumen": "Frontier Code Assurance es el nuevo servicio gestionado de seguridad de código de DXC Technology basado en Claude Mythos L'articolo DXC presenta su nueva tecnología basada en Claude Mythos proviene da Computing.",
-      "enlace": "https://www.computing.es/seguridad/dxc-presenta-su-nueva-tecnologia-basada-en-claude-mythos/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-27T10:33:45Z"
-    },
-    {
-      "titulo": "Infraestructura soberana y velocidad a escala zettabyte: la estrategia de NetApp para liderar la era de la IA",
-      "resumen": "César Cernuda, presidente mundial de la compañía, inauguró una nueva edición de Insight en España, un encuentro en el que NetApp dio a conocer su hoja de ruta y sus novedades tecnológicas L'articolo Infraestructura sober",
-      "enlace": "https://www.computing.es/infraestructuras/infraestructura-soberana-y-velocidad-a-escala-zettabyte-la-estrategia-de-netapp-para-liderar-la-era-de-la-ia/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-26T15:10:01Z"
-    },
-    {
-      "titulo": "Julio Saíz (Alhambra IT): «La adopción de la IA y el multicloud exigen soberanía del dato y control del ROI»",
-      "resumen": "El responsable de Desarrollo de Negocio de Alhambra IT, Julio Saíz, analiza con BPS la madurez de las organizaciones al seleccionar sus entornos en la nube L'articolo Julio Saíz (Alhambra IT): «La adopción de la IA y el ",
-      "enlace": "https://www.computing.es/cloud/julio-saiz-alhambra-it-la-adopcion-de-la-ia-y-el-multicloud-exigen-soberania-del-dato-y-control-del-roi/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-26T12:40:25Z"
-    },
-    {
-      "titulo": "De la fábrica de IA a la fábrica inteligente: La próxima era de industrialización en el edge",
-      "resumen": "La IA física permite que las máquinas y los sistemas autónomos perciban su entorno, razonen y actúen en el mundo real. Esta capacidad supone un avance importante L'articolo De la fábrica de IA a la fábrica inteligente: L",
-      "enlace": "https://www.computing.es/movilidad/de-la-fabrica-de-ia-a-la-fabrica-inteligente-la-proxima-era-de-industrializacion-en-el-edge/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-26T11:52:31Z"
-    },
-    {
-      "titulo": "La IA no va solo de automatizar: va de transformar el valor del trabajo",
-      "resumen": "Jorge Alonso, Workiva, analiza cómo la IA va más allá de la automatización y el ahorro de costes para convertirse en una palanca de transformación empresarial L'articolo La IA no va solo de automatizar: va de transformar",
-      "enlace": "https://www.computing.es/inteligencia-artificial/la-ia-no-va-solo-de-automatizar-va-de-transformar-el-valor-del-trabajo/",
-      "medio": "Computing.es",
-      "fecha": "2026-11-26T08:00:00Z"
     }
   ],
   "etica": [
