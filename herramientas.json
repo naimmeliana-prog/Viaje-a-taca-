@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 7
+    "intentos_web": 8
   },
   {
     "nombre": "AgentLoop",
@@ -12343,7 +12343,7 @@
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Pickle Browser",
@@ -22374,7 +22374,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 15
+    "intentos_web": 16
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22773,7 +22773,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 16
+    "intentos_web": 17
   },
   {
     "nombre": "Quest",
@@ -25900,7 +25900,7 @@
     "fecha_agregado": "2026-12-04",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "MiniMax M4",
@@ -26136,7 +26136,7 @@
     "fecha_agregado": "2026-12-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Marsell",
@@ -26225,7 +26225,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Chronos-3",
@@ -26439,7 +26439,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Sonura 1.0",
@@ -26501,7 +26501,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "ResolveX",
@@ -26530,6 +26530,130 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-08",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "MiniMax Code",
+    "descripcion": "Herramienta de codificación que actúa como un harness y un agente de escritorio, optimizada para ser eficiente en tokens.",
+    "tipo": "Asistente de programación",
+    "precio": "Freemium",
+    "funciones": [
+      "Análisis de código en tiempo real",
+      "Generación y corrección de código",
+      "Ejecución de tareas de desarrollo",
+      "Agentes de escritorio para flujos de trabajo",
+      "Optimización de uso de tokens"
+    ],
+    "caracteristicas": [
+      "Diseñado para eficiencia de tokens",
+      "Interfaz de escritorio",
+      "Integración con entornos de codificación",
+      "Soporte para múltiples lenguajes",
+      "Orientado a agentes"
+    ],
+    "etica": "La herramienta se centra en eficiencia técnica, pero su uso debe respetar la privacidad de los datos de código y evitar sesgos en las sugerencias.",
+    "limite_gratis": "El plan gratuito limita el número de tareas de agente y funciones de optimización.",
+    "web": "https://www.producthunt.com/products/minimax",
+    "compania": "Desconocida",
+    "id": "minimax-code-92aaec",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-10",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Smooth AI",
+    "descripcion": "Asistente de IA en tiempo real para profesionales globales, que ayuda en la productividad y la toma de decisiones.",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Freemium",
+    "funciones": [
+      "Asistencia en tiempo real",
+      "Generación de informes",
+      "Análisis de datos",
+      "Automatización de tareas",
+      "Chat en múltiples canales"
+    ],
+    "caracteristicas": [
+      "Tiempo real",
+      "Acceso global",
+      "Integraciones con herramientas profesionales",
+      "Interfaz multilingüe",
+      "Personalización por usuario"
+    ],
+    "etica": "Debe garantizar la privacidad de la información profesional y mitigar sesgos en los resultados generados por la IA.",
+    "limite_gratis": "El plan gratuito limita el número de consultas y funciones avanzadas.",
+    "web": "https://www.producthunt.com/products/smooth-ai-2",
+    "compania": "Desconocida",
+    "id": "smooth-ai-d5c11c",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-10",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "AI Race 2026",
+    "descripcion": "Plataforma para revivir la evolución de la IA en 2026 y predecir al ganador de 2027.",
+    "tipo": "Agentes IA",
+    "precio": "Gratuito",
+    "funciones": [
+      "Seguimiento de la evolución de modelos de IA",
+      "Comparación de modelos",
+      "Predicción del ganador 2027",
+      "Clasificación de modelos",
+      "Historial de evaluaciones"
+    ],
+    "caracteristicas": [
+      "Actualizaciones continuas",
+      "Indicadores de rendimiento",
+      "Ranking de modelos",
+      "Análisis comparativo",
+      "Predicciones"
+    ],
+    "etica": "La evaluación de modelos debe ser transparente y auditable para evitar sesgos en la clasificación.",
+    "limite_gratis": "El plan gratuito ofrece acceso básico a la información y clasificación.",
+    "web": "https://www.producthunt.com/products/arena-5",
+    "compania": "Desconocida",
+    "id": "ai-race-2026-063628",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-10",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Sky by SKYLARK",
+    "descripcion": "Concierge de IA para viajes de lujo, que ofrece recomendaciones de hoteles y asistencia personalizada.",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Freemium",
+    "funciones": [
+      "Recomendaciones de hoteles de lujo",
+      "Búsqueda de destinos",
+      "Planificación de itinerarios",
+      "Reservas de viajes",
+      "Asistencia en idiomas"
+    ],
+    "caracteristicas": [
+      "Enfoque en hoteles de lujo",
+      "Asistencia personalizada",
+      "Integración con reservas",
+      "Soporte multilingüe",
+      "Recomendaciones basadas en preferencias"
+    ],
+    "etica": "Debe proteger la privacidad de los datos de viaje y evitar sesgos en las recomendaciones de hoteles.",
+    "limite_gratis": "El plan gratuito limita el número de reservas y destinos recomendados.",
+    "web": "https://www.producthunt.com/products/sky-by-skylark",
+    "compania": "Desconocida",
+    "id": "sky-by-skylark-67fbe3",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1

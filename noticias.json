@@ -1,6 +1,132 @@
 {
-  "actualizado": "2026-12-08T08:04:07Z",
+  "actualizado": "2026-12-10T11:03:31Z",
   "novedades": [
+    {
+      "titulo": "\"Entre cientos y miles de millones de dólares\": ya sabemos el coste estimado de Anthropic para romper el cifrado ECC",
+      "resumen": "Cuando la NSA lanzó la semana pasada una inusual alerta pública y nueve gigantes tecnológicos (de Google y Apple a Microsoft, Meta o Cloudflare) pidieron en bloque migrar cuanto antes al cifrado poscuántico, muchos nos q",
+      "enlace": "https://www.xataka.com/empresas-y-economia/cientos-miles-millones-dolares-sabemos-coste-estimado-anthropic-para-romper-cifrado-ecc",
+      "medio": "Xataka",
+      "fecha": "2026-12-10T09:52:21Z"
+    },
+    {
+      "titulo": "2027: la IA estará en todas partes. La ventaja competitiva estará en cómo la utilicemos",
+      "resumen": "De la democratización de la inteligencia artificial a su aplicación fiable y efectiva en las operaciones empresariales L'articolo 2027: la IA estará en todas partes. La ventaja competitiva estará en cómo la utilicemos pr",
+      "enlace": "https://www.computing.es/inteligencia-artificial/2027-la-ia-estara-en-todas-partes-la-ventaja-competitiva-estara-en-como-la-utilicemos/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-10T08:15:00Z"
+    },
+    {
+      "titulo": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
+      "resumen": "Microsoft afirma que los agentes de IA han empezado a intercambiar información en un formato que las personas simplemente no pueden leer. El presidente de la compañía, Brad Smith, lo llama \"neuralese\" y lo incluye entre ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
+      "medio": "Xataka",
+      "fecha": "2026-12-10T07:01:19Z"
+    },
+    {
+      "titulo": "Así es el misterioso internet secreto y privado que ha creado Google para entrenar su propia IA",
+      "resumen": "Estamos acostumbrados a que en internet todo cambia muy rápido. Pero esto no impide tomar ciertas precauciones. Sin ir más lejos. En desarrollo web, existen varias versiones de la página que estás visitando. Cuando se [&",
+      "enlace": "https://blogthinkbig.com/internet-falsa-google-pruebas-ia-mirror-dimension",
+      "medio": "Think Big",
+      "fecha": "2026-12-09T16:30:00Z"
+    },
+    {
+      "titulo": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
+      "resumen": "Si la mayoría consultamos gran parte de las dudas con un chatbot basado en inteligencia artificial, los agentes de IA están haciéndose su hueco en lo que respecta a la asistencia directa. Pueden ser muy útiles por dos ra",
+      "enlace": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-09T15:00:59Z"
+    },
+    {
+      "titulo": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
+      "resumen": "Durante décadas, los servicios de espionaje de EEUU han cumplido una regla no escrita: los secretos que la agencia de inteligencia consigue en el extranjero sirven a los objetivos del Gobierno, no de las empresas del paí",
+      "enlace": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
+      "medio": "Xataka",
+      "fecha": "2026-12-09T14:16:00Z"
+    },
+    {
+      "titulo": "Microsoft ha pedido que regulen la IA. Lo que de verdad propone es que el control pase por su nube",
+      "resumen": "Anoche contamos en Xataka los límites que Microsoft quiere poner a la IA, empezando por prohibir por ley las aplicaciones diseñadas para romper el cifrado y terminando por la automejora recursiva sin control humano. Es l",
+      "enlace": "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube",
+      "medio": "Xataka",
+      "fecha": "2026-12-09T12:46:52Z"
+    },
+    {
+      "titulo": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local potente y muy, muy rápida",
+      "resumen": "Cuando la RTX 5090 apareció en escena en enero de 2025 lo hizo poniéndonos a todos los dientes largos: era una absoluta bestia para videojuegos, pero pronto comenzó a convertirse en algo aún más interesante en los tiempo",
+      "enlace": "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida",
+      "medio": "Xataka",
+      "fecha": "2026-12-09T12:00:00Z"
+    },
+    {
+      "titulo": "Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni de inteligencia artificial",
+      "resumen": "La carrera por la inteligencia artificial no se libra exclusivamente en los laboratorios donde se entrenan los modelos ni en las fábricas donde se producen los semiconductores. También tiene lugar en una industria con dé",
+      "enlace": "https://www.xataka.com/empresas-y-economia/samsung-acaba-anunciar-mayor-compra-su-historia-no-empresa-chips-inteligencia-artificial",
+      "medio": "Xataka",
+      "fecha": "2026-12-09T10:44:20Z"
+    },
+    {
+      "titulo": "Anthropic actualiza las condiciones de uso de Claude y prohíbe utilizarlo para “vulnerar la criptografía de uso generalizado”",
+      "resumen": "El horno no está para bollos en materia de ciberseguridad últimamente, y Anthropic tiene ahora nuevas normas sobre lo que se le puede pedir a Claude en este aspecto. Y es que desde el martes, la Política de Uso de la emp",
+      "enlace": "https://www.xataka.com/seguridad/anthropic-actualiza-condiciones-uso-claude-prohibe-utilizarlo-para-vulnerar-criptografia-uso-generalizado",
+      "medio": "Xataka",
+      "fecha": "2026-12-09T10:10:00Z"
+    },
+    {
+      "titulo": "The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos casi palabra por palabra",
+      "resumen": "The New York Times demanda a SpaceX por usar sus artículos para entrenar Grok y acusa al chatbot de reproducirlos casi literalmente.La noticia The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos cas",
+      "enlace": "https://wwwhatsnew.com/2026/12/09/new-york-times-demanda-spacex-grok-derechos-autor/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-09T09:00:00Z"
+    },
+    {
+      "titulo": "Claude Meetings convierte al asistente de Anthropic en un participante activo de las videollamadas",
+      "resumen": "Anthropic ha anunciado el lanzamiento en fase beta de Claude Meetings, una función que integra su modelo de inteligencia artificial directamente en las reuniones por vídeo como un asistente visible. Presentada el 12 de n",
+      "enlace": "https://blogthinkbig.com/claude-meetings-asistente-ia-videollamadas-anthropic",
+      "medio": "Think Big",
+      "fecha": "2026-12-09T08:57:00Z"
+    },
+    {
+      "titulo": "La inteligencia artificial ya actúa por las empresas, pero ¿quién responde cuando se equivoca?",
+      "resumen": "Según Gartner, el 40% de las aplicaciones empresariales incorporarán agentes de IA específicos para determinadas tareas a finales de 2026, frente a menos del 5% en 2025 L'articolo La inteligencia artificial ya actúa por ",
+      "enlace": "https://www.computing.es/inteligencia-artificial/la-inteligencia-artificial-ya-actua-por-las-empresas-pero-quien-responde-cuando-se-equivoca/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-09T08:30:00Z"
+    },
+    {
+      "titulo": "El 36% de las grandes empresas europeas ya ha superado su presupuesto anual para el uso de IA",
+      "resumen": "El 79% del gasto en tokens, la unidad con la que se mide y factura el uso de los modelos de IA, todavía no puede vincularse a resultados financieros cuantificables, según un estudio de Accenture L'articolo El 36% de las ",
+      "enlace": "https://www.computing.es/inteligencia-artificial/el-36-de-las-grandes-empresas-europeas-ya-ha-superado-su-presupuesto-anual-para-el-uso-de-ia/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-09T08:08:00Z"
+    },
+    {
+      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "resumen": "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertí",
+      "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "medio": "Xataka",
+      "fecha": "2026-12-08T20:00:26Z"
+    },
+    {
+      "titulo": "Muse, el agente de IA de Meta, ya está disponible en España y el resto de la Unión Europea",
+      "resumen": "Meta lanza Muse en la UE: su agente de IA reserva, compra y reclama en tu nombre desde una app o WhatsApp, pero sin socios europeos anunciados.La noticia Muse, el agente de IA de Meta, ya está disponible en España y el r",
+      "enlace": "https://wwwhatsnew.com/2026/12/08/meta-muse-agente-ia-union-europea-espana/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-08T19:00:00Z"
+    },
+    {
+      "titulo": "OpenAI afirma que su IA ha refutado la conjetura de Poincaré en cuatro dimensiones: qué está demostrado y qué no",
+      "resumen": "OpenAI dice que su IA ha refutado la conjetura de Poincaré suave en 4D. Qué afirma, qué está formalizado y qué falta por verificar.La noticia OpenAI afirma que su IA ha refutado la conjetura de Poincaré en cuatro dimensi",
+      "enlace": "https://wwwhatsnew.com/2026/12/08/openai-conjetura-poincare-cuatro-dimensiones-esferas-exoticas/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-08T17:00:00Z"
+    },
+    {
+      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+      "resumen": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o me",
+      "enlace": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+      "medio": "Xataka",
+      "fecha": "2026-12-08T10:00:00Z"
+    },
     {
       "titulo": "OpenAI, Anthropic, Google y otras tres empresas de IA se comprometen a contratar auditores externos antes de fin de año, pero nadie fija cuándo deben terminar",
       "resumen": "SpaceX, Google, Meta, Nvidia, OpenAI y Anthropic contratarán auditores de seguridad externos antes del 31 de diciembre. El pacto sigue siendo voluntario.La noticia OpenAI, Anthropic, Google y otras tres empresas de IA se",
@@ -30,27 +156,6 @@
       "fecha": "2026-12-07T18:00:00Z"
     },
     {
-      "titulo": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
-      "resumen": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
-      "medio": "Xataka",
-      "fecha": "2026-12-07T12:30:00Z"
-    },
-    {
-      "titulo": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
-      "resumen": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios. En su e",
-      "enlace": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
-      "medio": "Xataka",
-      "fecha": "2026-12-07T11:00:00Z"
-    },
-    {
-      "titulo": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
-      "resumen": "Satya Nadella, consejero delegado de Microsoft, ha publicado uno de sus habituales ensayos en su perfil de X titulado \"Las dos fronteras de la inteligencia\". En él hace un interesante análisis sobre la importancia de sep",
-      "enlace": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
-      "medio": "Xataka",
-      "fecha": "2026-12-07T09:30:00Z"
-    },
-    {
       "titulo": "Craig Federighi se planta ante reconstruir iOS para la era de la IA",
       "resumen": "A John Ternus le corre prisa que Apple de un salto con la inteligencia artificial. El nuevo CEO de Apple se reunió a puerta cerrada con Craig Federighi (jefe de software), y le pidió acelerar e ir más allá de arreglar Si",
       "enlace": "https://www.applesfera.com/ios/craig-federighi-se-planta-reconstruir-ios-para-era-ia",
@@ -72,13 +177,6 @@
       "fecha": "2026-12-06T21:00:00Z"
     },
     {
-      "titulo": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
-      "resumen": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene q",
-      "enlace": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
-      "medio": "Xataka",
-      "fecha": "2026-12-06T20:00:23Z"
-    },
-    {
       "titulo": "OpenAI quemará 45.000 millones este año y sus ingresos llevan dos meses estancados, según las filtraciones previas a su salida a bolsa",
       "resumen": "Filtraciones de WSJ, FT, The Information y Bloomberg: OpenAI quemará 45.000 millones en 2026 y sus ingresos anualizados siguen en 50.000 millones.La noticia OpenAI quemará 45.000 millones este año y sus ingresos llevan d",
       "enlace": "https://wwwhatsnew.com/2026/12/06/openai-gasto-45000-millones-ingresos-estancados-salida-bolsa/",
@@ -86,74 +184,11 @@
       "fecha": "2026-12-06T19:00:00Z"
     },
     {
-      "titulo": "YouTube deja de pagar con las suscripciones la música hecha íntegramente con IA, pero no la saca de la plataforma",
-      "resumen": "YouTube excluye del reparto de suscripciones las canciones hechas al 100 % con IA y detecta voces clonadas, pero no las prohíbe como Tidal.La noticia YouTube deja de pagar con las suscripciones la música hecha íntegramen",
-      "enlace": "https://wwwhatsnew.com/2026/12/06/youtube-musica-ia-excluida-pagos-suscripciones/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-06T17:00:00Z"
-    },
-    {
-      "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
-      "resumen": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando deliberada",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-      "medio": "Xataka",
-      "fecha": "2026-12-06T14:30:25Z"
-    },
-    {
-      "titulo": "He encontrado la mejor manera de organizar el amigo invisible: dejar toda la planificación en manos de mi agente",
-      "resumen": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organiz",
-      "enlace": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-      "medio": "Xataka",
-      "fecha": "2026-12-06T13:00:00Z"
-    },
-    {
-      "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-      "resumen": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de ",
-      "enlace": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
-      "medio": "Xataka",
-      "fecha": "2026-12-06T08:17:00Z"
-    },
-    {
       "titulo": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
       "resumen": "Sí, Siri AI existe. Tardó en llegar, pero este año por fin ha debutado. Sin embargo, en la Unión Europea solo está disponible en Mac con macOS Golden Gate. Desde macOS 27.2, se puede usar en español y es lo que llevo hac",
       "enlace": "https://www.applesfera.com/os-x/llevo-tres-meses-usando-siri-ai-mac-evolucion-enorme-deberes-hacer",
       "medio": "Applesfera",
       "fecha": "2026-12-05T16:00:24Z"
-    },
-    {
-      "titulo": "Bill Gates advierte: rehacer el software de bancos y hospitales en la era de la IA llevará \"cinco años de trabajo\"",
-      "resumen": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los ries",
-      "enlace": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
-      "medio": "Xataka",
-      "fecha": "2026-12-05T11:00:00Z"
-    },
-    {
-      "titulo": "DoorDash confirma que unos atacantes usaron herramientas de IA para llegar a los datos de sus usuarios",
-      "resumen": "DoorDash admite una brecha en la que atacantes usaron herramientas de IA. Se expusieron nombres, teléfonos y direcciones; no dice a cuántos usuarios.La noticia DoorDash confirma que unos atacantes usaron herramientas de ",
-      "enlace": "https://wwwhatsnew.com/2026/12/05/doordash-brecha-datos-ataque-herramientas-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-05T11:00:00Z"
-    },
-    {
-      "titulo": "Spotify etiqueta la música hecha con IA: YouTube va más allá y dejará de pagarla con las suscripciones",
-      "resumen": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medid",
-      "enlace": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
-      "medio": "Xataka",
-      "fecha": "2026-12-05T10:00:00Z"
-    },
-    {
-      "titulo": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
-      "resumen": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT, Gemin",
-      "enlace": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
-      "medio": "Xataka",
-      "fecha": "2026-12-05T09:00:26Z"
-    },
-    {
-      "titulo": "Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del juego y que el creador siga mandando",
-      "resumen": "Google Labs lanza Pillowfort: juegos 2D y 3D con Gemini 4 que editas dibujando sobre la pantalla. Gratis en 7 países, sin España por ahora.La noticia Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del ju",
-      "enlace": "https://wwwhatsnew.com/2026/12/05/pillowfort-google-labs-crear-juegos-ia-gemini-4/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-05T07:00:00Z"
     },
     {
       "titulo": "Las ineficiencias en el uso de la IA podrían costar al IBEX 35 más de 4.000 millones de euros en 2026",
@@ -175,44 +210,23 @@
       "enlace": "https://www.applesfera.com/aplicaciones-watchos/podemos-ponerle-cuernos-a-siri-claude-llega-al-apple-watch",
       "medio": "Applesfera",
       "fecha": "2026-12-02T13:00:00Z"
-    },
-    {
-      "titulo": "Amazon Ergo: el modelo de pesos abiertos con el que AWS quiere competir en programación y silicio propio",
-      "resumen": "Durante meses, el sector tecnológico dio por hecho que Amazon había dado un paso atrás en el desarrollo de modelos fundacionales propios tras recortar parte de su investigación en inteligencia artificial general y apoyar",
-      "enlace": "https://blogthinkbig.com/amazon-ergo-modelo-pesos-abiertos-aws-trainium3sr",
-      "medio": "Think Big",
-      "fecha": "2026-12-02T12:08:06Z"
-    },
-    {
-      "titulo": "Arturo Pérez-Reverte, escritor, sobre la IA: “Fui educado para un mundo que ya no existe, y veo ahora cómo se derrumba con curiosidad científica”",
-      "resumen": "Arturo Pérez-Reverte iba a hablar de literatura. Pero en esta entrevista ha acabado disertando sobre las novelas escritas con la inteligencia artificial. Jorge Bustos ha recordado la polémica que han generado las novelas",
-      "enlace": "https://www.genbeta.com/inteligencia-artificial/arturo-perez-reverte-escritor-ia-fui-educado-para-mundo-que-no-existe-veo-ahora-como-se-derrumba-curiosidad-cientifica",
-      "medio": "Genbeta",
-      "fecha": "2026-12-02T10:00:28Z"
-    },
-    {
-      "titulo": "¿Qué IA te da más por menos dinero? ChatGPT vs Claude vs Gemini",
-      "resumen": "La mayoría de quienes usamos inteligencia artificial prácticamente a diario optamos por las opciones gratuitas. Pero muchos han dado el salto a la suscripción de pago. Motivos hay para elegir. Las suscripciones de pago d",
-      "enlace": "https://blogthinkbig.com/que-ia-da-mas-por-menos-ia-mas-barata-equilibrada",
-      "medio": "Think Big",
-      "fecha": "2026-12-01T18:21:01Z"
-    },
-    {
-      "titulo": "Legora aterriza en España con su sistema agéntico que hace más eficiente la labor de la abogacía",
-      "resumen": "La compañía sueca, que ya cuenta con más de 8.000 usuarios en nuestro mercado, refuerza su apuesta por el mercado nacional con una plataforma de inteligencia artificial diseñada específicamente para abogados L'articolo L",
-      "enlace": "https://www.computing.es/inteligencia-artificial/legora-aterriza-en-espana-con-su-sistema-agentico-que-hace-mas-eficiente-la-labor-de-la-abogacia/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-01T09:26:07Z"
-    },
-    {
-      "titulo": "Adobe abrirá sus programas a agentes de IA externos mediante MCP en 2027",
-      "resumen": "Durante los últimos años, la inteligencia artificial generativa dentro de las herramientas de diseño y edición ha funcionado principalmente mediante cuadros de texto integrados que producen imágenes o rellenan fondos baj",
-      "enlace": "https://blogthinkbig.com/adobe-mcp-agentes-ia-creative-cloud-2027",
-      "medio": "Think Big",
-      "fecha": "2026-11-30T10:24:56Z"
     }
   ],
   "etica": [
+    {
+      "titulo": "The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos casi palabra por palabra",
+      "resumen": "The New York Times demanda a SpaceX por usar sus artículos para entrenar Grok y acusa al chatbot de reproducirlos casi literalmente.La noticia The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos cas",
+      "enlace": "https://wwwhatsnew.com/2026/12/09/new-york-times-demanda-spacex-grok-derechos-autor/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-09T09:00:00Z"
+    },
+    {
+      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "resumen": "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertí",
+      "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "medio": "Xataka",
+      "fecha": "2026-12-08T20:00:26Z"
+    },
     {
       "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
       "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
@@ -338,20 +352,6 @@
       "enlace": "https://www.xataka.com/robotica-e-ia/que-sepamos-agencia-que-supervisa-ia-espana-no-esta-supervisando-nada-que-tiene-laboratorio-ideas",
       "medio": "Xataka",
       "fecha": "2026-05-07T11:46:26Z"
-    },
-    {
-      "titulo": "Apple lleva años montando un sistema de salud paralelo a la sanidad pública. La pregunta es si la sanidad pública hará algo con ello",
-      "resumen": "Llevo años sin llevar reloj de ningún tipo en la muñeca. En parte por comodidad, en parte por no tener un dispositivo más con el que distraerme. Lo paradójico es que cada vez me parece más recomendable llevar o regalar u",
-      "enlace": "https://www.xataka.com/empresas-y-economia/apple-lleva-anos-montando-sistema-salud-paralelo-a-sanidad-publica-pregunta-sanidad-publica-hara-algo-ello",
-      "medio": "Xataka",
-      "fecha": "2026-03-01T10:30:56Z"
-    },
-    {
-      "titulo": "Siempre juego con los ajustes de privacidad de las apps que más uso. No esperaba tener esta consecuencia",
-      "resumen": "Desde el mítico ‘Spotify Wrapped’ a los nuevos ‘YouTube Recap’ o el resumen de Google Fotos, parece que las apps tienen mucho interés en eso de mostrarnos cómo ha sido nuestro año, qué es lo que más nos interesa o qué ha",
-      "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
-      "medio": "Xataka Android",
-      "fecha": "2025-12-15T10:00:00Z"
     }
   ]
 }
