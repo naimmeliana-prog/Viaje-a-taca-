@@ -1,6 +1,125 @@
 {
-  "actualizado": "2026-12-10T11:03:31Z",
+  "actualizado": "2026-12-12T12:08:46Z",
   "novedades": [
+    {
+      "titulo": "Google DeepMind presenta dos modelos de IA que podrían desatascar la red eléctrica en milisegundos",
+      "resumen": "DeepMind presenta CANOS-PST y CANOS-Switch, dos modelos de IA que reducen la congestión de la red eléctrica en milisegundos. Solo en simulación.La noticia Google DeepMind presenta dos modelos de IA que podrían desatascar",
+      "enlace": "https://wwwhatsnew.com/2026/12/12/deepmind-canos-ia-congestion-red-electrica/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-12T11:00:00Z"
+    },
+    {
+      "titulo": "OpenAI lanza GPT-6.3 Astra: entiende vídeo y audio sin pasar por transcripciones y puede trabajar solo durante horas",
+      "resumen": "OpenAI lanza GPT-6.3 Astra: entiende audio y vídeo sin transcribir, trabaja solo durante horas y es mejor explotando fallos, según su ficha.La noticia OpenAI lanza GPT-6.3 Astra: entiende vídeo y audio sin pasar por tran",
+      "enlace": "https://wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-12T01:00:00Z"
+    },
+    {
+      "titulo": "Nvidia tiene un problema con el contrabando de chips en China. Huang tiene una solución radical: no venderlos",
+      "resumen": "Nvidia se ha convertido en la principal proveedora de chips para entrenar y ejecutar la IA en los centros de datos. El problema es que, una vez vendidos, la empresa pierde todo el control sobre su destino final y, tal y ",
+      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-11T14:30:00Z"
+    },
+    {
+      "titulo": "Google lanza Gemini Transcribe 1 y Transcribe Live 1: transcripción de hasta ocho horas y subtítulos en todo YouTube",
+      "resumen": "Google lanza Gemini Transcribe 1 y Transcribe Live 1: transcripción de audios de hasta 8 horas, 1.000 términos propios y subtítulos de YouTube.La noticia Google lanza Gemini Transcribe 1 y Transcribe Live 1: transcripció",
+      "enlace": "https://wwwhatsnew.com/2026/12/11/gemini-transcribe-1-live-transcripcion-voz-youtube/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-11T14:00:00Z"
+    },
+    {
+      "titulo": "Personotecnia: por qué el trato humano diferencia a las empresas en la era de la IA",
+      "resumen": "Una operación bancaria sencilla que no funciona en la aplicación móvil, tampoco con el asistente virtual ni con el agente telefónico, y que termina con el intento de vender un seguro de salud a una [&#8230;] Personotecni",
+      "enlace": "https://blogthinkbig.com/personotecnia-trato-humano-inteligencia-artificial",
+      "medio": "Think Big",
+      "fecha": "2026-12-11T12:25:43Z"
+    },
+    {
+      "titulo": "Dario Amodei, CEO de Anthropic, lanza un dardo indirecto a Jensen Huang y a Mark Zuckerberg: \"No creo que entiendan la naturaleza de estos sistemas\"",
+      "resumen": "En una entrevista para el programa 60 Minutes de la CBS, Dario Amodei, CEO de Anthropic, quiso poner algunos puntos sobre las íes al referirse a ciertos pesos pesados de la industria. Durante la charla sostuvo que los ej",
+      "enlace": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
+      "medio": "Xataka",
+      "fecha": "2026-12-11T11:59:24Z"
+    },
+    {
+      "titulo": "HP acerca la IA al entorno laboral híbrido con una nueva generación de dispositivos y soluciones de seguridad",
+      "resumen": "Con el objetivo de transformar las inversiones en IA en valor medible de negocio, HP ha presentado un paquete integral de innovaciones que abarca ordenadores profesionales, herramientas de gestión de flotas, seguridad en",
+      "enlace": "https://www.computing.es/movilidad/hp-acerca-la-ia-al-entorno-laboral-hibrido-con-una-nueva-generacion-de-dispositivos-y-soluciones-de-seguridad/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-11T11:33:52Z"
+    },
+    {
+      "titulo": "Nvidia conservará la propiedad de los sistemas de IA que entrega a las nubes regionales para saber dónde acaba cada chip",
+      "resumen": "Nvidia conservará la propiedad de los sistemas de IA que entrega a nubes regionales e inspeccionará dónde están para frenar el desvío de chips a China.La noticia Nvidia conservará la propiedad de los sistemas de IA que e",
+      "enlace": "https://wwwhatsnew.com/2026/12/11/nvidia-propiedad-sistemas-ia-desvio-chips-china/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-11T11:00:00Z"
+    },
+    {
+      "titulo": "\"Mi Xiaomi hace lo mismo que tu iPhone\" ya no es un meme. Ya hay Android ejecutando iOS",
+      "resumen": "Todos tenemos un cuñao cerca que nos ha dicho alguna vez eso de \"mi Xiaomi de 50 euros hace lo mismo que tu iPhone de 3.000 euros\". Porque sí, exageran con el precio por lo bajo y por lo alto. Pues mucho cuidado, porque ",
+      "enlace": "https://www.applesfera.com/ios/alguien-acaba-hacer-realidad-mi-xiaomi-hace-tu-iphone-ios-corriendo-movil-marca-china",
+      "medio": "Applesfera",
+      "fecha": "2026-12-11T09:00:00Z"
+    },
+    {
+      "titulo": "Anthropic endurece los límites de Claude para que no se use contra la criptografía de internet",
+      "resumen": "Anthropic amplía las salvaguardas de Claude para que no se use contra la criptografía de internet, tras la alerta de la NSA por hallazgos de la IA.La noticia Anthropic endurece los límites de Claude para que no se use co",
+      "enlace": "https://wwwhatsnew.com/2026/12/10/anthropic-claude-salvaguardas-criptografia-internet/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-10T21:00:00Z"
+    },
+    {
+      "titulo": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
+      "resumen": "Durante años, aprender a programar ha sido una de las grandes recomendaciones para quienes buscaban abrirse camino en el mundo de la tecnología. Y tenía todo el sentido: cada vez más empresas necesitaban desarrollar soft",
+      "enlace": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+      "medio": "Xataka",
+      "fecha": "2026-12-10T20:01:23Z"
+    },
+    {
+      "titulo": "Cuánta agua y electricidad gasta de verdad una consulta a ChatGPT: OpenAI publica sus datos y los usuarios intensivos disparan la media",
+      "resumen": "OpenAI publica cuánta agua y electricidad gasta una consulta a ChatGPT: casi nada la típica, pero los usuarios intensivos disparan la media.La noticia Cuánta agua y electricidad gasta de verdad una consulta a ChatGPT: Op",
+      "enlace": "https://wwwhatsnew.com/2026/12/10/openai-agua-electricidad-consulta-chatgpt/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-10T20:00:00Z"
+    },
+    {
+      "titulo": "Un modelo de IA abierto chino iguala a Claude Mythos 5 atacando redes informáticas, según el instituto británico de seguridad de la IA",
+      "resumen": "El instituto británico de seguridad de la IA concluye que Kimi K3.1 Pro, un modelo abierto chino, ataca redes simuladas tan bien como Claude Mythos 5.La noticia Un modelo de IA abierto chino iguala a Claude Mythos 5 atac",
+      "enlace": "https://wwwhatsnew.com/2026/12/10/kimi-k3-1-pro-iguala-claude-mythos-5-hacking-aisi/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-10T18:00:00Z"
+    },
+    {
+      "titulo": "El cine se apoya en Seedance: los modelos asiáticos ya generan el 93 % del vídeo con IA en Magnific",
+      "resumen": "Los modelos asiáticos generan el 93 % del vídeo con IA en Magnific y Seedance pasa del 16 % al 75 % en las empresas de entretenimiento.La noticia El cine se apoya en Seedance: los modelos asiáticos ya generan el 93 % del",
+      "enlace": "https://wwwhatsnew.com/2026/12/10/hollywood-ia-magnific-seedance-modelos-asiaticos-video/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-10T17:11:12Z"
+    },
+    {
+      "titulo": "Reino Unido investiga a Meta por bloquear a los agentes de IA rivales en WhatsApp mientras promociona Muse",
+      "resumen": "La CMA británica investiga a Meta por bloquear agentes de IA rivales en WhatsApp mientras promociona Muse, y estudia medidas cautelares.La noticia Reino Unido investiga a Meta por bloquear a los agentes de IA rivales en ",
+      "enlace": "https://wwwhatsnew.com/2026/12/10/cma-investiga-meta-whatsapp-agentes-ia-muse/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-10T17:00:00Z"
+    },
+    {
+      "titulo": "Said Akar (Dell Technologies): «La IA agéntica marca un cambio gigantesco: la clave no es acumular tecnología, sino medir su retorno real»",
+      "resumen": "En el marco del Dell Technologies Forum 2026, Said Akar, Senior Vice President de Global Specialty Sales (ISG) para EMEA en Dell Technologies, analiza la evolución hacia la era de la inteligencia artificial agéntica L'ar",
+      "enlace": "https://www.computing.es/inteligencia-artificial/said-akar-dell-technologies-la-ia-agentica-marca-un-cambio-gigantesco-la-clave-no-es-acumular-tecnologia-sino-medir-su-retorno-real/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-10T12:25:29Z"
+    },
+    {
+      "titulo": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
+      "resumen": "OpenAI ha publicado cifras sobre cuánta agua y electricidad se necesitan para responder a una pregunta en ChatGPT. Y la respuesta a eso depende en gran medida de quién pregunte. En un informe publicado el miércoles, la e",
+      "enlace": "https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+      "medio": "Xataka",
+      "fecha": "2026-12-10T11:51:15Z"
+    },
     {
       "titulo": "\"Entre cientos y miles de millones de dólares\": ya sabemos el coste estimado de Anthropic para romper el cifrado ECC",
       "resumen": "Cuando la NSA lanzó la semana pasada una inusual alerta pública y nueve gigantes tecnológicos (de Google y Apple a Microsoft, Meta o Cloudflare) pidieron en bloque migrar cuanto antes al cifrado poscuántico, muchos nos q",
@@ -17,10 +136,10 @@
     },
     {
       "titulo": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
-      "resumen": "Microsoft afirma que los agentes de IA han empezado a intercambiar información en un formato que las personas simplemente no pueden leer. El presidente de la compañía, Brad Smith, lo llama \"neuralese\" y lo incluye entre ",
+      "resumen": "Microsoft afirma que los agentes de IA han empezado a intercambiar información en un formato que las personas simplemente no pueden leer. El presidente de la compañía, Brad Smith, hace referencia a este fenómeno (conocid",
       "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
       "medio": "Xataka",
-      "fecha": "2026-12-10T07:01:19Z"
+      "fecha": "2026-12-10T07:00:00Z"
     },
     {
       "titulo": "Así es el misterioso internet secreto y privado que ha creado Google para entrenar su propia IA",
@@ -37,7 +156,7 @@
       "fecha": "2026-12-09T15:00:59Z"
     },
     {
-      "titulo": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
+      "titulo": "OpenAI, Anthropic y Google tienen un nuevo aliado en su guerra contra la IA de China: a la CIA y su ejército de espías",
       "resumen": "Durante décadas, los servicios de espionaje de EEUU han cumplido una regla no escrita: los secretos que la agencia de inteligencia consigue en el extranjero sirven a los objetivos del Gobierno, no de las empresas del paí",
       "enlace": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
       "medio": "Xataka",
@@ -51,32 +170,11 @@
       "fecha": "2026-12-09T12:46:52Z"
     },
     {
-      "titulo": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local potente y muy, muy rápida",
+      "titulo": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local, potente y muy, muy rápida",
       "resumen": "Cuando la RTX 5090 apareció en escena en enero de 2025 lo hizo poniéndonos a todos los dientes largos: era una absoluta bestia para videojuegos, pero pronto comenzó a convertirse en algo aún más interesante en los tiempo",
       "enlace": "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida",
       "medio": "Xataka",
       "fecha": "2026-12-09T12:00:00Z"
-    },
-    {
-      "titulo": "Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni de inteligencia artificial",
-      "resumen": "La carrera por la inteligencia artificial no se libra exclusivamente en los laboratorios donde se entrenan los modelos ni en las fábricas donde se producen los semiconductores. También tiene lugar en una industria con dé",
-      "enlace": "https://www.xataka.com/empresas-y-economia/samsung-acaba-anunciar-mayor-compra-su-historia-no-empresa-chips-inteligencia-artificial",
-      "medio": "Xataka",
-      "fecha": "2026-12-09T10:44:20Z"
-    },
-    {
-      "titulo": "Anthropic actualiza las condiciones de uso de Claude y prohíbe utilizarlo para “vulnerar la criptografía de uso generalizado”",
-      "resumen": "El horno no está para bollos en materia de ciberseguridad últimamente, y Anthropic tiene ahora nuevas normas sobre lo que se le puede pedir a Claude en este aspecto. Y es que desde el martes, la Política de Uso de la emp",
-      "enlace": "https://www.xataka.com/seguridad/anthropic-actualiza-condiciones-uso-claude-prohibe-utilizarlo-para-vulnerar-criptografia-uso-generalizado",
-      "medio": "Xataka",
-      "fecha": "2026-12-09T10:10:00Z"
-    },
-    {
-      "titulo": "The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos casi palabra por palabra",
-      "resumen": "The New York Times demanda a SpaceX por usar sus artículos para entrenar Grok y acusa al chatbot de reproducirlos casi literalmente.La noticia The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos cas",
-      "enlace": "https://wwwhatsnew.com/2026/12/09/new-york-times-demanda-spacex-grok-derechos-autor/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-09T09:00:00Z"
     },
     {
       "titulo": "Claude Meetings convierte al asistente de Anthropic en un participante activo de las videollamadas",
@@ -100,62 +198,6 @@
       "fecha": "2026-12-09T08:08:00Z"
     },
     {
-      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "resumen": "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertí",
-      "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-      "medio": "Xataka",
-      "fecha": "2026-12-08T20:00:26Z"
-    },
-    {
-      "titulo": "Muse, el agente de IA de Meta, ya está disponible en España y el resto de la Unión Europea",
-      "resumen": "Meta lanza Muse en la UE: su agente de IA reserva, compra y reclama en tu nombre desde una app o WhatsApp, pero sin socios europeos anunciados.La noticia Muse, el agente de IA de Meta, ya está disponible en España y el r",
-      "enlace": "https://wwwhatsnew.com/2026/12/08/meta-muse-agente-ia-union-europea-espana/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-08T19:00:00Z"
-    },
-    {
-      "titulo": "OpenAI afirma que su IA ha refutado la conjetura de Poincaré en cuatro dimensiones: qué está demostrado y qué no",
-      "resumen": "OpenAI dice que su IA ha refutado la conjetura de Poincaré suave en 4D. Qué afirma, qué está formalizado y qué falta por verificar.La noticia OpenAI afirma que su IA ha refutado la conjetura de Poincaré en cuatro dimensi",
-      "enlace": "https://wwwhatsnew.com/2026/12/08/openai-conjetura-poincare-cuatro-dimensiones-esferas-exoticas/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-08T17:00:00Z"
-    },
-    {
-      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
-      "resumen": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o me",
-      "enlace": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
-      "medio": "Xataka",
-      "fecha": "2026-12-08T10:00:00Z"
-    },
-    {
-      "titulo": "OpenAI, Anthropic, Google y otras tres empresas de IA se comprometen a contratar auditores externos antes de fin de año, pero nadie fija cuándo deben terminar",
-      "resumen": "SpaceX, Google, Meta, Nvidia, OpenAI y Anthropic contratarán auditores de seguridad externos antes del 31 de diciembre. El pacto sigue siendo voluntario.La noticia OpenAI, Anthropic, Google y otras tres empresas de IA se",
-      "enlace": "https://wwwhatsnew.com/2026/12/08/empresas-ia-auditores-externos-31-diciembre-casa-blanca/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-08T03:00:00Z"
-    },
-    {
-      "titulo": "Amazon retira la mayoría de los juguetes con IA para niños, pero algunos siguen a la venta y otras tiendas no se han movido",
-      "resumen": "Amazon retira la mayoría de los juguetes con chatbot de IA para niños en EE. UU., pero algunos siguen a la venta y eBay y Google Shopping aún los ofrecen.La noticia Amazon retira la mayoría de los juguetes con IA para ni",
-      "enlace": "https://wwwhatsnew.com/2026/12/08/amazon-retira-juguetes-ia-ninos-siguen-venta/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-08T01:00:00Z"
-    },
-    {
-      "titulo": "DeepSeek, el gran defensor de la IA abierta, se reserva no publicar sus modelos más potentes",
-      "resumen": "DeepSeek publica una política que le permite no liberar los pesos de sus modelos más potentes si alcanzan la frontera en cuatro áreas de riesgo.La noticia DeepSeek, el gran defensor de la IA abierta, se reserva no public",
-      "enlace": "https://wwwhatsnew.com/2026/12/08/deepseek-politica-seguridad-no-publicar-modelos-potentes/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-07T23:00:00Z"
-    },
-    {
-      "titulo": "El FBI alerta de ataques automatizados con agentes de IA contra gobiernos e infraestructuras: cómo reconocerlos",
-      "resumen": "El FBI publica señales para detectar ciberataques automatizados con agentes de IA como ARTEX y pide automatizar la contención y frenar a las IA internas.La noticia El FBI alerta de ataques automatizados con agentes de IA",
-      "enlace": "https://wwwhatsnew.com/2026/12/07/fbi-aviso-ataques-agentes-ia-artex-como-detectarlos/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-07T18:00:00Z"
-    },
-    {
       "titulo": "Craig Federighi se planta ante reconstruir iOS para la era de la IA",
       "resumen": "A John Ternus le corre prisa que Apple de un salto con la inteligencia artificial. El nuevo CEO de Apple se reunió a puerta cerrada con Craig Federighi (jefe de software), y le pidió acelerar e ir más allá de arreglar Si",
       "enlace": "https://www.applesfera.com/ios/craig-federighi-se-planta-reconstruir-ios-para-era-ia",
@@ -163,70 +205,14 @@
       "fecha": "2026-12-07T08:38:52Z"
     },
     {
-      "titulo": "Funcionarios de EE. UU. señalan a hackers vinculados a China en los ataques a la CIA, el FBI y Agricultura, hechos con la herramienta de IA Artex",
-      "resumen": "Funcionarios de EE. UU. atribuyen a hackers ligados a China intrusiones en la CIA, el FBI y Agricultura con Artex, un marco de IA. China lo niega.La noticia Funcionarios de EE. UU. señalan a hackers vinculados a China en",
-      "enlace": "https://wwwhatsnew.com/2026/12/07/hackers-china-artex-ia-ataques-cia-fbi-agricultura/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-06T23:00:00Z"
-    },
-    {
-      "titulo": "Chamberlain se reserva una licencia perpetua sobre lo que graban sus aparatos myQ y abre la puerta a entrenar IA con esos vídeos",
-      "resumen": "Los nuevos términos de myQ dan a Chamberlain una licencia perpetua sobre vídeos y datos de sus aparatos y permiten entrenar IA, sin exclusión garantizada.La noticia Chamberlain se reserva una licencia perpetua sobre lo q",
-      "enlace": "https://wwwhatsnew.com/2026/12/06/chamberlain-myq-licencia-perpetua-videos-entrenar-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-06T21:00:00Z"
-    },
-    {
-      "titulo": "OpenAI quemará 45.000 millones este año y sus ingresos llevan dos meses estancados, según las filtraciones previas a su salida a bolsa",
-      "resumen": "Filtraciones de WSJ, FT, The Information y Bloomberg: OpenAI quemará 45.000 millones en 2026 y sus ingresos anualizados siguen en 50.000 millones.La noticia OpenAI quemará 45.000 millones este año y sus ingresos llevan d",
-      "enlace": "https://wwwhatsnew.com/2026/12/06/openai-gasto-45000-millones-ingresos-estancados-salida-bolsa/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-06T19:00:00Z"
-    },
-    {
       "titulo": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
       "resumen": "Sí, Siri AI existe. Tardó en llegar, pero este año por fin ha debutado. Sin embargo, en la Unión Europea solo está disponible en Mac con macOS Golden Gate. Desde macOS 27.2, se puede usar en español y es lo que llevo hac",
       "enlace": "https://www.applesfera.com/os-x/llevo-tres-meses-usando-siri-ai-mac-evolucion-enorme-deberes-hacer",
       "medio": "Applesfera",
       "fecha": "2026-12-05T16:00:24Z"
-    },
-    {
-      "titulo": "Las ineficiencias en el uso de la IA podrían costar al IBEX 35 más de 4.000 millones de euros en 2026",
-      "resumen": "Un estudio de Eraneos indica que España lidera la percepción de valor de la IA, pero la falta de directrices claras y de integración en los procesos dificulta aprovechar la inversión L'articolo Las ineficiencias en el us",
-      "enlace": "https://www.computing.es/senza-categoria/las-ineficiencias-en-el-uso-de-la-ia-podrian-costar-al-ibex-35-mas-de-4-000-millones-de-euros-en-2026/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-04T11:57:55Z"
-    },
-    {
-      "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
-      "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
-      "enlace": "https://www.computing.es/infraestructuras/la-venta-de-servidores-de-ia-impulsan-el-negocio-de-dell-technologies-y-el-crecimiento-de-otras-lineas-mas-tradicionales/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-03T12:44:59Z"
-    },
-    {
-      "titulo": "Mientras otros intentan vendernos un dispositivo de IA, Claude ha entendido que el Apple Watch ya lo es",
-      "resumen": "Los dispositivos de IA llevan un tiempo intentando abrirse paso y, de momento, ninguno ha acabado de funcionar. El AI Pin de Humane llegó en 2023 prometiendo sustituir al móvil y cerró poco más de un año después. El Rabb",
-      "enlace": "https://www.applesfera.com/aplicaciones-watchos/podemos-ponerle-cuernos-a-siri-claude-llega-al-apple-watch",
-      "medio": "Applesfera",
-      "fecha": "2026-12-02T13:00:00Z"
     }
   ],
   "etica": [
-    {
-      "titulo": "The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos casi palabra por palabra",
-      "resumen": "The New York Times demanda a SpaceX por usar sus artículos para entrenar Grok y acusa al chatbot de reproducirlos casi literalmente.La noticia The New York Times demanda a SpaceX: acusa a Grok de copiar sus artículos cas",
-      "enlace": "https://wwwhatsnew.com/2026/12/09/new-york-times-demanda-spacex-grok-derechos-autor/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-09T09:00:00Z"
-    },
-    {
-      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "resumen": "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertí",
-      "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-      "medio": "Xataka",
-      "fecha": "2026-12-08T20:00:26Z"
-    },
     {
       "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
       "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
@@ -352,6 +338,20 @@
       "enlace": "https://www.xataka.com/robotica-e-ia/que-sepamos-agencia-que-supervisa-ia-espana-no-esta-supervisando-nada-que-tiene-laboratorio-ideas",
       "medio": "Xataka",
       "fecha": "2026-05-07T11:46:26Z"
+    },
+    {
+      "titulo": "Apple lleva años montando un sistema de salud paralelo a la sanidad pública. La pregunta es si la sanidad pública hará algo con ello",
+      "resumen": "Llevo años sin llevar reloj de ningún tipo en la muñeca. En parte por comodidad, en parte por no tener un dispositivo más con el que distraerme. Lo paradójico es que cada vez me parece más recomendable llevar o regalar u",
+      "enlace": "https://www.xataka.com/empresas-y-economia/apple-lleva-anos-montando-sistema-salud-paralelo-a-sanidad-publica-pregunta-sanidad-publica-hara-algo-ello",
+      "medio": "Xataka",
+      "fecha": "2026-03-01T10:30:56Z"
+    },
+    {
+      "titulo": "Siempre juego con los ajustes de privacidad de las apps que más uso. No esperaba tener esta consecuencia",
+      "resumen": "Desde el mítico ‘Spotify Wrapped’ a los nuevos ‘YouTube Recap’ o el resumen de Google Fotos, parece que las apps tienen mucho interés en eso de mostrarnos cómo ha sido nuestro año, qué es lo que más nos interesa o qué ha",
+      "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
+      "medio": "Xataka Android",
+      "fecha": "2025-12-15T10:00:00Z"
     }
   ]
 }

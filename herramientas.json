@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 8
+    "intentos_web": 9
   },
   {
     "nombre": "AgentLoop",
@@ -12336,14 +12336,14 @@
     ],
     "etica": "Prioriza la seguridad y la alineación de la IA mediante el principio de 'humano en el bucle' automatizado, reduciendo el riesgo de sesgos operativos o acciones maliciosas sin almacenar datos sensibles del usuario más allá de los logs de auditoría necesarios.",
     "limite_gratis": "El plan gratuito permite monitorizar hasta 5 agentes concurrentes con políticas básicas y retención de logs de 7 días.",
-    "web": "",
+    "web": "https://www.phinq.co/",
     "id": "phinq-3a1e48",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Pickle Browser",
@@ -21430,7 +21430,7 @@
     "tipo": "Asistente de voz / Productividad",
     "precio": "Freemium",
     "descripcion": "Asistente conversacional por voz para dueños de pequeños negocios que gestiona citas, pedidos, FAQs y recordatorios sin necesidad de tocar la pantalla.",
-    "web": "https://empacer.ai",
+    "web": "https://app.empacer.com",
     "funciones": [
       "Gestión de citas y agenda por voz",
       "Procesamiento de pedidos hablados",
@@ -21452,7 +21452,8 @@
     "pago": true,
     "fecha_agregado": "2026-10-30",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "&Truth",
@@ -22374,7 +22375,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 16
+    "intentos_web": 17
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22773,7 +22774,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 17
+    "intentos_web": 18
   },
   {
     "nombre": "Quest",
@@ -25893,14 +25894,14 @@
     ],
     "etica": "Puede grabar conversaciones sensibles sin el consentimiento explícito de todos los participantes, por lo que se recomienda informar a los interlocutores. Los datos de voz podrían usarse para entrenar modelos, lo que genera riesgos de privacidad.",
     "limite_gratis": "El plan gratuito permite un número limitado de minutos de dictado al mes y acceso básico a funciones de notas.",
-    "web": "https://www.producthunt.com/products/doodle-5",
+    "web": "https://stoodio.doodles.app/ai",
     "id": "doodle-1-0-for-windows-a2c946",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-04",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "MiniMax M4",
@@ -26129,14 +26130,14 @@
     ],
     "etica": "La grabación y transcripción de reuniones plantea riesgos de privacidad si se captura información confidencial sin consentimiento de todos los participantes.",
     "limite_gratis": "El plan gratuito permite un número limitado de transcripciones al mes y almacenamiento básico dentro del espacio de trabajo de Notion.",
-    "web": "https://www.producthunt.com/products/notion",
+    "web": "https://www.notion.com/",
     "id": "notion-notetaker-1cb629",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Marsell",
@@ -26202,7 +26203,7 @@
     "tipo": "Traducción en tiempo real",
     "precio": "Freemium",
     "descripcion": "Sayo ofrece traducción simultánea en tiempo real para llamadas y videoconferencias, rompiendo barreras idiomáticas al instante.",
-    "web": "",
+    "web": "https://sayo.ai/",
     "funciones": [
       "Traducción de voz en vivo",
       "Soporte multilingüe",
@@ -26225,7 +26226,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Chronos-3",
@@ -26439,7 +26440,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Sonura 1.0",
@@ -26501,7 +26502,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "ResolveX",
@@ -26563,7 +26564,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Smooth AI",
@@ -26586,7 +26587,7 @@
     ],
     "etica": "Debe garantizar la privacidad de la información profesional y mitigar sesgos en los resultados generados por la IA.",
     "limite_gratis": "El plan gratuito limita el número de consultas y funciones avanzadas.",
-    "web": "https://www.producthunt.com/products/smooth-ai-2",
+    "web": "https://www.trysmooth.ai/",
     "compania": "Desconocida",
     "id": "smooth-ai-d5c11c",
     "gratis": true,
@@ -26594,7 +26595,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "AI Race 2026",
@@ -26625,7 +26626,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Sky by SKYLARK",
@@ -26654,6 +26655,130 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-10",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 2
+  },
+  {
+    "nombre": "Tickabee",
+    "descripcion": "Permite programar publicaciones en redes sociales directamente desde las interfaces de ChatGPT y Claude, integrando la creación de contenido con el calendario de publicación.",
+    "compania": "Tickabee",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "funciones": [
+      "Programar publicaciones en redes sociales",
+      "Conectar cuentas de ChatGPT y Claude",
+      "Gestionar calendario de contenidos",
+      "Automatizar reposts",
+      "Vista previa de publicaciones"
+    ],
+    "caracteristicas": [
+      "Integración nativa con IA conversacional",
+      "Interfaz de calendario visual",
+      "Soporte para múltiples plataformas sociales",
+      "Sugerencias de horario óptimo",
+      "Exportación de métricas"
+    ],
+    "etica": "Al acceder a cuentas de redes sociales y modelos de IA, maneja datos sensibles de usuarios; se recomienda revisar permisos y políticas de uso para evitar exposición indebida de información personal.",
+    "limite_gratis": "El plan gratuito permite programar hasta 10 publicaciones al mes en una sola red social.",
+    "web": "https://tickabee.com",
+    "id": "tickabee-f0cf7a",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-12",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Roma",
+    "descripcion": "Gestor de tareas diseñado específicamente para organizar y asignar trabajos a agentes de inteligencia artificial, facilitando la coordinación de flujos de trabajo autónomos.",
+    "compania": "Roma AI",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Crear tareas para agentes IA",
+      "Asignar prioridades y deadlines",
+      "Monitorear ejecución de agentes",
+      "Organizar flujos de trabajo multiagente",
+      "Exportar reportes de cumplimiento"
+    ],
+    "caracteristicas": [
+      "Interfaz de lista de tareas optimizada para IA",
+      "Integración con múltiples agentes autónomos",
+      "Notificaciones de estado en tiempo real",
+      "Etiquetado y filtrado de tareas",
+      "Historial de ejecución"
+    ],
+    "etica": "Al centralizar instrucciones para agentes autónomos, puede amplificar sesgos presentes en las órdenes del usuario; es necesario auditar las tareas asignadas para evitar decisiones automatizadas perjudiciales.",
+    "limite_gratis": "La versión gratuita permite gestionar hasta 5 agentes activos y 50 tareas por mes.",
+    "web": "https://www.producthunt.com/products/roma-2",
+    "id": "roma-e82fd4",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-12",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "SoloRiff",
+    "descripcion": "Agente de inteligencia artificial especializado en ventas que identifica compradores potenciales, realiza demostraciones y cierra acuerdos de forma autónoma.",
+    "compania": "SoloRiff",
+    "tipo": "Agentes IA",
+    "precio": "Pago",
+    "funciones": [
+      "Buscar y calificar compradores potenciales",
+      "Agendar y realizar demostraciones de producto",
+      "Negociar y cerrar ventas",
+      "Actualizar CRM automáticamente",
+      "Generar reportes de pipeline"
+    ],
+    "caracteristicas": [
+      "Prospección automática de leads",
+      "Asistente de voz para llamadas de ventas",
+      "Integración con CRM populares",
+      "Seguimiento automatizado de prospectos",
+      "Análisis de tasas de conversión"
+    ],
+    "etica": "Al automatizar la captación y negociación con clientes, puede generar contactos no deseados o perfiles basados en datos personales; se debe garantizar el cumplimiento de normativas de protección de datos y transparencia en la interacción automatizada.",
+    "limite_gratis": "Sin plan gratuito.",
+    "web": "https://www.producthunt.com/products/soloriff",
+    "id": "soloriff-95510d",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-12",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "POKO",
+    "descripcion": "Compañero virtual en forma de gato con capacidades de IA que brinda entretenimiento, recordatorios y asistencia ligera mediante interacciones lúdicas.",
+    "compania": "POKO Labs",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Freemium",
+    "funciones": [
+      "Conversar con el usuario como un gato virtual",
+      "Enviar recordatorios y alarmas",
+      "Jugar minijuegos interactivos",
+      "Personalizar apariencia del gato",
+      "Sugerir actividades de bienestar"
+    ],
+    "caracteristicas": [
+      "Personalidad felina impulsada por IA",
+      "Interfaz amigable y gamificada",
+      "Respuestas contextuales y emotivas",
+      "Sincronización entre dispositivos",
+      "Modo descanso y modo activo"
+    ],
+    "etica": "Al tratarse de un compañero virtual dirigido posiblemente a públicos jóvenes, debe proteger los datos de los usuarios y evitar crear dependencia emocional excesiva hacia la IA.",
+    "limite_gratis": "El plan gratuito incluye acceso al gato básico y funciones limitadas de conversación y recordatorios al día.",
+    "web": "https://poko.video/",
+    "id": "poko-55d798",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-12",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
