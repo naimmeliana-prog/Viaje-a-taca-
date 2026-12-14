@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-12T12:08:46Z",
+  "actualizado": "2026-12-14T10:27:27Z",
   "novedades": [
+    {
+      "titulo": "Ingeniería inversa con IA: qué ocurre con REA, Claude y sus alternativas",
+      "resumen": "El análisis de binarios ha vivido una transformación rápida gracias a los agentes de inteligencia artificial capaces de operar descompiladores como Ghidra, IDA o Hopper de forma autónoma. Dentro de este ecosistema, REA (",
+      "enlace": "https://blogthinkbig.com/ingenieria-inversa-con-ia-que-ocurre-con-rea-claude-y-sus-alternativas",
+      "medio": "Think Big",
+      "fecha": "2026-12-14T10:25:03Z"
+    },
+    {
+      "titulo": "HP lanza HP Wolf for AI para detectar la IA en la sombra",
+      "resumen": "HP amplía su portfolio de Wolf Security para proporcionar el control necesario para desplegar la IA en los dispositivos finales con confianza L'articolo HP lanza HP Wolf for AI para detectar la IA en la sombra proviene d",
+      "enlace": "https://www.computing.es/infraestructuras/hp-lanza-hp-wolf-for-ai-para-detectar-la-ia-en-la-sombra/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-14T08:15:00Z"
+    },
+    {
+      "titulo": "Un doctorando encuentra con Claude un posible planeta enano escondido en imágenes públicas de telescopios",
+      "resumen": "Un doctorando de Toronto encuentra con Claude un candidato a planeta enano en imágenes públicas de TESS. El MIT halló el mismo objeto por su cuenta.La noticia Un doctorando encuentra con Claude un posible planeta enano e",
+      "enlace": "https://wwwhatsnew.com/2026/12/14/claude-candidato-planeta-enano-tess-doctorando-toronto/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-14T07:00:00Z"
+    },
+    {
+      "titulo": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
+      "resumen": "El boom de la IA va por barrios, aún no tenemos muy claro quién gana con los centros de datos, pero si hay un lugar que se está viendo beneficiado por esta industria, ese es Taiwán: según su oficina de estadística (DGBAS",
+      "enlace": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+      "medio": "Xataka",
+      "fecha": "2026-12-13T12:00:00Z"
+    },
+    {
+      "titulo": "Adobe lleva Photoshop y Acrobat al agente Muse de Meta y amplía sus conectores para Copilot y Claude",
+      "resumen": "Adobe lanza su conector para Muse, el agente de Meta, con Photoshop, Express y Acrobat, y amplía sus conectores para Microsoft Copilot y Claude.La noticia Adobe lleva Photoshop y Acrobat al agente Muse de Meta y amplía s",
+      "enlace": "https://wwwhatsnew.com/2026/12/13/adobe-muse-meta-conector-copilot-claude/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-13T07:00:00Z"
+    },
+    {
+      "titulo": "Probé a pedirle a Siri AI que me hiciese una lista de regalos navideños... salió regular",
+      "resumen": "Que sí, que lo bonito de los regalos es dedicar tiempo a pensar qué le gusta y necesita esa persona. Pero no lo neguemos, también hacemos regalos por compromiso y a veces para gente que no conocemos tan bien como debería",
+      "enlace": "https://www.applesfera.com/os-x/probe-a-pedirle-a-siri-ai-que-me-hiciese-lista-regalos-navidenos-salio-regular",
+      "medio": "Applesfera",
+      "fecha": "2026-12-12T16:01:21Z"
+    },
     {
       "titulo": "Google DeepMind presenta dos modelos de IA que podrían desatascar la red eléctrica en milisegundos",
       "resumen": "DeepMind presenta CANOS-PST y CANOS-Switch, dos modelos de IA que reducen la congestión de la red eléctrica en milisegundos. Solo en simulación.La noticia Google DeepMind presenta dos modelos de IA que podrían desatascar",
@@ -93,20 +135,6 @@
       "fecha": "2026-12-10T18:00:00Z"
     },
     {
-      "titulo": "El cine se apoya en Seedance: los modelos asiáticos ya generan el 93 % del vídeo con IA en Magnific",
-      "resumen": "Los modelos asiáticos generan el 93 % del vídeo con IA en Magnific y Seedance pasa del 16 % al 75 % en las empresas de entretenimiento.La noticia El cine se apoya en Seedance: los modelos asiáticos ya generan el 93 % del",
-      "enlace": "https://wwwhatsnew.com/2026/12/10/hollywood-ia-magnific-seedance-modelos-asiaticos-video/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-10T17:11:12Z"
-    },
-    {
-      "titulo": "Reino Unido investiga a Meta por bloquear a los agentes de IA rivales en WhatsApp mientras promociona Muse",
-      "resumen": "La CMA británica investiga a Meta por bloquear agentes de IA rivales en WhatsApp mientras promociona Muse, y estudia medidas cautelares.La noticia Reino Unido investiga a Meta por bloquear a los agentes de IA rivales en ",
-      "enlace": "https://wwwhatsnew.com/2026/12/10/cma-investiga-meta-whatsapp-agentes-ia-muse/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-10T17:00:00Z"
-    },
-    {
       "titulo": "Said Akar (Dell Technologies): «La IA agéntica marca un cambio gigantesco: la clave no es acumular tecnología, sino medir su retorno real»",
       "resumen": "En el marco del Dell Technologies Forum 2026, Said Akar, Senior Vice President de Global Specialty Sales (ISG) para EMEA en Dell Technologies, analiza la evolución hacia la era de la inteligencia artificial agéntica L'ar",
       "enlace": "https://www.computing.es/inteligencia-artificial/said-akar-dell-technologies-la-ia-agentica-marca-un-cambio-gigantesco-la-clave-no-es-acumular-tecnologia-sino-medir-su-retorno-real/",
@@ -170,13 +198,6 @@
       "fecha": "2026-12-09T12:46:52Z"
     },
     {
-      "titulo": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local, potente y muy, muy rápida",
-      "resumen": "Cuando la RTX 5090 apareció en escena en enero de 2025 lo hizo poniéndonos a todos los dientes largos: era una absoluta bestia para videojuegos, pero pronto comenzó a convertirse en algo aún más interesante en los tiempo",
-      "enlace": "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida",
-      "medio": "Xataka",
-      "fecha": "2026-12-09T12:00:00Z"
-    },
-    {
       "titulo": "Claude Meetings convierte al asistente de Anthropic en un participante activo de las videollamadas",
       "resumen": "Anthropic ha anunciado el lanzamiento en fase beta de Claude Meetings, una función que integra su modelo de inteligencia artificial directamente en las reuniones por vídeo como un asistente visible. Presentada el 12 de n",
       "enlace": "https://blogthinkbig.com/claude-meetings-asistente-ia-videollamadas-anthropic",
@@ -189,30 +210,16 @@
       "enlace": "https://www.computing.es/inteligencia-artificial/la-inteligencia-artificial-ya-actua-por-las-empresas-pero-quien-responde-cuando-se-equivoca/",
       "medio": "Computing.es",
       "fecha": "2026-12-09T08:30:00Z"
-    },
-    {
-      "titulo": "El 36% de las grandes empresas europeas ya ha superado su presupuesto anual para el uso de IA",
-      "resumen": "El 79% del gasto en tokens, la unidad con la que se mide y factura el uso de los modelos de IA, todavía no puede vincularse a resultados financieros cuantificables, según un estudio de Accenture L'articolo El 36% de las ",
-      "enlace": "https://www.computing.es/inteligencia-artificial/el-36-de-las-grandes-empresas-europeas-ya-ha-superado-su-presupuesto-anual-para-el-uso-de-ia/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-09T08:08:00Z"
-    },
-    {
-      "titulo": "Craig Federighi se planta ante reconstruir iOS para la era de la IA",
-      "resumen": "A John Ternus le corre prisa que Apple de un salto con la inteligencia artificial. El nuevo CEO de Apple se reunió a puerta cerrada con Craig Federighi (jefe de software), y le pidió acelerar e ir más allá de arreglar Si",
-      "enlace": "https://www.applesfera.com/ios/craig-federighi-se-planta-reconstruir-ios-para-era-ia",
-      "medio": "Applesfera",
-      "fecha": "2026-12-07T08:38:52Z"
-    },
-    {
-      "titulo": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
-      "resumen": "Sí, Siri AI existe. Tardó en llegar, pero este año por fin ha debutado. Sin embargo, en la Unión Europea solo está disponible en Mac con macOS Golden Gate. Desde macOS 27.2, se puede usar en español y es lo que llevo hac",
-      "enlace": "https://www.applesfera.com/os-x/llevo-tres-meses-usando-siri-ai-mac-evolucion-enorme-deberes-hacer",
-      "medio": "Applesfera",
-      "fecha": "2026-12-05T16:00:24Z"
     }
   ],
   "etica": [
+    {
+      "titulo": "Probé a pedirle a Siri AI que me hiciese una lista de regalos navideños... salió regular",
+      "resumen": "Que sí, que lo bonito de los regalos es dedicar tiempo a pensar qué le gusta y necesita esa persona. Pero no lo neguemos, también hacemos regalos por compromiso y a veces para gente que no conocemos tan bien como debería",
+      "enlace": "https://www.applesfera.com/os-x/probe-a-pedirle-a-siri-ai-que-me-hiciese-lista-regalos-navidenos-salio-regular",
+      "medio": "Applesfera",
+      "fecha": "2026-12-12T16:01:21Z"
+    },
     {
       "titulo": "Dell Technologies se encamina hacia el mejor año de su historia impulsado por la demanda de IA",
       "resumen": "El recinto Kinépolis de Madrid acogió una nueva edición del Dell Technologies Forum, la cita anual en la que la compañía presentó su estudio 'Modern Enterprise Readiness 2026' y abordó las claves para escalar la IA desde",
@@ -345,13 +352,6 @@
       "enlace": "https://www.xataka.com/empresas-y-economia/apple-lleva-anos-montando-sistema-salud-paralelo-a-sanidad-publica-pregunta-sanidad-publica-hara-algo-ello",
       "medio": "Xataka",
       "fecha": "2026-03-01T10:30:56Z"
-    },
-    {
-      "titulo": "Siempre juego con los ajustes de privacidad de las apps que más uso. No esperaba tener esta consecuencia",
-      "resumen": "Desde el mítico ‘Spotify Wrapped’ a los nuevos ‘YouTube Recap’ o el resumen de Google Fotos, parece que las apps tienen mucho interés en eso de mostrarnos cómo ha sido nuestro año, qué es lo que más nos interesa o qué ha",
-      "enlace": "https://www.xatakandroid.com/personalizacion/me-he-quedado-wrapped-youtube-gemini-este-fin-ano-no-tengo-solo-resumen-culpa-solo-mia",
-      "medio": "Xataka Android",
-      "fecha": "2025-12-15T10:00:00Z"
     }
   ]
 }

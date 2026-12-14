@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 9
+    "intentos_web": 10
   },
   {
     "nombre": "AgentLoop",
@@ -12336,14 +12336,14 @@
     ],
     "etica": "Prioriza la seguridad y la alineación de la IA mediante el principio de 'humano en el bucle' automatizado, reduciendo el riesgo de sesgos operativos o acciones maliciosas sin almacenar datos sensibles del usuario más allá de los logs de auditoría necesarios.",
     "limite_gratis": "El plan gratuito permite monitorizar hasta 5 agentes concurrentes con políticas básicas y retención de logs de 7 días.",
-    "web": "https://www.phinq.co/",
+    "web": "",
     "id": "phinq-3a1e48",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 1
   },
   {
     "nombre": "Pickle Browser",
@@ -22375,7 +22375,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 17
+    "intentos_web": 18
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22774,7 +22774,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 18
+    "intentos_web": 19
   },
   {
     "nombre": "Quest",
@@ -26440,7 +26440,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Sonura 1.0",
@@ -26502,7 +26502,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "ResolveX",
@@ -26564,7 +26564,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Smooth AI",
@@ -26618,7 +26618,7 @@
     ],
     "etica": "La evaluación de modelos debe ser transparente y auditable para evitar sesgos en la clasificación.",
     "limite_gratis": "El plan gratuito ofrece acceso básico a la información y clasificación.",
-    "web": "https://www.producthunt.com/products/arena-5",
+    "web": "https://arena.ai/ai-race-2026/data",
     "compania": "Desconocida",
     "id": "ai-race-2026-063628",
     "gratis": true,
@@ -26626,7 +26626,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Sky by SKYLARK",
@@ -26649,7 +26649,7 @@
     ],
     "etica": "Debe proteger la privacidad de los datos de viaje y evitar sesgos en las recomendaciones de hoteles.",
     "limite_gratis": "El plan gratuito limita el número de reservas y destinos recomendados.",
-    "web": "https://www.producthunt.com/products/sky-by-skylark",
+    "web": "https://skylark.com/",
     "compania": "Desconocida",
     "id": "sky-by-skylark-67fbe3",
     "gratis": true,
@@ -26657,7 +26657,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Tickabee",
@@ -26719,7 +26719,7 @@
     "fecha_agregado": "2026-12-12",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "SoloRiff",
@@ -26743,14 +26743,14 @@
     ],
     "etica": "Al automatizar la captación y negociación con clientes, puede generar contactos no deseados o perfiles basados en datos personales; se debe garantizar el cumplimiento de normativas de protección de datos y transparencia en la interacción automatizada.",
     "limite_gratis": "Sin plan gratuito.",
-    "web": "https://www.producthunt.com/products/soloriff",
+    "web": "https://github.com/SoloRiff-com/",
     "id": "soloriff-95510d",
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-12-12",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "POKO",
@@ -26779,6 +26779,161 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-12",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Dockhold",
+    "compania": "Dockhold",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "descripcion": "Permite mantener una aplicación de IA activa mediante comandos de voz simples.",
+    "web": "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool",
+    "funciones": [
+      "Activar aplicación con voz",
+      "Mantener servicio en línea",
+      "Gestión remota de IA",
+      "Acceso rápido a herramientas",
+      "Control continuo"
+    ],
+    "caracteristicas": [
+      "Interfaz de voz",
+      "Soporte multiplataforma",
+      "Actualizaciones en tiempo real",
+      "Seguridad de datos",
+      "Integración con IA"
+    ],
+    "ética": "Facilita el despliegue responsable y controlado de aplicaciones de IA.",
+    "etica": "Protege la privacidad al no almacenar comandos y reduce sesgos al mantener la misma instancia.",
+    "limite_gratis": "El plan gratuito permite usar comandos básicos y mantener una aplicación activa, con limitaciones de duración y número de dispositivos.",
+    "id": "dockhold-8ec9b2",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-14",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Filament",
+    "descripcion": "Chat grupal gratuito para conversar con amigos y sus agentes de IA.",
+    "compania": "Filament",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Gratuito",
+    "funciones": [
+      "Chat en grupo",
+      "Interacción con agentes IA",
+      "Compartir mensajes",
+      "Soporte de notificaciones",
+      "Integración con múltiples IA"
+    ],
+    "caracteristicas": [
+      "Interfaz sencilla",
+      "Chat ilimitado",
+      "Acceso a agentes IA",
+      "Privacidad de conversaciones",
+      "Multiplataforma"
+    ],
+    "etica": "Garantiza la privacidad de los mensajes y minimiza sesgos al usar agentes externos.",
+    "limite_gratis": "El plan gratuito ofrece chat ilimitado con amigos y agentes, sin coste.",
+    "web": "https://filament.works/",
+    "id": "filament-96dd9d",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-14",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Jason AI GTM Harness",
+    "descripcion": "Incluye un equipo de nueve especialistas de GTM integrados en tu agente de IA para mejorar su rendimiento comercial.",
+    "compania": "Jason AI",
+    "tipo": "Agentes IA",
+    "precio": "Pago",
+    "funciones": [
+      "Gestión de go-to-market",
+      "Análisis de mercado",
+      "Optimización de mensajes",
+      "Soporte especializado",
+      "Integración con agente IA"
+    ],
+    "caracteristicas": [
+      "Equipo de nueve expertos",
+      "Personalización de estrategias",
+      "Actualizaciones continuas",
+      "Integración profunda",
+      "Resultados medibles"
+    ],
+    "etica": "Protege datos de clientes y reduce sesgos mediante especialistas humanos.",
+    "limite_gratis": "Sin plan gratuito; requiere suscripción paga.",
+    "web": "https://www.producthunt.com/products/reply-io",
+    "id": "jason-ai-gtm-harness-237d79",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-14",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Brandy",
+    "descripcion": "Permite comparar las respuestas de ChatGPT, Gemini y Perplexity sobre tu perfil o contenido.",
+    "compania": "Brandy",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "funciones": [
+      "Comparar respuestas",
+      "Analizar percepción",
+      "Generar insights",
+      "Crear contenido basado en feedback",
+      "Monitorear reputación"
+    ],
+    "caracteristicas": [
+      "Soporte multi-modelo",
+      "Interfaz simple",
+      "Resultados rápidos",
+      "Personalización de preguntas",
+      "Seguridad de datos"
+    ],
+    "etica": "Respetuosa con la privacidad del usuario y evita sesgos al mostrar múltiples perspectivas.",
+    "limite_gratis": "El plan gratuito permite hasta 5 comparaciones diarias, con acceso limitado a historial.",
+    "web": "https://www.producthunt.com/products/brandy-6",
+    "id": "brandy-4c532b",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-14",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Doc2Doodle",
+    "descripcion": "Convierte documentos en videos explicativos generados por IA en pocos minutos.",
+    "compania": "Doc2Doodle",
+    "tipo": "Generación de vídeo",
+    "precio": "Freemium",
+    "funciones": [
+      "Transformar texto en video",
+      "Narración automática",
+      "Animaciones personalizadas",
+      "Exportar en varios formatos",
+      "Actualizaciones en tiempo real"
+    ],
+    "caracteristicas": [
+      "Soporte multi-plataforma",
+      "IA de alta calidad",
+      "Edición sencilla",
+      "Biblioteca de plantillas",
+      "Integración con servicios cloud"
+    ],
+    "etica": "Cuidado con la privacidad de documentos y minimiza sesgos en contenido generado.",
+    "limite_gratis": "Plan gratuito permite crear hasta 3 videos de hasta 2 minutos cada uno, con marca de agua.",
+    "web": "https://doc2doodle.com/about",
+    "id": "doc2doodle-e89d36",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
