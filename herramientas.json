@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 10
+    "intentos_web": 11
   },
   {
     "nombre": "AgentLoop",
@@ -12336,14 +12336,14 @@
     ],
     "etica": "Prioriza la seguridad y la alineación de la IA mediante el principio de 'humano en el bucle' automatizado, reduciendo el riesgo de sesgos operativos o acciones maliciosas sin almacenar datos sensibles del usuario más allá de los logs de auditoría necesarios.",
     "limite_gratis": "El plan gratuito permite monitorizar hasta 5 agentes concurrentes con políticas básicas y retención de logs de 7 días.",
-    "web": "",
+    "web": "https://www.phinq.co/",
     "id": "phinq-3a1e48",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Pickle Browser",
@@ -18477,14 +18477,14 @@
     ],
     "etica": "Garantiza transparencia en los datos de auditoría y evita prácticas de SEO engañosas. Cumple con estándares de privacidad de datos de usuarios.",
     "limite_gratis": "El plan gratuito ofrece 5 auditorías mensuales con límites de palabras clave y sin acceso a funciones avanzadas de análisis.",
-    "web": "https://www.visalytica.com/tool/oogwai-beacon",
+    "web": "https://beaconai.tools/",
     "id": "oogwai-beacon-fbca73",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-10-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 1
   },
   {
     "nombre": "Opengeni",
@@ -22375,7 +22375,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 18
+    "intentos_web": 19
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22774,7 +22774,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 19
+    "intentos_web": 20
   },
   {
     "nombre": "Quest",
@@ -26433,14 +26433,14 @@
     ],
     "etica": "Al proporcionar visibilidad sobre el comportamiento de agentes de IA, se facilita la depuración y el mejora. Es importante asegurar que los datos de observación sean anónimos y seguros.",
     "limite_gratis": "El plan gratuito incluye 100 ejecuciones monitoreadas al mes con acceso a funciones básicas de depuración.",
-    "web": "https://www.producthunt.com/products/trigger-dev",
+    "web": "https://trigger.dev/",
     "id": "trigger-dev--agent-observability-05acee",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "Sonura 1.0",
@@ -26502,7 +26502,7 @@
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "ResolveX",
@@ -26556,7 +26556,7 @@
     ],
     "etica": "La herramienta se centra en eficiencia técnica, pero su uso debe respetar la privacidad de los datos de código y evitar sesgos en las sugerencias.",
     "limite_gratis": "El plan gratuito limita el número de tareas de agente y funciones de optimización.",
-    "web": "https://www.producthunt.com/products/minimax",
+    "web": "https://agent.minimax.io/",
     "compania": "Desconocida",
     "id": "minimax-code-92aaec",
     "gratis": true,
@@ -26564,7 +26564,7 @@
     "fecha_agregado": "2026-12-10",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Smooth AI",
@@ -26719,7 +26719,7 @@
     "fecha_agregado": "2026-12-12",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "SoloRiff",
@@ -26874,7 +26874,7 @@
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Brandy",
@@ -26905,7 +26905,7 @@
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Doc2Doodle",
@@ -26934,6 +26934,347 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-14",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Lyria 4",
+    "companía": "Google DeepMind",
+    "tipo": "Generación de audio",
+    "precio": "Freemium",
+    "descripcion": "Modelo de IA que permite crear, editar y remezclar canciones a partir de riffs de guitarra y melodías tarareadas.",
+    "web": "https://deepmind.google",
+    "funciones": [
+      "Crear canciones a partir de entradas musicales",
+      "Editar pistas de audio existentes",
+      "Remezclar composiciones",
+      "Generar acordes y armonías",
+      "Sintetizar voces y efectos"
+    ],
+    "caracteristicas": [
+      "Soporte para entrada de guitarra en tiempo real",
+      "Procesamiento de alta fidelidad",
+      "Integración con DAWs populares",
+      "Modelo entrenado con datos libres de derechos",
+      "Salida en formatos comunes (MP3, WAV)"
+    ],
+    "etica": "Los datos de entrada pueden incluir información personal; se deben aplicar filtros para evitar sesgos en la generación musical.",
+    "compania": "Lyria AI",
+    "limite_gratis": "El plan gratuito permite generar hasta 10 minutos de audio por mes con marcas de agua.",
+    "id": "lyria-4-7b44d8",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "OpenGuardrail",
+    "companía": "Alibaba",
+    "tipo": "Agentes IA",
+    "precio": "Gratuito",
+    "descripcion": "Servicio de código abierto que convierte evidencias de agentes en decisiones ALLOW o DENY para herramientas y acciones.",
+    "web": "https://github.com/alibaba/openguardrail",
+    "funciones": [
+      "Evaluar evidencia de comportamiento de agentes",
+      "Emitir decisiones ALLOW o DENY",
+      "Integrar con APIs de herramientas",
+      "Personalizar reglas de decisión",
+      "Monitorear y registrar logs de decisiones"
+    ],
+    "caracteristicas": [
+      "Código abierto y totalmente auditable",
+      "Soporte multi‑lenguaje",
+      "Detección de contexto e intención",
+      "Actualizaciones frecuentes",
+      "Sin dependencia de proveedores externos"
+    ],
+    "etica": "La naturaleza open source facilita la auditoría, pero la falta de control centralizado puede generar sesgos no detectados.",
+    "compania": "OpenGuardrail Inc.",
+    "limite_gratis": "El plan gratuito incluye acceso ilimitado al código y a la API de toma de decisiones.",
+    "id": "openguardrail-60442c",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Diffusers.js",
+    "companía": "Hugging Face",
+    "tipo": "Generación de contenido",
+    "precio": "Gratuito",
+    "descripcion": "Biblioteca que permite generar imágenes, videos y música directamente en el navegador sin enviar datos a servidores externos.",
+    "web": "https://github.com/huggingface/diffusers.js",
+    "funciones": [
+      "Generar imágenes a partir de texto",
+      "Crear videos mediante síntesis",
+      "Sintetizar música a partir de prompts",
+      "Ejecutar modelos localmente en el cliente",
+      "Personalizar modelos con fine‑tuning"
+    ],
+    "caracteristicas": [
+      "Ejecución totalmente en el navegador",
+      "Soporte para modelos pre‑entrenados",
+      "API sencilla y documentación",
+      "Sin necesidad de GPU externa",
+      "Código abierto bajo licencia permissiva"
+    ],
+    "etica": "Al procesar todo localmente, se protege la privacidad del usuario, aunque el rendimiento depende del dispositivo.",
+    "compania": "Diffusers Technologies",
+    "limite_gratis": "El uso es totalmente gratuito, sin límites de suscripción, pero puede requerir hardware potente.",
+    "id": "diffusers-js-8d6af8",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "AIDesigner Desktop",
+    "companía": "AIDesigner",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "descripcion": "Entorno de diseño colaborativo donde agentes de IA pueden crear y gestionar proyectos visuales.",
+    "web": "https://www.aidesigner.ai",
+    "funciones": [
+      "Crear diseños visuales con ayuda de IA",
+      "Colaborar con agentes en tiempo real",
+      "Exportar archivos a PNG, SVG, etc.",
+      "Control de versiones de proyectos",
+      "Integración con herramientas de UI/UX"
+    ],
+    "caracteristicas": [
+      "Interfaz de arrastrar y soltar",
+      "Soporte para múltiples agentes IA",
+      "Historial de cambios automático",
+      "Compatibilidad con plugins",
+      "Acceso basado en nube"
+    ],
+    "etica": "Los datos de proyecto pueden contener información confidencial; es importante asegurar la encriptación y control de acceso.",
+    "compania": "AIDesigner Corp.",
+    "limite_gratis": "El plan gratuito permite crear hasta 3 proyectos con almacenamiento limitado de 10 GB.",
+    "id": "aidesigner-desktop-d823e5",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Nibbling",
+    "companía": "Base Labs",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Freemium",
+    "descripcion": "Versión optimizada de Inkling 2 Small que reduce un 35 % la cantidad de tokens de salida, mejorando eficiencia.",
+    "web": "https://base-labs.ai",
+    "funciones": [
+      "Generar texto conciso",
+      "Responder preguntas",
+      "Resumir documentos",
+      "Adaptarse a dominios específicos",
+      "Integrar mediante API REST"
+    ],
+    "caracteristicas": [
+      "Menor consumo de tokens",
+      "Entrenamiento post‑fine‑tuned",
+      "Soporte multilingüe",
+      "Despliegue fácil en la nube",
+      "API de inferencia de bajo latencia"
+    ],
+    "etica": "Al reducir la longitud de respuestas, se minimiza el riesgo de generar contenido inapropiado, pero se debe vigilar la calidad del contenido.",
+    "compania": "Nibbling AI",
+    "limite_gratis": "El plan gratuito ofrece 5 000 tokens de salida al mes con marcas de agua.",
+    "id": "nibbling-d9b9d5",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Mochi 2",
+    "companía": "Genmo",
+    "tipo": "Agentes IA",
+    "precio": "Pago",
+    "descripcion": "Modelo de 45 B que simula entornos y controla robots mediante inferencia, sin necesidad de instrucciones explícitas.",
+    "web": "https://genmo.ai",
+    "funciones": [
+      "Simular escenarios físicos",
+      "Planificar acciones roboticas",
+      "Aprender de interacción sin prompts",
+      "Generar políticas de control",
+      "Integrar con simuladores como ROS"
+    ],
+    "caracteristicas": [
+      "Escala de 45 B parámetros",
+      "Simulación física en tiempo real",
+      "Control continuo sin prompts",
+      "Compatibilidad con ROS y frameworks robotics",
+      "Alto rendimiento en inferencia"
+    ],
+    "etica": "El uso en control de robots plantea riesgos de seguridad; se requieren pruebas rigurosas y mecanismos de parada de emergencia.",
+    "compania": "Mochi AI",
+    "limite_gratis": "No hay plan gratuito; se requiere suscripción paga para acceder al modelo.",
+    "id": "mochi-2-c29767",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Kumo-Labs Tabular Language Prediction Model",
+    "companía": "NVIDIA",
+    "tipo": "Productividad",
+    "precio": "Gratuito",
+    "descripcion": "Modelo que permite a los LLMs comprender y predecir datos tabulares mediante aprendizaje in‑contexto.",
+    "web": "https://www.nvidia.com",
+    "funciones": [
+      "Predecir valores tabulares",
+      "Generar consultas SQL a partir de descripciones",
+      "Limpiar y validar datos tabulares",
+      "Inferir relaciones entre columnas",
+      "Integrar con dashboards y BI"
+    ],
+    "caracteristicas": [
+      "Soporte para múltiples formatos tabulares (CSV, Excel, JSON)",
+      "Entrenamiento ligero sin necesidad de etiquetas",
+      "API de predicción de baja latencia",
+      "Alta precisión en series temporales",
+      "Compatibilidad con LLMs populares"
+    ],
+    "etica": "Al trabajar con datos tabulares, se deben asegurar prácticas de anonimización para evitar fugas de información personal.",
+    "compania": "Kumo Labs",
+    "limite_gratis": "El plan gratuito permite hasta 10 000 predicciones mensuales con límites de tamaño de contexto.",
+    "id": "kumo-labs-tabular-language-prediction-model-f56c51",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Freesolo Gym",
+    "descripcion": "Plataforma que permite convertir un producto de IA en un modelo propietario que puedes ejecutar y personalizar.",
+    "compania": "Freesolo AI",
+    "tipo": "Productividad",
+    "precio": "Pago",
+    "funciones": [
+      "Empaquetar modelo para ejecución local",
+      "Exportar a formatos compatibles",
+      "Gestionar licencias y derechos",
+      "Escalar inferencia en infraestructura propia",
+      "Monitorizar rendimiento y métricas"
+    ],
+    "caracteristicas": [
+      "Soporte para frameworks principales (TensorFlow, PyTorch)",
+      "Licencia perpetua",
+      "Actualizaciones continuas",
+      "Sandbox de pruebas integrado",
+      "Integración CI/CD"
+    ],
+    "etica": "Al poseer el modelo, se reduce la dependencia de terceros, pero la responsabilidad de seguridad recae en el usuario.",
+    "limite_gratis": "No hay plan gratuito; se necesita compra para acceder al modelo.",
+    "web": "https://www.producthunt.com/products/freesolo-gym",
+    "id": "freesolo-gym-0cd79c",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "CapTable by Lovie",
+    "descripcion": "Gestión de la tabla de capital (cap table) enfocada en SAFEs y convertibles, con interfaz sencilla.",
+    "compania": "Lovie",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "funciones": [
+      "Registrar SAFEs y convertibles",
+      "Calcular dilución y participación accionarial",
+      "Generar reportes financieros",
+      "Integrar con contabilidad",
+      "Exportar a CSV o Excel"
+    ],
+    "caracteristicas": [
+      "Interfaz intuitiva y fácil de usar",
+      "Cálculo automático de participación",
+      "Historial de rondas de financiación",
+      "Acceso seguro con autenticación de dos factores",
+      "API para integración con otros sistemas"
+    ],
+    "etica": "Los datos financieros son sensibles; se deben aplicar controles de acceso y cumplimiento normativo.",
+    "limite_gratis": "El plan gratuito permite gestionar hasta 5 SAFEs con almacenamiento limitado.",
+    "web": "https://www.captable.ai/",
+    "id": "captable-by-lovie-fb3136",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Loosn",
+    "descripcion": "Sesión de fisioterapia guiada por IA de 13 minutos, supervisada por fisioterapeutas licenciados.",
+    "compania": "Loosn Health",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "funciones": [
+      "Ofrecer ejercicios guiados en tiempo real",
+      "Monitorear movimiento mediante cámara",
+      "Proveer feedback biomecánico",
+      "Almacenar historial de sesiones",
+      "Conectar con fisioterapeutas para seguimiento"
+    ],
+    "caracteristicas": [
+      "Duración de 13 minutos por sesión",
+      "Supervisión humana de fisioterapeutas",
+      "Integración con wearables y sensores",
+      "Contenido multilingüe",
+      "Cumplimiento de normas de salud y privacidad"
+    ],
+    "etica": "Los datos de movimiento y salud son sensibles; se requiere consentimiento informado y cifrado.",
+    "limite_gratis": "El plan gratuito incluye una sesión de prueba de 5 minutos y registro básico.",
+    "web": "https://www.loosn.io/",
+    "id": "loosn-c01815",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Zots",
+    "descripcion": "Zots es una capa de comunicación entre agentes de código que permite la coordinación y el intercambio de contexto entre asistentes de programación autónomos.",
+    "compania": "Zots",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Comunicación entre agentes",
+      "Compartir contexto de código",
+      "Orquestación de tareas",
+      "Integración con IDEs",
+      "Monitoreo de agentes"
+    ],
+    "caracteristicas": [
+      "Protocolo abierto",
+      "Baja latencia",
+      "Soporte multi-lenguaje",
+      "Seguridad integrada",
+      "Escalable"
+    ],
+    "etica": "Zots prioriza la privacidad del código al no almacenar datos sensibles y mitiga sesgos mediante protocolos transparentes.",
+    "limite_gratis": "Plan gratuito permite hasta 5 agentes concurrentes y 1000 mensajes al día.",
+    "web": "https://www.producthunt.com/products/zots",
+    "id": "zots-922e1b",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
