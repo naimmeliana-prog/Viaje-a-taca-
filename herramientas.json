@@ -12336,14 +12336,14 @@
     ],
     "etica": "Prioriza la seguridad y la alineación de la IA mediante el principio de 'humano en el bucle' automatizado, reduciendo el riesgo de sesgos operativos o acciones maliciosas sin almacenar datos sensibles del usuario más allá de los logs de auditoría necesarios.",
     "limite_gratis": "El plan gratuito permite monitorizar hasta 5 agentes concurrentes con políticas básicas y retención de logs de 7 días.",
-    "web": "https://www.phinq.co/",
+    "web": "",
     "id": "phinq-3a1e48",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 1
   },
   {
     "nombre": "Pickle Browser",
@@ -26874,7 +26874,7 @@
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Brandy",
@@ -26898,14 +26898,14 @@
     ],
     "etica": "Respetuosa con la privacidad del usuario y evita sesgos al mostrar múltiples perspectivas.",
     "limite_gratis": "El plan gratuito permite hasta 5 comparaciones diarias, con acceso limitado a historial.",
-    "web": "https://www.producthunt.com/products/brandy-6",
+    "web": "https://brandyhq.com/",
     "id": "brandy-4c532b",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Doc2Doodle",
@@ -26975,7 +26975,7 @@
     "tipo": "Agentes IA",
     "precio": "Gratuito",
     "descripcion": "Servicio de código abierto que convierte evidencias de agentes en decisiones ALLOW o DENY para herramientas y acciones.",
-    "web": "https://github.com/alibaba/openguardrail",
+    "web": "https://openguardrails.com/",
     "funciones": [
       "Evaluar evidencia de comportamiento de agentes",
       "Emitir decisiones ALLOW o DENY",
@@ -26998,7 +26998,8 @@
     "pago": false,
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "Diffusers.js",
@@ -27068,7 +27069,7 @@
     "tipo": "Chatbot / Asistente",
     "precio": "Freemium",
     "descripcion": "Versión optimizada de Inkling 2 Small que reduce un 35 % la cantidad de tokens de salida, mejorando eficiencia.",
-    "web": "https://base-labs.ai",
+    "web": "",
     "funciones": [
       "Generar texto conciso",
       "Responder preguntas",
@@ -27091,7 +27092,8 @@
     "pago": true,
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "Mochi 2",
@@ -27177,14 +27179,14 @@
     ],
     "etica": "Al poseer el modelo, se reduce la dependencia de terceros, pero la responsabilidad de seguridad recae en el usuario.",
     "limite_gratis": "No hay plan gratuito; se necesita compra para acceder al modelo.",
-    "web": "https://www.producthunt.com/products/freesolo-gym",
+    "web": "https://freesolo.co/",
     "id": "freesolo-gym-0cd79c",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "CapTable by Lovie",
@@ -27275,6 +27277,370 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-16",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 2
+  },
+  {
+    "nombre": "Metergraph Fine Tuned Models",
+    "companio": "Metergraph",
+    "tipo": "Ajuste fino de modelos",
+    "precio": "Freemium",
+    "descripcion": "Plataforma que permite realizar ajuste fino (fine-tuning) de modelos open-weight utilizando trazas de producción propias, adaptando el modelo a casos de uso específicos.",
+    "web": "",
+    "funciones": [
+      "Ajuste fino de modelos open-weight",
+      "Ingesta y procesamiento de trazas de producción",
+      "Evaluación de versiones ajustadas",
+      "Despliegue de modelos personalizados"
+    ],
+    "caracteristicas": [
+      "Soporte para modelos de pesos abiertos",
+      "Integración con pipelines de producción",
+      "Control de versiones de modelos",
+      "Optimización basada en datos reales"
+    ],
+    "etica": "El uso de trazas de producción puede exponer datos sensibles si no se anonimizan adecuadamente; es necesario auditar los datos de entrenamiento para evitar sesgos heredados de los registros operativos.",
+    "compania": "Metergraph",
+    "id": "metergraph-fine-tuned-models-86cc70",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite ajustar modelos pequeños con un volumen limitado de trazas y sin despliegue en producción."
+  },
+  {
+    "nombre": "Thinking Machines Real-time AI Model",
+    "companio": "Thinking Machines",
+    "tipo": "Modelo de IA en tiempo real",
+    "precio": "Pago",
+    "descripcion": "Modelo de inteligencia artificial diseñado para responder en tiempo real, actualmente disponible en una vista previa limitada por Thinking Machines.",
+    "web": "https://thinkingmachines.ai/",
+    "funciones": [
+      "Inferencia de baja latencia",
+      "Procesamiento de flujos de datos en tiempo real",
+      "Respuesta inmediata a consultas",
+      "Integración con aplicaciones interactivas"
+    ],
+    "caracteristicas": [
+      "Arquitectura optimizada para latencia mínima",
+      "Acceso restringido en vista previa",
+      "Escalabilidad para entornos de producción",
+      "Interfaz de API en tiempo real"
+    ],
+    "etica": "La inferencia en tiempo real puede aumentar el consumo energético y la huella de carbono; además, el acceso limitado puede generar desigualdades en la adopción de la tecnología.",
+    "compania": "Thinking Machines",
+    "id": "thinking-machines-real-time-ai-model-16bd9d",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "Sin plan gratuito; el acceso se otorga mediante vista previa limitada y probablemente bajo contrato de pago."
+  },
+  {
+    "nombre": "Perplexity Guardian 1 Decider",
+    "companio": "Perplexity",
+    "tipo": "Detección de amenazas",
+    "precio": "Pago",
+    "descripcion": "Modelo de decisión especializado en detección de seguridad que puntúa logs y sesiones de agentes en una sola pasada, con un AUPRC de 0.923 en SecDetec.",
+    "web": "",
+    "funciones": [
+      "Puntuación de logs de seguridad",
+      "Análisis de sesiones de agentes de IA",
+      "Detección de amenazas en tiempo real",
+      "Informe de riesgo por sesión"
+    ],
+    "caracteristicas": [
+      "Métrica AUPRC de 0.923 en SecDetec",
+      "Evaluación en una sola pasada",
+      "Enfocado en agentes de IA",
+      "Integración con sistemas de logging"
+    ],
+    "etica": "Puede generar falsos positivos que afecten la disponibilidad de usuarios legítimos; su uso requiere transparencia en los criterios de puntuación para evitar discriminación algorítmica.",
+    "compania": "Perplexity",
+    "id": "perplexity-guardian-1-decider-161919",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "Sin plan gratuito; se trata de un modelo de seguridad empresarial de acceso de pago."
+  },
+  {
+    "nombre": "Mistral 5",
+    "companio": "Mistral",
+    "tipo": "Modelo de lenguaje (open-weight)",
+    "precio": "Gratuito",
+    "descripcion": "Familia de modelos open-weight de Mistral AI que compiten en tamaño con modelos chinos, aunque su licencia de uso genera debate.",
+    "web": "",
+    "funciones": [
+      "Generación de texto",
+      "Traducción automática",
+      "Resumen de documentos",
+      "Respuesta a preguntas"
+    ],
+    "caracteristicas": [
+      "Pesos abiertos para descarga",
+      "Rendimiento competitivo frente a modelos chinos",
+      "Disponible en varios tamaños",
+      "Licencia de uso restringida"
+    ],
+    "etica": "Al ser open-weight, puede ser utilizado para generar contenido dañino sin supervisión; la ambigüedad de la licencia puede limitar su adopción empresarial responsable.",
+    "compania": "Mistral AI",
+    "id": "mistral-5-9d738c",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "Los pesos del modelo son descargables gratuitamente, pero la licencia puede restringir usos comerciales o de alto riesgo."
+  },
+  {
+    "nombre": "Ateve",
+    "companio": "Ateve",
+    "tipo": "Búsqueda para agentes IA",
+    "precio": "Freemium",
+    "descripcion": "Motor de búsqueda optimizado para agentes de inteligencia artificial que ofrece recuperación de información a un costo reducido frente a alternativas como Exa.",
+    "web": "https://ateve.ai/",
+    "funciones": [
+      "Búsqueda optimizada para agentes IA",
+      "Recuperación de información web",
+      "Integración con flujos de agentes",
+      "Consulta de bajo costo"
+    ],
+    "caracteristicas": [
+      "Costo reducido frente a Exa",
+      "Enfocado en agentes autónomos",
+      "API para desarrolladores",
+      "Indexación rápida de fuentes"
+    ],
+    "etica": "La búsqueda automatizada para agentes puede rastrear contenido sin respetar archivos robots.txt ni derechos de autor; se debe implementar filtrado de fuentes confiables.",
+    "compania": "Ateve",
+    "id": "ateve-a1574c",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito incluye un volumen limitado de búsquedas al mes para agentes, con acceso a funciones básicas de recuperación."
+  },
+  {
+    "nombre": "Vocci",
+    "companio": "Vocci",
+    "tipo": "Asistente de programación",
+    "precio": "Freemium",
+    "descripcion": "Herramienta que transforma conversaciones en tareas ejecutables para asistentes de IA como Claude o Codex, facilitando la automatización de flujos de trabajo.",
+    "web": "",
+    "funciones": [
+      "Conversión de diálogos en tareas",
+      "Integración con Claude y Codex",
+      "Gestión de tareas de desarrollo",
+      "Seguimiento de instrucciones"
+    ],
+    "caracteristicas": [
+      "Interfaz basada en conversación",
+      "Exportación de tareas a modelos de IA",
+      "Organización de flujos de trabajo",
+      "Soporte para múltiples asistentes"
+    ],
+    "etica": "Puede automatizar la generación de código sin revisión humana adecuada, introduciendo errores o vulnerabilidades de seguridad si no se audita el resultado.",
+    "compania": "Vocci",
+    "id": "vocci-dc6026",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite convertir un número limitado de conversaciones al mes y exportar tareas a un solo asistente de IA."
+  },
+  {
+    "nombre": "Spotify AI music remix service",
+    "companio": "Spotify",
+    "tipo": "Generación de música",
+    "precio": "Freemium",
+    "descripcion": "Servicio de Spotify que utiliza inteligencia artificial para crear remixes de canciones, con lanzamiento previsto a principios del próximo año.",
+    "web": "",
+    "funciones": [
+      "Remix automático de canciones",
+      "Adaptación de estilos musicales",
+      "Generación de variantes de pistas",
+      "Integración con la biblioteca de Spotify"
+    ],
+    "caracteristicas": [
+      "Impulsado por IA generativa",
+      "Lanzamiento próximo previsto",
+      "Acceso para usuarios de Spotify",
+      "Personalización de remixes"
+    ],
+    "etica": "El remix generado por IA puede infringir derechos de autor de artistas originales si no se compensan adecuadamente; también plantea dudas sobre la autoría musical.",
+    "compania": "Spotify",
+    "id": "spotify-ai-music-remix-service-46608f",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "Los usuarios gratuitos podrán crear un número limitado de remixes al mes con anuncios, mientras que Premium ofrecerá descargas ilimitadas."
+  },
+  {
+    "nombre": "AIbyME",
+    "companio": "LG",
+    "tipo": "Asistente personal",
+    "precio": "Pago",
+    "descripcion": "Software de asistente de IA (subordinada) diseñado para monitores de 2027, con un área dedicada a un chatbot integrado en la pantalla.",
+    "web": "https://www.aibyme.com/",
+    "funciones": [
+      "Asistencia contextual en pantalla",
+      "Chatbot integrado al monitor",
+      "Gestión de ventanas y tareas",
+      "Interacción por voz y texto"
+    ],
+    "caracteristicas": [
+      "Diseñado para monitores de próxima generación",
+      "Área dedicada de chatbot",
+      "Integración con sistema operativo",
+      "Interfaz de subordinada de IA"
+    ],
+    "etica": "La presencia constante de un asistente en el monitor puede generar vigilancia continua de la actividad del usuario; es vital garantizar el consentimiento y el procesamiento local de datos.",
+    "compania": "AIbyME",
+    "id": "aibyme-8dde6c",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "Sin plan gratuito; se trata de software especializado para hardware futuro con licencia de pago."
+  },
+  {
+    "nombre": "Bug Scouts",
+    "descripcion": "Agentes de IA que mapean automáticamente los recorridos de usuario y detectan errores ocultos en aplicaciones web y móviles.",
+    "precio": "Freemium",
+    "funciones": [
+      "Mapeo automático de recorridos de usuario",
+      "Detección de bugs ocultos mediante simulación",
+      "Generación de informes detallados de errores",
+      "Integración con pipelines CI/CD",
+      "Análisis de causa raíz asistido por IA"
+    ],
+    "caracteristicas": [
+      "Agentes autónomos que exploran la aplicación",
+      "Cobertura completa de flujos críticos",
+      "Panel de control en tiempo real",
+      "Soporte para aplicaciones web, móviles y APIs",
+      "Priorización de bugs por impacto en el usuario"
+    ],
+    "etica": "Respeta la privacidad al no almacenar datos sensibles de usuarios finales; los sesgos se mitigan mediante pruebas diversas y supervisión humana.",
+    "web": "https://www.producthunt.com/products/qa-tech",
+    "tipo": "Agentes IA / Pruebas de software",
+    "compania": "Bug Scouts Inc.",
+    "id": "bug-scouts-c2dcb2",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito limitado a 100 recorridos de usuario por mes y 5 agentes concurrentes.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Clueso AI",
+    "descripcion": "Editor de vídeo impulsado por IA que permite editar vídeos mediante comandos de chat en lenguaje natural.",
+    "precio": "Freemium",
+    "funciones": [
+      "Edición de vídeo por chat conversacional",
+      "Corte, recorte y unión automática de clips",
+      "Adición de subtítulos, transiciones y efectos",
+      "Generación de clips optimizados para redes sociales",
+      "Exportación en múltiples formatos y resoluciones"
+    ],
+    "caracteristicas": [
+      "Interfaz conversacional en lenguaje natural",
+      "Procesamiento de lenguaje natural para entender instrucciones",
+      "Plantillas predefinidas para casos de uso comunes",
+      "Colaboración en tiempo real con equipo",
+      "Soporte para resolución 4K y HDR"
+    ],
+    "etica": "Los datos de vídeo se cifran en tránsito y en reposo; no se utilizan para entrenar modelos sin consentimiento explícito del usuario.",
+    "web": "https://www.producthunt.com/products/clueso",
+    "tipo": "Edición de vídeo / Generación de vídeo",
+    "compania": "Clueso AI",
+    "id": "clueso-ai-6cc5cc",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito permite editar hasta 10 minutos de vídeo al mes con marca de agua y exportación en 720p.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Caramel-2",
+    "descripcion": "Caramel-2 es un modelo de voz de código abierto y gratuito diseñado para generar audio con una naturalidad casi indistinguible de la voz humana.",
+    "compania": "Comunidad de código abierto",
+    "tipo": "Generación de voz",
+    "precio": "Gratuito",
+    "funciones": [
+      "Síntesis de voz realista",
+      "Clonación de voz personalizable",
+      "Integración mediante API",
+      "Soporte multilingüe básico",
+      "Personalización de tono y acento"
+    ],
+    "caracteristicas": [
+      "Código abierto y transparente",
+      "Alta fidelidad audio",
+      "Filtros de ética integrados",
+      "Compatibilidad con múltiples plataformas",
+      "Sin costo de licencia"
+    ],
+    "etica": "Al ser de código abierto, permite auditoría y mitigación de sesgos en la generación de voz. Sin embargo, su uso indebido para clonación sin consentimiento plantea riesgos de impersonación.",
+    "limite_gratis": "Acceso completo al modelo de voz sin costo, aunque requiere configuración técnica y conocimientos de implementación para su uso práctico.",
+    "web": "https://caramel.forge.apps.education.fr/",
+    "id": "caramel-2-e927c8",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-18",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "EvalRouter by Kimpton",
+    "descripcion": "EvalRouter es una plataforma unificada para ejecutar, comparar y automatizar evaluaciones de modelos de IA, optimizando su rendimiento y fiabilidad.",
+    "compania": "Kimpton",
+    "tipo": "Evaluación y comparación de IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Ejecución automatizada de pruebas",
+      "Comparación side-by-side de modelos",
+      "Generación de reportes de métricas",
+      "Integración con APIs de proveedores de IA",
+      "Monitoreo de umbrales de rendimiento"
+    ],
+    "caracteristicas": [
+      "Interfaz de usuario intuitiva",
+      "Soporte para múltiples modelos y proveedores",
+      "Resultados en tiempo real",
+      "Personalización de criterios de evaluación",
+      "Exportación de datos a formatos estándar"
+    ],
+    "etica": "Al proporcionar métricas estandarizadas, promueve la transparencia y comparabilidad de modelos de IA. No obstante, la calidad de las evaluaciones depende de la adecuación de los conjuntos de prueba y datos de referencia.",
+    "limite_gratis": "Plan gratuito con un número mensual limitado de evaluaciones y acceso a funciones básicas de comparación, mientras que los planes premium desbloquean ejecuciones ilimitadas y reportes avanzados.",
+    "web": "https://kimpton.ai/",
+    "id": "evalrouter-by-kimpton-b3b913",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
