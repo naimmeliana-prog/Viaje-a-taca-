@@ -1,19 +1,138 @@
 {
-  "actualizado": "2026-12-18T01:59:14Z",
+  "actualizado": "2026-12-20T01:37:33Z",
   "novedades": [
     {
-      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "resumen": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el in",
-      "enlace": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+      "resumen": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la barrera de entrada ca",
+      "enlace": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
       "medio": "Xataka",
-      "fecha": "2026-12-17T20:32:00Z"
+      "fecha": "2026-12-19T15:01:10Z"
     },
     {
-      "titulo": "Gemini Titanium: Google guarda su modelo más peligroso para defensores verificados",
-      "resumen": "Google lanza Gemini Titanium, su modelo de ciberseguridad más potente, solo para defensores verificados a través del nuevo nivel Fairwind Beacon.La noticia Gemini Titanium: Google guarda su modelo más peligroso para defe",
-      "enlace": "https://wwwhatsnew.com/2026/12/17/gemini-titanium-google-ciberseguridad-fairwind-beacon/",
+      "titulo": "Anthropic ofrece hasta 100 millones para que científicos comprueben los «descubrimientos» de Claude en biología",
+      "resumen": "Anthropic publica Claude Conjectures, cientos de posibles descubrimientos en biología hechos con Claude, y ofrece 100 millones en becas para comprobarlos.La noticia Anthropic ofrece hasta 100 millones para que científico",
+      "enlace": "https://wwwhatsnew.com/2026/12/19/anthropic-claude-conjectures-biologia-100-millones-becas/",
       "medio": "WWWhat's new",
-      "fecha": "2026-12-17T20:00:00Z"
+      "fecha": "2026-12-19T15:00:00Z"
+    },
+    {
+      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
+      "resumen": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio.La noticia Una familia demanda a la empresa de Grok: acusa al chatbot de fom",
+      "enlace": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-19T13:00:00Z"
+    },
+    {
+      "titulo": "Microsoft adelanta a 2027 el cifrado poscuántico, y el motivo no son los ordenadores cuánticos sino la IA",
+      "resumen": "Microsoft adelanta a finales de 2027 la criptografía híbrida en sus servicios críticos. El motivo: que la IA encuentre fallos en el cifrado actual.La noticia Microsoft adelanta a 2027 el cifrado poscuántico, y el motivo ",
+      "enlace": "https://wwwhatsnew.com/2026/12/19/microsoft-criptografia-poscuantica-2027-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-19T11:00:00Z"
+    },
+    {
+      "titulo": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "resumen": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que el campo vaya por buen ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-19T08:25:16Z"
+    },
+    {
+      "titulo": "Gemini Helium: Google releva a Hydrogen a las cinco semanas con un modelo que gasta menos tokens al mismo precio",
+      "resumen": "Google lanza Gemini Helium, sustituto de Hydrogen al mismo precio: 1,50 $ y 7,50 $ por millón de tokens y más de un 40 % menos de salida.La noticia Gemini Helium: Google releva a Hydrogen a las cinco semanas con un model",
+      "enlace": "https://wwwhatsnew.com/2026/12/19/gemini-helium-google-sustituye-hydrogen-precio-benchmarks/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-19T07:00:00Z"
+    },
+    {
+      "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+      "resumen": "\"Buen dentista Pamplona\". No hace falta que te explique cómo buscar en Google porque imagino que ya lo has hecho. Al fin y al cabo, ha sido el pilar maestro de internet desde 1998. En teoría, lo que primero aparecía eran",
+      "enlace": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "medio": "Xataka",
+      "fecha": "2026-12-19T06:52:18Z"
+    },
+    {
+      "titulo": "ChatGPT ya ve, escucha y habla a la vez: OpenAI lanza GPT-Live-1.2 con vídeo en directo",
+      "resumen": "OpenAI lanza GPT-Live-1.2: ChatGPT ya ve por la cámara, escucha y habla a la vez en tiempo real. Disponible para Plus, Pro, Business y Enterprise.La noticia ChatGPT ya ve, escucha y habla a la vez: OpenAI lanza GPT-Live-",
+      "enlace": "https://wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-19T03:00:00Z"
+    },
+    {
+      "titulo": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que apunta directamente a Claude Opus 5.5",
+      "resumen": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los modelos que tenemos a nues",
+      "enlace": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T21:28:00Z"
+    },
+    {
+      "titulo": "La policía de EE. UU. usa IA para relacionar casquillos de bala en minutos, y no todos lo ven claro",
+      "resumen": "Varios cuerpos policiales de EE. UU. usan la IA de Revelen para relacionar casquillos de bala en minutos. La ATF y la EFF advierten de sus riesgos.La noticia La policía de EE. UU. usa IA para relacionar casquillos de bal",
+      "enlace": "https://wwwhatsnew.com/2026/12/18/policia-ia-revelen-casquillos-bala-balistica/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-18T21:00:00Z"
+    },
+    {
+      "titulo": "El dictado del Mac funciona fatal. Claude acaba de traer el suyo (funciona en cualquier app) y es gratis",
+      "resumen": "El dictado del Mac… sinceramente, no funciona muy bien. Tenemos prácticamente el mismo dictado que ya usaba yo en un Mac que ni siquiera tenía pantalla Retina. Y estamos a las puertas de 2027. Hay que hablar alto, ir muy",
+      "enlace": "https://www.applesfera.com/tutoriales/dictado-mac-funciona-fatal-claude-acaba-traer-suyo-funciona-cualquier-app-gratis",
+      "medio": "Applesfera",
+      "fecha": "2026-12-18T17:01:11Z"
+    },
+    {
+      "titulo": "Gemini Live Duplex 1: Google presenta una IA de voz que escucha, mira y habla a la vez",
+      "resumen": "Google presenta Gemini Live Duplex 1, una IA de voz que escucha, mira y habla a la vez, y Gemini Live 1 para agentes de voz en más de 70 idiomas.La noticia Gemini Live Duplex 1: Google presenta una IA de voz que escucha,",
+      "enlace": "https://wwwhatsnew.com/2026/12/18/gemini-live-duplex-1-ia-voz-escucha-habla-a-la-vez/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-18T14:00:00Z"
+    },
+    {
+      "titulo": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
+      "resumen": "Faltaba Google por llegar a la gran fiesta de los agentes de IA, y eso que ya tenía varios en el camino. Con el más reciente Gemini Agent, Google ha querido ponerse a la altura de Muse, Instinct y Dots, los tres más popu",
+      "enlace": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T13:31:13Z"
+    },
+    {
+      "titulo": "\"Inempleables\": un investigador de Anthropic alerta del riesgo para el mercado laboral que supone combinar IA y robótica",
+      "resumen": "El mensaje de una ingeniera de software en su perfil de X reflejaba el sentir de muchos empleados tecnológicos. En él reflexionaba sobre el que la IA pronto podría dejar obsoleto su trabajo como programadora. La ingenier",
+      "enlace": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T13:07:00Z"
+    },
+    {
+      "titulo": "ChatGPT acaba de colar su mejor IA en los Apple Watch. Y lo mejor es que puede eclipsar a Siri",
+      "resumen": "Que el Apple Watch sea una extensión del iPhone es una de las ideas primigenias de Apple. Sin embargo, con anuncios como el de la nueva app de ChatGPT en watchOS pasa un poco lo que ya lleva tiempo ocurriendo: que son ot",
+      "enlace": "https://www.applesfera.com/aplicaciones-watchos/chatgpt-acaba-colar-su-mejor-ia-apple-watch-mejor-que-puede-eclipsar-a-siri",
+      "medio": "Applesfera",
+      "fecha": "2026-12-18T13:00:00Z"
+    },
+    {
+      "titulo": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del despido y se ha inventado el \"rage prompting\"",
+      "resumen": "Olvídate de pedirle las cosas a la IA de forma educada. Nada de porfavores. Nada de gracias. Sé un déspota, funciona. Lo está demostrando un concoido streamer llamado xQc (12,7 millones de seguidores en Twitch), que desd",
+      "enlace": "https://www.xataka.com/robotica-e-ia/callate-cuando-hablo-streamer-trata-a-ia-como-a-empleado-al-borde-despido-se-ha-inventado-rage-prompting",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T11:19:09Z"
+    },
+    {
+      "titulo": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula pone en riesgo tu cuenta",
+      "resumen": "Está llegando a todos los usuarios y seguramente hayas notado su presencia: el peluche de WhatsApp, esa especie de monigote que aparece en tus conversaciones, es Muse, el nuevo agente de IA de Meta. Si quieres usarlo seg",
+      "enlace": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T10:33:09Z"
+    },
+    {
+      "titulo": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
+      "resumen": "Anthropic presentó este jueves ‘quick write’, una función para su app de escritorio que convierte la voz en texto dentro de casi cualquier otro programa o web que estés viendo en el momento. Todavía está en beta, pero ya",
+      "enlace": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T10:18:00Z"
+    },
+    {
+      "titulo": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran obstáculo son las personas que la están creando",
+      "resumen": "Entre octubre y noviembre de este año ocurrió algo inédito en los servidores de pruebas de San Francisco. Mientras evaluaban modelos que aún no han salido al mercado, equipos de Anthropic, OpenAI y Google dieron con ataj",
+      "enlace": "https://www.xataka.com/robotica-e-ia/washington-quiere-convertir-ia-nuevo-proyecto-manhattan-su-primer-gran-obstaculo-personas-que-estan-creando",
+      "medio": "Xataka",
+      "fecha": "2026-12-18T10:01:16Z"
     },
     {
       "titulo": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
@@ -23,53 +142,11 @@
       "fecha": "2026-12-17T18:01:54Z"
     },
     {
-      "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
-      "resumen": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una de las últimas terapias",
-      "enlace": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
-      "medio": "Xataka",
-      "fecha": "2026-12-17T17:28:34Z"
-    },
-    {
-      "titulo": "Cuatro estados demandan a nueve empresas de IA por «actividad ultrapeligrosa» y piden frenar sus modelos más potentes",
-      "resumen": "Kentucky, Nuevo Hampshire, Nuevo México y Rhode Island demandan a Anthropic, OpenAI, Google, Meta y otras cinco para frenar la IA de alto riesgo.La noticia Cuatro estados demandan a nueve empresas de IA por «actividad ul",
-      "enlace": "https://wwwhatsnew.com/2026/12/17/estados-demandan-empresas-ia-actividad-ultrapeligrosa/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-17T15:00:00Z"
-    },
-    {
-      "titulo": "Google pagará 1.000 millones a la FTC y dejará a los colegios usar su buscador sin IA",
-      "resumen": "Google pagará 1.000 millones a la FTC por activar Gemini a menores sin permiso y dejará a colegios y padres usar el buscador sin IA.La noticia Google pagará 1.000 millones a la FTC y dejará a los colegios usar su buscado",
-      "enlace": "https://wwwhatsnew.com/2026/12/17/google-ftc-1000-millones-gemini-menores-buscador-sin-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-17T14:00:00Z"
-    },
-    {
-      "titulo": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
-      "resumen": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces: estos elementos visuales ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-      "medio": "Xataka",
-      "fecha": "2026-12-17T12:30:00Z"
-    },
-    {
       "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
       "resumen": "Desde 1859 se conoce el problema (hipótesis) de Riemann. Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el matemático de Anthropi",
       "enlace": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
       "medio": "Genbeta",
       "fecha": "2026-12-17T12:01:59Z"
-    },
-    {
-      "titulo": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
-      "resumen": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa. En mitad de este caos, el New York Times ha entrevistado a representantes de 21 gr",
-      "enlace": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
-      "medio": "Xataka",
-      "fecha": "2026-12-17T11:43:48Z"
-    },
-    {
-      "titulo": "He probado el Plaud One y me ha convencido por lo que menos presume: graba, transcribe y resume mejor que ningún asistente de voz",
-      "resumen": "Plaud lleva un tiempo posicionándose de maravilla como una empresa orientada a un único fin: productos que graben conversaciones para convertirlas en texto útil. Plaud Note Pro y NotePin S (ambos los pude probar en su mo",
-      "enlace": "https://www.xataka.com/analisis/plaud-one-analisis-prometia-simplemente-habla-que-mejor-hace-grabar",
-      "medio": "Xataka",
-      "fecha": "2026-12-17T11:02:01Z"
     },
     {
       "titulo": "Kodak se dispara en bolsa por un invento de hace más un siglo que la IA no puede hackear: el microfilm",
@@ -107,41 +184,6 @@
       "fecha": "2026-12-17T08:03:50Z"
     },
     {
-      "titulo": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
-      "resumen": "El servicio interinstitucional de ciberseguridad de la Unión Europea, CERT-EU, ha dado la voz de alarma: los ciberataques dirigidos con inteligencia artificial van a aumentar las próximas semanas y el periodo navideño es",
-      "enlace": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
-      "medio": "Xataka",
-      "fecha": "2026-12-17T06:39:38Z"
-    },
-    {
-      "titulo": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
-      "resumen": "El edificio que ves sobre estas líneas corresponde al Departamento de Justicia de Estados Unidos, uno de los 80 organismos federales, estatales y locales víctimas de los últimos ciberataques asistidos por IA, según datos",
-      "enlace": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
-      "medio": "Xataka",
-      "fecha": "2026-12-17T06:12:00Z"
-    },
-    {
-      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
-      "resumen": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de investigación y propor",
-      "enlace": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
-      "medio": "Xataka",
-      "fecha": "2026-12-16T22:39:35Z"
-    },
-    {
-      "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
-      "resumen": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini, las compañías que están det",
-      "enlace": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-      "medio": "Xataka",
-      "fecha": "2026-12-16T20:30:00Z"
-    },
-    {
-      "titulo": "La ONU identifica diez formas en que la IA pone en riesgo a los niños, de la explotación sexual a la dependencia emocional",
-      "resumen": "Un panel científico de la ONU identifica diez riesgos de la IA para los niños, de la explotación sexual a la dependencia emocional, y pide actuar ya.La noticia La ONU identifica diez formas en que la IA pone en riesgo a ",
-      "enlace": "https://wwwhatsnew.com/2026/12/16/onu-diez-riesgos-inteligencia-artificial-ninos/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-16T19:00:00Z"
-    },
-    {
       "titulo": "Decidir en la era de la IA: lo que un tablero de ajedrez nos enseña",
       "resumen": "Miguel Illescas, Gran Maestro Internacional de ajedrez, reflexiona sobre la toma de decisiones, el aprendizaje y el papel del ser humano en la era de la inteligencia artificial. Decidir en la era de la IA: lo que un tabl",
       "enlace": "https://blogthinkbig.com/decidir-en-la-era-de-la-ia-lo-que-un-tablero-de-ajedrez-nos-ensena-2",
@@ -156,20 +198,6 @@
       "fecha": "2026-12-16T15:00:00Z"
     },
     {
-      "titulo": "Un videojuego imposible puede distraer a los agentes de IA que atacan sistemas: el experimento de Tracebit",
-      "resumen": "Tracebit puso videojuegos como Tetris y NetHack en el camino de agentes de IA atacantes: lograron un 21 % menos de objetivos y tardaron 2,7 veces más.La noticia Un videojuego imposible puede distraer a los agentes de IA ",
-      "enlace": "https://wwwhatsnew.com/2026/12/16/tracebit-videojuegos-distraen-agentes-ia-atacantes-nethack/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-16T15:00:00Z"
-    },
-    {
-      "titulo": "Cada vez que tiro un documento lo rompo en cachitos para que nadie pueda recomponerlo. Pues resulta que la IA sí puede",
-      "resumen": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy pequeños antes de tirarlas a ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
-      "medio": "Xataka",
-      "fecha": "2026-12-16T13:15:00Z"
-    },
-    {
       "titulo": "El cofundador de Anthropic asegura que ha comenzado la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
       "resumen": "La singularidad es ese momento en el que la tecnología se vuelve más inteligente que las personas, y estas dejan de poder seguirle el ritmo. Se trata de una situación hipotética, pero Jack Clark, cofundador de Anthropic,",
       "enlace": "https://www.genbeta.com/inteligencia-artificial/cofundador-anthropic-asegura-que-ha-comenzado-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
@@ -182,50 +210,15 @@
       "enlace": "https://blogthinkbig.com/anthropic-frena-el-entrenamiento-de-su-proxima-ia-ante-los-riesgos-de-la-autonomia",
       "medio": "Think Big",
       "fecha": "2026-12-16T10:47:56Z"
-    },
-    {
-      "titulo": "La inteligencia artificial ampliará la brecha en la recuperación frente al ransomware en 2027",
-      "resumen": "Object First identifica tres tendencias que marcarán las prioridades de ciberseguridad durante el próximo año, con especial atención a la capacidad de recuperación de las organizaciones L'articolo La inteligencia artific",
-      "enlace": "https://www.computing.es/seguridad/la-inteligencia-artificial-ampliara-la-brecha-en-la-recuperacion-frente-al-ransomware-en-2027/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-16T10:14:59Z"
-    },
-    {
-      "titulo": "Principales predicciones de ciberseguridad para 2027",
-      "resumen": "Los ataques dirigidos a agentes de IA de confianza, el desarrollo más rápido de exploits y la captación de empleados como cómplices podrían transformar el panorama de amenazas L'articolo Principales predicciones de ciber",
-      "enlace": "https://www.computing.es/seguridad/principales-predicciones-de-ciberseguridad-para-2027/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-16T08:00:00Z"
-    },
-    {
-      "titulo": "Hablar con la IA sin emitir sonido: auriculares, gafas y hasta un sensor en una muela prometen el «habla silenciosa»",
-      "resumen": "Auriculares, gafas y un sensor en una muela prometen hablar con la IA moviendo la boca sin emitir sonido. Cómo funcionan y por qué aún no convencen.La noticia Hablar con la IA sin emitir sonido: auriculares, gafas y hast",
-      "enlace": "https://wwwhatsnew.com/2026/12/16/habla-silenciosa-ia-tacit-auriculares-invisispeech-gafas/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-16T07:00:00Z"
-    },
-    {
-      "titulo": "¿Era verdad la teoría del internet muerto? Los contenidos con IA se están comiendo las redes sociales",
-      "resumen": "Si sientes que navegar por el feed de tus redes sociales favoritas se ha vuelto un déjà vu, no te pasa solamente a ti. No es nuevo que creadores de contenido se suban a una [&#8230;] ¿Era verdad la teoría del internet mu",
-      "enlace": "https://blogthinkbig.com/era-verdad-la-teoria-del-internet-muerto-los-contenidos-con-ia-se-estan-comiendo-las-redes-sociales",
-      "medio": "Think Big",
-      "fecha": "2026-12-15T19:01:00Z"
     }
   ],
   "etica": [
     {
-      "titulo": "Cuatro estados demandan a nueve empresas de IA por «actividad ultrapeligrosa» y piden frenar sus modelos más potentes",
-      "resumen": "Kentucky, Nuevo Hampshire, Nuevo México y Rhode Island demandan a Anthropic, OpenAI, Google, Meta y otras cinco para frenar la IA de alto riesgo.La noticia Cuatro estados demandan a nueve empresas de IA por «actividad ul",
-      "enlace": "https://wwwhatsnew.com/2026/12/17/estados-demandan-empresas-ia-actividad-ultrapeligrosa/",
+      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
+      "resumen": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio.La noticia Una familia demanda a la empresa de Grok: acusa al chatbot de fom",
+      "enlace": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
       "medio": "WWWhat's new",
-      "fecha": "2026-12-17T15:00:00Z"
-    },
-    {
-      "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
-      "resumen": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini, las compañías que están det",
-      "enlace": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-      "medio": "Xataka",
-      "fecha": "2026-12-16T20:30:00Z"
+      "fecha": "2026-12-19T13:00:00Z"
     },
     {
       "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto",
@@ -352,6 +345,13 @@
       "enlace": "https://www.xataka.com/robotica-e-ia/que-sepamos-agencia-que-supervisa-ia-espana-no-esta-supervisando-nada-que-tiene-laboratorio-ideas",
       "medio": "Xataka",
       "fecha": "2026-05-07T11:46:26Z"
+    },
+    {
+      "titulo": "Apple lleva años montando un sistema de salud paralelo a la sanidad pública. La pregunta es si la sanidad pública hará algo con ello",
+      "resumen": "Llevo años sin llevar reloj de ningún tipo en la muñeca. En parte por comodidad, en parte por no tener un dispositivo más con el que distraerme. Lo paradójico es que cada vez me parece más recomendable llevar o regalar u",
+      "enlace": "https://www.xataka.com/empresas-y-economia/apple-lleva-anos-montando-sistema-salud-paralelo-a-sanidad-publica-pregunta-sanidad-publica-hara-algo-ello",
+      "medio": "Xataka",
+      "fecha": "2026-03-01T10:30:56Z"
     }
   ]
 }

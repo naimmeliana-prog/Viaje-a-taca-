@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 11
+    "intentos_web": 12
   },
   {
     "nombre": "AgentLoop",
@@ -12343,7 +12343,7 @@
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Pickle Browser",
@@ -20247,7 +20247,7 @@
     "tipo": "Análisis de datos",
     "precio": "Freemium",
     "descripcion": "Familia de modelos especializados en predicción y análisis de series temporales con resultados superiores a TimesFM-3 en benchmarks de aprendizaje cero-shot.",
-    "web": "https://timestral.org/",
+    "web": "",
     "funciones": [
       "Pronóstico de series temporales",
       "Análisis de tendencias y estacionalidad",
@@ -26495,14 +26495,14 @@
     ],
     "etica": "Al ser de código abierto, promueve la transparencia y auditoría. Se deben tomar precauciones al ejecutar código desconocido en entornos compartidos.",
     "limite_gratis": "Es totalmente gratuito y de código abierto sin límites de uso, ideal para desarrolladores y equipos.",
-    "web": "https://www.producthunt.com/products/redu-cloud",
+    "web": "https://github.com/redu-cloud/",
     "id": "redu-cloud-sandboxes-a8bbe9",
     "gratis": true,
     "pago": false,
     "fecha_agregado": "2026-12-08",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 6
   },
   {
     "nombre": "ResolveX",
@@ -26712,14 +26712,14 @@
     ],
     "etica": "Al centralizar instrucciones para agentes autónomos, puede amplificar sesgos presentes en las órdenes del usuario; es necesario auditar las tareas asignadas para evitar decisiones automatizadas perjudiciales.",
     "limite_gratis": "La versión gratuita permite gestionar hasta 5 agentes activos y 50 tareas por mes.",
-    "web": "https://www.producthunt.com/products/roma-2",
+    "web": "https://roma.app/",
     "id": "roma-e82fd4",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-12",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "SoloRiff",
@@ -26874,7 +26874,7 @@
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Brandy",
@@ -27093,7 +27093,7 @@
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Mochi 2",
@@ -27279,7 +27279,7 @@
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Metergraph Fine Tuned Models",
@@ -27308,7 +27308,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito permite ajustar modelos pequeños con un volumen limitado de trazas y sin despliegue en producción."
   },
   {
@@ -27347,7 +27347,7 @@
     "tipo": "Detección de amenazas",
     "precio": "Pago",
     "descripcion": "Modelo de decisión especializado en detección de seguridad que puntúa logs y sesiones de agentes en una sola pasada, con un AUPRC de 0.923 en SecDetec.",
-    "web": "",
+    "web": "https://docs.perplexity.ai/docs/decisions/guardian",
     "funciones": [
       "Puntuación de logs de seguridad",
       "Análisis de sesiones de agentes de IA",
@@ -27368,7 +27368,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "Sin plan gratuito; se trata de un modelo de seguridad empresarial de acceso de pago."
   },
   {
@@ -27377,7 +27377,7 @@
     "tipo": "Modelo de lenguaje (open-weight)",
     "precio": "Gratuito",
     "descripcion": "Familia de modelos open-weight de Mistral AI que compiten en tamaño con modelos chinos, aunque su licencia de uso genera debate.",
-    "web": "",
+    "web": "https://mistral.ai/",
     "funciones": [
       "Generación de texto",
       "Traducción automática",
@@ -27398,7 +27398,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "Los pesos del modelo son descargables gratuitamente, pero la licencia puede restringir usos comerciales o de alto riesgo."
   },
   {
@@ -27437,7 +27437,7 @@
     "tipo": "Asistente de programación",
     "precio": "Freemium",
     "descripcion": "Herramienta que transforma conversaciones en tareas ejecutables para asistentes de IA como Claude o Codex, facilitando la automatización de flujos de trabajo.",
-    "web": "",
+    "web": "https://vocci.ai/",
     "funciones": [
       "Conversión de diálogos en tareas",
       "Integración con Claude y Codex",
@@ -27458,7 +27458,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito permite convertir un número limitado de conversaciones al mes y exportar tareas a un solo asistente de IA."
   },
   {
@@ -27488,7 +27488,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "Los usuarios gratuitos podrán crear un número limitado de remixes al mes con anuncios, mientras que Premium ofrecerá descargas ilimitadas."
   },
   {
@@ -27497,7 +27497,7 @@
     "tipo": "Asistente personal",
     "precio": "Pago",
     "descripcion": "Software de asistente de IA (subordinada) diseñado para monitores de 2027, con un área dedicada a un chatbot integrado en la pantalla.",
-    "web": "https://www.aibyme.com/",
+    "web": "",
     "funciones": [
       "Asistencia contextual en pantalla",
       "Chatbot integrado al monitor",
@@ -27518,8 +27518,8 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
-    "limite_gratis": "Sin plan gratuito; se trata de software especializado para hardware futuro con licencia de pago."
+    "limite_gratis": "Sin plan gratuito; se trata de software especializado para hardware futuro con licencia de pago.",
+    "intentos_web": 1
   },
   {
     "nombre": "Bug Scouts",
@@ -27540,7 +27540,7 @@
       "Priorización de bugs por impacto en el usuario"
     ],
     "etica": "Respeta la privacidad al no almacenar datos sensibles de usuarios finales; los sesgos se mitigan mediante pruebas diversas y supervisión humana.",
-    "web": "https://www.producthunt.com/products/qa-tech",
+    "web": "https://bugscout.app/about",
     "tipo": "Agentes IA / Pruebas de software",
     "compania": "Bug Scouts Inc.",
     "id": "bug-scouts-c2dcb2",
@@ -27550,7 +27550,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito limitado a 100 recorridos de usuario por mes y 5 agentes concurrentes.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Clueso AI",
@@ -27571,7 +27571,7 @@
       "Soporte para resolución 4K y HDR"
     ],
     "etica": "Los datos de vídeo se cifran en tránsito y en reposo; no se utilizan para entrenar modelos sin consentimiento explícito del usuario.",
-    "web": "https://www.producthunt.com/products/clueso",
+    "web": "https://www.clueso.io/",
     "tipo": "Edición de vídeo / Generación de vídeo",
     "compania": "Clueso AI",
     "id": "clueso-ai-6cc5cc",
@@ -27581,7 +27581,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito permite editar hasta 10 minutos de vídeo al mes con marca de agua y exportación en 720p.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Caramel-2",
@@ -27643,6 +27643,222 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Agentrail",
+    "compania": "Agentrail",
+    "tipo": "Plataforma de analítica, evaluación y gateway para agentes de IA",
+    "precio": "Freemium",
+    "descripcion": "Plataforma que ofrece analítica, evaluaciones y gateway para usuarios de agentes de IA, permitiendo monitorear y optimizar el rendimiento de flujos agenticos.",
+    "web": "https://agentrail.ai",
+    "funciones": [
+      "Monitoreo de agentes IA",
+      "Evaluación de respuestas",
+      "Gateway de acceso",
+      "Análisis de costos",
+      "Registro de interacciones",
+      "Alertas de fallos"
+    ],
+    "caracteristicas": [
+      "Integración con múltiples proveedores",
+      "Paneles de métricas en tiempo real",
+      "Evaluación automatizada (evals)",
+      "Control de acceso y seguridad",
+      "Exportación de datos",
+      "API para desarrolladores"
+    ],
+    "etica": "Al centralizar datos de interacción con agentes, puede exponer información sensible si no se cifran adecuadamente. Su uso debe cumplir con normativas de privacidad de datos de usuarios finales.",
+    "id": "agentrail-b853b0",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Realtime STT-1.5",
+    "compania": "Inworld AI",
+    "tipo": "Modelo de speech-to-text en tiempo real para agentes de voz",
+    "precio": "Pago",
+    "descripcion": "Modelo de reconocimiento de voz en tiempo real diseñado para agentes de voz, con latencia de 58 ms y detección de turnos SAVA, reduciendo errores conversacionales en un 34%.",
+    "web": "https://www.inworld.ai",
+    "funciones": [
+      "Transcripción de voz en tiempo real",
+      "Detección de turnos de conversación (SAVA)",
+      "Reducción de errores de reconocimiento",
+      "Transmisión de audio de baja latencia",
+      "Soporte para agentes de voz",
+      "Precios por hora de uso"
+    ],
+    "caracteristicas": [
+      "Latencia de 58 ms",
+      "Costo de $0.10 por hora",
+      "Reducción del 34% en errores conversacionales",
+      "Detección de actividad de voz",
+      "Optimizado para voz agente",
+      "Streaming continuo"
+    ],
+    "etica": "El procesamiento de voz en tiempo real puede capturar datos biométricos y conversaciones privadas, requiriendo consentimiento claro y políticas de retención de audio transparentes.",
+    "id": "realtime-stt-1-5-fb7a8c",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Once UI 3.x",
+    "compania": "Once UI",
+    "tipo": "Sistema de diseño para agentes de IA",
+    "precio": "Freemium",
+    "descripcion": "Sistema de diseño que permite a agentes de IA escribir, verificar y ejecutar interfaces de usuario, cerrando el ciclo entre diseño generativo y código funcional.",
+    "web": "https://onceui.com",
+    "funciones": [
+      "Generación de interfaces de usuario",
+      "Verificación automática de diseño",
+      "Ejecución de componentes UI",
+      "Integración con agentes de IA",
+      "Control de versiones de diseño",
+      "Exportación a código"
+    ],
+    "caracteristicas": [
+      "Escritura de UI por agentes",
+      "Verificación de accesibilidad",
+      "Ejecución en tiempo real",
+      "Sistema de componentes reutilizables",
+      "Retroalimentación automática",
+      "Soporte para múltiples frameworks"
+    ],
+    "etica": "La generación automática de interfaces puede reproducir sesgos de diseño o excluir necesidades de accesibilidad si no se supervisa con criterios inclusivos.",
+    "id": "once-ui-3-x-8c1ce5",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Helix GTM",
+    "compania": "Helix GTM",
+    "tipo": "Herramienta de IA para tareas de Go-to-Market",
+    "precio": "Pago",
+    "descripcion": "Plataforma que convierte cada tarea de lanzamiento al mercado (GTM) en una herramienta de inteligencia artificial especializada, automatizando procesos comerciales y de marketing.",
+    "web": "https://helixgtm.com",
+    "funciones": [
+      "Automatización de tareas de marketing",
+      "Gestión de lanzamientos de producto",
+      "Análisis de mercado con IA",
+      "Generación de contenido comercial",
+      "Seguimiento de leads",
+      "Coordinación de equipos de ventas"
+    ],
+    "caracteristicas": [
+      "Enfoque en GTM (Go-to-Market)",
+      "IA especializada por tarea",
+      "Integración con CRM",
+      "Flujos de trabajo automatizados",
+      "Panel de métricas de lanzamiento",
+      "Colaboración entre equipos"
+    ],
+    "etica": "La automatización de decisiones comerciales puede amplificar sesgos en la segmentación de clientes y reducir la transparencia en estrategias de precios y promoción.",
+    "id": "helix-gtm-f49122",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "polystatus.dev",
+    "descripcion": "A free status page for your site in seconds",
+    "precio": "Freemium",
+    "funciones": [
+      "Pendiente de revisión"
+    ],
+    "caracteristicas": [
+      "Detectada automáticamente"
+    ],
+    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "web": "https://polystatus.dev",
+    "tipo": "Otros",
+    "compania": "Desconocida",
+    "id": "polystatus-dev-f4dda8",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Perplexity for Engineering",
+    "descripcion": "The coding agent that switches models mid-task",
+    "precio": "Freemium",
+    "funciones": [
+      "Pendiente de revisión"
+    ],
+    "caracteristicas": [
+      "Detectada automáticamente"
+    ],
+    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "web": "https://www.producthunt.com/products/perplexity-ai",
+    "tipo": "Otros",
+    "compania": "Desconocida",
+    "id": "perplexity-for-engineering-0c1574",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Muse Realtime Voice",
+    "descripcion": "Meta's real-time voice model with 200+ preset voices",
+    "precio": "Freemium",
+    "funciones": [
+      "Pendiente de revisión"
+    ],
+    "caracteristicas": [
+      "Detectada automáticamente"
+    ],
+    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "web": "https://www.producthunt.com/products/meta-ai",
+    "tipo": "Otros",
+    "compania": "Desconocida",
+    "id": "muse-realtime-voice-793bd9",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Botato",
+    "descripcion": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+    "precio": "Freemium",
+    "funciones": [
+      "Pendiente de revisión"
+    ],
+    "caracteristicas": [
+      "Detectada automáticamente"
+    ],
+    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "web": "https://botato.cc/en",
+    "tipo": "Otros",
+    "compania": "Desconocida",
+    "id": "botato-26409d",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-20",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
     "intentos_web": 1
   }
 ]
