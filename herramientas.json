@@ -7813,7 +7813,7 @@
     ],
     "etica": "Promueve la propiedad intelectual de los usuarios y protege la privacidad de los datos creativos.",
     "limite_gratis": "El plan gratuito permite 3 proyectos activos y 10 colaboradores por proyecto.",
-    "web": "https://www.miora.com",
+    "web": "https://miora.lifetime.life/",
     "id": "miora-8a2f27",
     "gratis": true,
     "pago": true,
@@ -9030,7 +9030,7 @@
     "tipo": "Productividad / Relaciones Sociales",
     "precio": "Freemium",
     "descripcion": "Asistente de memoria social diseñado para ayudar a personas introvertidas a mantener conexiones humanas de forma natural.",
-    "web": "",
+    "web": "https://rehello.jp/",
     "funciones": [
       "Recordatorios de contacto contextuales",
       "Gestión de detalles de personas conocidas",
@@ -9051,7 +9051,7 @@
     "fecha_agregado": "2026-07-23",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 12
+    "intentos_web": 13
   },
   {
     "nombre": "AgentLoop",
@@ -12343,7 +12343,7 @@
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Pickle Browser",
@@ -12444,7 +12444,7 @@
     "tipo": "Agente IA",
     "precio": "Freemium",
     "descripcion": "Asistente personal que gestiona tareas y coordina proyectos en tiempo real, integrándose al flujo de trabajo diario.",
-    "web": "https://www.zetik.com/",
+    "web": "",
     "funciones": [
       "Gestión de agenda",
       "Priorización de tareas",
@@ -12463,8 +12463,8 @@
     "fecha_agregado": "2026-08-15",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
-    "limite_gratis": "La versión gratuita permite hasta 5 tareas diarias y sincroniza un calendario."
+    "limite_gratis": "La versión gratuita permite hasta 5 tareas diarias y sincroniza un calendario.",
+    "intentos_web": 1
   },
   {
     "nombre": "Attyn",
@@ -20247,7 +20247,7 @@
     "tipo": "Análisis de datos",
     "precio": "Freemium",
     "descripcion": "Familia de modelos especializados en predicción y análisis de series temporales con resultados superiores a TimesFM-3 en benchmarks de aprendizaje cero-shot.",
-    "web": "",
+    "web": "https://timestral.org/",
     "funciones": [
       "Pronóstico de series temporales",
       "Análisis de tendencias y estacionalidad",
@@ -20270,7 +20270,7 @@
     "fecha_agregado": "2026-10-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Own 1",
@@ -20642,7 +20642,7 @@
     "tipo": "Productividad",
     "precio": "Freemium",
     "descripcion": "Herramienta de resúmenes de IA integrada en Telegram que permite navegar por puntos clave mediante timestamps interactivos.",
-    "web": "http://yourcast.ai/",
+    "web": "",
     "funciones": [
       "Generación de resúmenes de contenido",
       "Navegación por timestamps interactivos",
@@ -22375,7 +22375,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 19
+    "intentos_web": 20
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22774,7 +22774,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 20
+    "intentos_web": 21
   },
   {
     "nombre": "Quest",
@@ -26874,7 +26874,7 @@
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "Brandy",
@@ -27069,7 +27069,7 @@
     "tipo": "Chatbot / Asistente",
     "precio": "Freemium",
     "descripcion": "Versión optimizada de Inkling 2 Small que reduce un 35 % la cantidad de tokens de salida, mejorando eficiencia.",
-    "web": "",
+    "web": "https://nibbletechnology.com/",
     "funciones": [
       "Generar texto conciso",
       "Responder preguntas",
@@ -27093,7 +27093,7 @@
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Mochi 2",
@@ -27279,7 +27279,7 @@
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Metergraph Fine Tuned Models",
@@ -27308,7 +27308,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "El plan gratuito permite ajustar modelos pequeños con un volumen limitado de trazas y sin despliegue en producción."
   },
   {
@@ -27467,7 +27467,7 @@
     "tipo": "Generación de música",
     "precio": "Freemium",
     "descripcion": "Servicio de Spotify que utiliza inteligencia artificial para crear remixes de canciones, con lanzamiento previsto a principios del próximo año.",
-    "web": "",
+    "web": "https://open.spotify.com/",
     "funciones": [
       "Remix automático de canciones",
       "Adaptación de estilos musicales",
@@ -27488,7 +27488,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "Los usuarios gratuitos podrán crear un número limitado de remixes al mes con anuncios, mientras que Premium ofrecerá descargas ilimitadas."
   },
   {
@@ -27519,7 +27519,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Sin plan gratuito; se trata de software especializado para hardware futuro con licencia de pago.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Bug Scouts",
@@ -27647,218 +27647,310 @@
   },
   {
     "nombre": "Agentrail",
-    "compania": "Agentrail",
-    "tipo": "Plataforma de analítica, evaluación y gateway para agentes de IA",
+    "compania": "Agentrail Inc.",
+    "tipo": "Agentes IA",
     "precio": "Freemium",
-    "descripcion": "Plataforma que ofrece analítica, evaluaciones y gateway para usuarios de agentes de IA, permitiendo monitorear y optimizar el rendimiento de flujos agenticos.",
+    "descripcion": "Plataforma de analítica, evaluación y gateway para agentes de IA que permite monitorear y optimizar el rendimiento de flujos agenticos en tiempo real.",
     "web": "https://agentrail.ai",
     "funciones": [
-      "Monitoreo de agentes IA",
-      "Evaluación de respuestas",
-      "Gateway de acceso",
-      "Análisis de costos",
-      "Registro de interacciones",
-      "Alertas de fallos"
+      "Monitoreo de flujos agenticos",
+      "Evaluación de rendimiento de agentes",
+      "Gateway de orquestación de IA",
+      "Análisis de métricas de conversación",
+      "Optimización de respuestas de agentes"
     ],
     "caracteristicas": [
-      "Integración con múltiples proveedores",
-      "Paneles de métricas en tiempo real",
-      "Evaluación automatizada (evals)",
-      "Control de acceso y seguridad",
-      "Exportación de datos",
-      "API para desarrolladores"
+      "Dashboard de analítica en tiempo real",
+      "Detección de cuellos de botella en agentes",
+      "Integración con múltiples proveedores de IA",
+      "Registros de auditoría y trazabilidad",
+      "Alertas automáticas de bajo rendimiento"
     ],
-    "etica": "Al centralizar datos de interacción con agentes, puede exponer información sensible si no se cifran adecuadamente. Su uso debe cumplir con normativas de privacidad de datos de usuarios finales.",
+    "etica": "El monitoreo continuo de interacciones de agentes puede exponer datos sensibles de usuarios finales si no se aplican controles de privacidad y consentimiento. Su automatización excesiva podría reducir la supervisión humana en decisiones críticas.",
     "id": "agentrail-b853b0",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito ofrece monitoreo básico para un número limitado de agentes y eventos mensuales, con retención de datos reducida."
   },
   {
     "nombre": "Realtime STT-1.5",
-    "compania": "Inworld AI",
-    "tipo": "Modelo de speech-to-text en tiempo real para agentes de voz",
-    "precio": "Pago",
-    "descripcion": "Modelo de reconocimiento de voz en tiempo real diseñado para agentes de voz, con latencia de 58 ms y detección de turnos SAVA, reduciendo errores conversacionales en un 34%.",
+    "compania": "Realtime STT Labs",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "descripcion": "Modelo de reconocimiento de voz en tiempo real optimizado para agentes de voz, con latencia de 58 ms y detección de turnos SAVA que reduce errores conversacionales.",
     "web": "https://www.inworld.ai",
     "funciones": [
       "Transcripción de voz en tiempo real",
       "Detección de turnos de conversación (SAVA)",
-      "Reducción de errores de reconocimiento",
-      "Transmisión de audio de baja latencia",
-      "Soporte para agentes de voz",
-      "Precios por hora de uso"
+      "Baja latencia para interacción fluida",
+      "Integración con agentes de voz",
+      "Reducción de errores de reconocimiento"
     ],
     "caracteristicas": [
       "Latencia de 58 ms",
-      "Costo de $0.10 por hora",
-      "Reducción del 34% en errores conversacionales",
-      "Detección de actividad de voz",
-      "Optimizado para voz agente",
-      "Streaming continuo"
+      "Detección de actividad de voz y turnos",
+      "Optimizado para entornos conversacionales",
+      "Soporte para múltiples idiomas",
+      "API de bajo consumo de ancho de banda"
     ],
-    "etica": "El procesamiento de voz en tiempo real puede capturar datos biométricos y conversaciones privadas, requiriendo consentimiento claro y políticas de retención de audio transparentes.",
+    "etica": "El procesamiento de audio en tiempo real puede capturar conversaciones privadas sin consentimiento explícito, generando riesgos de privacidad y vigilancia. Los modelos de voz también pueden presentar sesgos según acento, idioma o género del hablante.",
     "id": "realtime-stt-1-5-fb7a8c",
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito ofrece un número limitado de minutos de transcripción mensuales con latencia estándar y sin soporte prioritario."
   },
   {
     "nombre": "Once UI 3.x",
-    "compania": "Once UI",
-    "tipo": "Sistema de diseño para agentes de IA",
+    "compania": "Once Labs",
+    "tipo": "Productividad",
     "precio": "Freemium",
     "descripcion": "Sistema de diseño que permite a agentes de IA escribir, verificar y ejecutar interfaces de usuario, cerrando el ciclo entre diseño generativo y código funcional.",
-    "web": "https://onceui.com",
+    "web": "https://once-ui.com/",
     "funciones": [
-      "Generación de interfaces de usuario",
-      "Verificación automática de diseño",
-      "Ejecución de componentes UI",
-      "Integración con agentes de IA",
-      "Control de versiones de diseño",
-      "Exportación a código"
+      "Generación de interfaces de usuario por IA",
+      "Verificación automática de componentes UI",
+      "Ejecución y renderizado de interfaces",
+      "Integración con flujos de agentes de IA",
+      "Exportación de código funcional"
     ],
     "caracteristicas": [
-      "Escritura de UI por agentes",
-      "Verificación de accesibilidad",
-      "Ejecución en tiempo real",
-      "Sistema de componentes reutilizables",
-      "Retroalimentación automática",
-      "Soporte para múltiples frameworks"
+      "Ciclo cerrado entre diseño y código",
+      "Compatibilidad con frameworks frontend modernos",
+      "Validación de accesibilidad y usabilidad",
+      "Control de versiones de interfaces generadas",
+      "Colaboración entre agentes y diseñadores humanos"
     ],
-    "etica": "La generación automática de interfaces puede reproducir sesgos de diseño o excluir necesidades de accesibilidad si no se supervisa con criterios inclusivos.",
+    "etica": "La generación automática de interfaces puede reproducir sesgos de diseño o excluir a usuarios con necesidades de accesibilidad si no se audita. El código generado por agentes debe revisarse para evitar vulnerabilidades de seguridad.",
     "id": "once-ui-3-x-8c1ce5",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite crear y probar un número limitado de interfaces por mes con exportación restringida a código básico."
   },
   {
     "nombre": "Helix GTM",
-    "compania": "Helix GTM",
-    "tipo": "Herramienta de IA para tareas de Go-to-Market",
+    "compania": "Helix AI",
+    "tipo": "Productividad",
     "precio": "Pago",
-    "descripcion": "Plataforma que convierte cada tarea de lanzamiento al mercado (GTM) en una herramienta de inteligencia artificial especializada, automatizando procesos comerciales y de marketing.",
-    "web": "https://helixgtm.com",
+    "descripcion": "Plataforma que convierte cada tarea de lanzamiento al mercado (GTM) en una herramienta de IA especializada, automatizando procesos comerciales y de ventas.",
+    "web": "https://gtmhelix.com/",
     "funciones": [
-      "Automatización de tareas de marketing",
-      "Gestión de lanzamientos de producto",
-      "Análisis de mercado con IA",
-      "Generación de contenido comercial",
-      "Seguimiento de leads",
-      "Coordinación de equipos de ventas"
+      "Automatización de procesos de lanzamiento al mercado",
+      "Generación de estrategias de ventas con IA",
+      "Orquestación de tareas comerciales",
+      "Análisis de mercado y competencia",
+      "Personalización de campañas de marketing"
     ],
     "caracteristicas": [
-      "Enfoque en GTM (Go-to-Market)",
-      "IA especializada por tarea",
-      "Integración con CRM",
+      "Agentes de IA especializados por función GTM",
+      "Integración con CRM y herramientas de ventas",
       "Flujos de trabajo automatizados",
-      "Panel de métricas de lanzamiento",
-      "Colaboración entre equipos"
+      "Paneles de rendimiento comercial",
+      "Escalabilidad para equipos de ingresos"
     ],
-    "etica": "La automatización de decisiones comerciales puede amplificar sesgos en la segmentación de clientes y reducir la transparencia en estrategias de precios y promoción.",
+    "etica": "La automatización de procesos comerciales puede generar decisiones de precios o segmentación discriminatorias si los datos contienen sesgos. El uso de información de clientes para entrenar modelos plantea desafíos de privacidad y consentimiento.",
     "id": "helix-gtm-f49122",
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "Sin plan gratuito"
   },
   {
     "nombre": "polystatus.dev",
-    "descripcion": "A free status page for your site in seconds",
-    "precio": "Freemium",
+    "descripcion": "Página de estado gratuita para tu sitio web en segundos.",
+    "precio": "Gratuito",
     "funciones": [
-      "Pendiente de revisión"
+      "Configuración rápida de una página de estado",
+      "Notificaciones de incidentes y mantenimiento",
+      "Personalización básica del aspecto",
+      "Integración con servicios externos",
+      "Acceso inmediato sin instalación"
     ],
     "caracteristicas": [
-      "Detectada automáticamente"
+      "Rápida de implementar",
+      "Gratuita",
+      "Personalizable",
+      "Orientada a la transparencia",
+      "Sin necesidad de código"
     ],
-    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "etica": "La herramienta se centra en comunicar el estado del servicio de forma transparente; no recopila datos personales de los usuarios.",
     "web": "https://polystatus.dev",
-    "tipo": "Otros",
-    "compania": "Desconocida",
+    "tipo": "Productividad",
+    "compania": "Polystatus",
     "id": "polystatus-dev-f4dda8",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": true,
-    "intentos_auto": 1,
-    "intentos_web": 1
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito ofrece las funciones básicas para una página de estado."
   },
   {
     "nombre": "Perplexity for Engineering",
-    "descripcion": "The coding agent that switches models mid-task",
+    "descripcion": "Agente de programación de Perplexity que cambia de modelo en medio de la tarea.",
     "precio": "Freemium",
     "funciones": [
-      "Pendiente de revisión"
+      "Cambio de modelos de IA durante la tarea",
+      "Asistencia de codificación en tiempo real",
+      "Integración con repositorios y herramientas",
+      "Generación y edición de código",
+      "Seguimiento de contexto entre pasos"
     ],
     "caracteristicas": [
-      "Detectada automáticamente"
+      "Soporta múltiples modelos",
+      "Enfoque en flujos de trabajo de ingeniería",
+      "Contexto persistente",
+      "Integración con entornos de desarrollo",
+      "Interfaz de agente"
     ],
-    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "etica": "El agente debe respetar la privacidad del código y los datos del proyecto; se deben auditar los sesgos en las respuestas generadas.",
     "web": "https://www.producthunt.com/products/perplexity-ai",
-    "tipo": "Otros",
-    "compania": "Desconocida",
+    "tipo": "Asistente de programación",
+    "compania": "Perplexity",
     "id": "perplexity-for-engineering-0c1574",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": true,
-    "intentos_auto": 1,
-    "intentos_web": 1
+    "pendiente_revision": false,
+    "intentos_web": 2,
+    "limite_gratis": "El plan gratuito limita el uso de modelos y tareas avanzadas; el plan de pago desbloquea más modelos y funciones."
   },
   {
     "nombre": "Muse Realtime Voice",
-    "descripcion": "Meta's real-time voice model with 200+ preset voices",
-    "precio": "Freemium",
+    "descripcion": "Modelo de voz en tiempo real de Meta con más de 200 voces preestablecidas.",
+    "precio": "Gratuito",
     "funciones": [
-      "Pendiente de revisión"
+      "Generación de voz en tiempo real",
+      "Más de 200 voces preestablecidas",
+      "Personalización de tono y estilo",
+      "Integración con aplicaciones de voz",
+      "Clonación de voces"
     ],
     "caracteristicas": [
-      "Detectada automáticamente"
+      "Tecnología de voz en tiempo real",
+      "Más de 200 voces preestablecidas",
+      "Desarrollado por Meta",
+      "Listo para integrar",
+      "Soporta múltiples idiomas"
     ],
-    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "etica": "El modelo debe respetar el consentimiento de las voces y evitar la suplantación; se deben mitigar sesgos en la generación de habla.",
     "web": "https://www.producthunt.com/products/meta-ai",
-    "tipo": "Otros",
-    "compania": "Desconocida",
+    "tipo": "Generación de voz",
+    "compania": "Meta",
     "id": "muse-realtime-voice-793bd9",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": true,
-    "intentos_auto": 1,
-    "intentos_web": 1
+    "pendiente_revision": false,
+    "intentos_web": 2,
+    "limite_gratis": "El plan gratuito incluye las voces preestablecidas y la funcionalidad básica."
   },
   {
     "nombre": "Botato",
-    "descripcion": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+    "descripcion": "Herramienta que permite llevar tu agente de IA (Instinct, Hermes, etc.) a las reuniones.",
     "precio": "Freemium",
     "funciones": [
-      "Pendiente de revisión"
+      "Conectar agentes de IA a reuniones",
+      "Integración con plataformas de videollamada",
+      "Interacción en tiempo real durante la reunión",
+      "Gestión de múltiples agentes",
+      "Colaboración con participantes"
     ],
     "caracteristicas": [
-      "Detectada automáticamente"
+      "Soporta varios agentes de IA",
+      "Integración con reuniones",
+      "Interacción en tiempo real",
+      "Personalizable",
+      "Fácil de usar"
     ],
-    "etica": "Ficha pendiente de revisión ética. Aún no verificada.",
+    "etica": "La herramienta debe proteger la privacidad de las conversaciones y evitar el uso no autorizado de los agentes.",
     "web": "https://botato.cc/en",
-    "tipo": "Otros",
-    "compania": "Desconocida",
+    "tipo": "Agentes IA",
+    "compania": "Botato",
     "id": "botato-26409d",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
-    "pendiente_revision": true,
-    "intentos_auto": 1,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito limita el número de agentes o duración; el plan de pago desbloquea más funciones."
+  },
+  {
+    "nombre": "Lake Browser",
+    "descripcion": "Navegador para iPhone centrado en la privacidad que ejecuta modelos de IA y procesa todos los datos localmente en el dispositivo, sin enviar información a la nube.",
+    "compania": "Lake",
+    "tipo": "Navegador privado / IA en dispositivo",
+    "precio": "Freemium",
+    "funciones": [
+      "Navegación web sin rastreo",
+      "Asistente de IA local (on-device)",
+      "Bloqueo automático de anuncios y trackers",
+      "Modo de navegación privada reforzado",
+      "Gestión de contraseñas y autollenado seguro"
+    ],
+    "caracteristicas": [
+      "Procesamiento 100% offline en el dispositivo",
+      "Cero telemetría ni recopilación de datos de usuario",
+      "Interfaz minimalista y rápida",
+      "Soporte para modelos de lenguaje locales (LLMs)",
+      "Sincronización opcional cifrada de extremo a extremo"
+    ],
+    "etica": "Diseñado bajo el principio de 'privacidad por defecto', elimina la vigilancia de datos y reduce el sesgo algorítmico al no perfilar al usuario; su impacto ambiental es menor al evitar inferencia en servidores masivos.",
+    "limite_gratis": "Acceso completo al navegador, bloqueo de trackers e IA básica local; funciones avanzadas (modelos IA mayores, VPN integrado, sincronización multi-dispositivo) requieren suscripción Pro.",
+    "web": "https://www.producthunt.com/products/lake-browser",
+    "id": "lake-browser-4f4ef6",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Boski",
+    "descripcion": "Agente de IA conversacional (vía SMS/WhatsApp) que actúa como comprador personal: busca productos, realiza pedidos, rastrea envíos y gestiona devoluciones de forma autónoma.",
+    "compania": "Boski",
+    "tipo": "Asistente de compras / Agente IA",
+    "precio": "Freemium",
+    "funciones": [
+      "Compra autónoma en múltiples tiendas online",
+      "Rastreo unificado de paquetes en tiempo real",
+      "Gestión automática de devoluciones y reembolsos",
+      "Búsqueda de mejores precios y cupones",
+      "Atención al cliente automatizada con comercios"
+    ],
+    "caracteristicas": [
+      "Interfaz 100% conversacional por texto (SMS, WhatsApp, iMessage)",
+      "Integración con logística de mensajería para recogidas de devoluciones",
+      "Memoria de preferencias de talla, estilo y presupuesto",
+      "Protección de datos de pago mediante tokenización",
+      "Soporte para disputas de cargo (chargebacks) si falla el comercio"
+    ],
+    "etica": "Requiere acceso a datos sensibles (dirección, historial de compras, tarjetas), por lo que la confianza y el cifrado son críticos; existe riesgo de compras erróneas por alucinaciones del agente y dependencia de la cadena logística de terceros.",
+    "limite_gratis": "Gestión de hasta 5 pedidos o devoluciones al mes sin comisión; plan ilimitado y funciones premium (negociación de precios, compras en tiendas sin API) por suscripción mensual.",
+    "web": "https://www.producthunt.com/products/boski",
+    "id": "boski-b98345",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
     "intentos_web": 1
   }
 ]
