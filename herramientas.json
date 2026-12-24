@@ -12343,7 +12343,7 @@
     "fecha_agregado": "2026-08-13",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Pickle Browser",
@@ -12464,7 +12464,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "La versión gratuita permite hasta 5 tareas diarias y sincroniza un calendario.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Attyn",
@@ -20247,7 +20247,7 @@
     "tipo": "Análisis de datos",
     "precio": "Freemium",
     "descripcion": "Familia de modelos especializados en predicción y análisis de series temporales con resultados superiores a TimesFM-3 en benchmarks de aprendizaje cero-shot.",
-    "web": "https://timestral.org/",
+    "web": "",
     "funciones": [
       "Pronóstico de series temporales",
       "Análisis de tendencias y estacionalidad",
@@ -20270,7 +20270,7 @@
     "fecha_agregado": "2026-10-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 1
   },
   {
     "nombre": "Own 1",
@@ -20663,7 +20663,7 @@
     "fecha_agregado": "2026-10-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Nanbeige4.3-33B",
@@ -22375,7 +22375,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 20
+    "intentos_web": 21
   },
   {
     "nombre": "GPT-6 Cyber",
@@ -22774,7 +22774,7 @@
     "fecha_agregado": "2026-11-06",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 21
+    "intentos_web": 22
   },
   {
     "nombre": "Quest",
@@ -26874,7 +26874,7 @@
     "fecha_agregado": "2026-12-14",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 6
   },
   {
     "nombre": "Brandy",
@@ -27279,7 +27279,7 @@
     "fecha_agregado": "2026-12-16",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 4
+    "intentos_web": 5
   },
   {
     "nombre": "Metergraph Fine Tuned Models",
@@ -27308,7 +27308,7 @@
     "fecha_agregado": "2026-12-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 3,
+    "intentos_web": 4,
     "limite_gratis": "El plan gratuito permite ajustar modelos pequeños con un volumen limitado de trazas y sin despliegue en producción."
   },
   {
@@ -27519,7 +27519,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Sin plan gratuito; se trata de software especializado para hardware futuro con licencia de pago.",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Bug Scouts",
@@ -27826,7 +27826,7 @@
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "El plan gratuito limita el uso de modelos y tareas avanzadas; el plan de pago desbloquea más modelos y funciones."
   },
   {
@@ -27857,7 +27857,7 @@
     "fecha_agregado": "2026-12-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "El plan gratuito incluye las voces preestablecidas y la funcionalidad básica."
   },
   {
@@ -27920,7 +27920,7 @@
     "fecha_agregado": "2026-12-22",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Boski",
@@ -27949,6 +27949,341 @@
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-22",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 2
+  },
+  {
+    "nombre": "Statefold",
+    "companio": "Statefold",
+    "tipo": "Agentes IA",
+    "precio": "Pago",
+    "descripcion": "Plataforma en la nube que permite ejecutar Claude Code, Codex y otros agentes de IA bajo demanda.",
+    "web": "https://statefold.com",
+    "funciones": [
+      "Ejecutar código de IA",
+      "Gestionar agentes",
+      "Escalado automático",
+      "Integración con APIs",
+      "Soporte multi‑usuario"
+    ],
+    "caracteristicas": [
+      "En la nube",
+      "Plan de usuario",
+      "Soporte para Claude y Codex",
+      "Escalabilidad",
+      "Interfaz web"
+    ],
+    "etica": "Los datos de ejecución pueden quedar almacenados en la nube, lo que implica riesgos de privacidad y posibles sesgos en los resultados.",
+    "compania": "Statefold",
+    "id": "statefold-4520cc",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito no está disponible, se necesita una suscripción paga para acceder a la plataforma."
+  },
+  {
+    "nombre": "INTELLECT-4",
+    "companio": "Prime Intellect",
+    "tipo": "Modelo de lenguaje",
+    "precio": "Gratuito",
+    "descripcion": "Modelo de lenguaje de 284 B de código abierto, entrenado como agente recursivo para tareas autónomas.",
+    "web": "https://primeintellect.ai",
+    "funciones": [
+      "Generar texto",
+      "Ejecutar tareas de agente",
+      "Aprender de forma recursiva",
+      "Integrar con otras IA",
+      "Adaptarse a contextos"
+    ],
+    "caracteristicas": [
+      "Código abierto",
+      "284 B parámetros",
+      "Diseñado para agentes",
+      "Recursivo",
+      "Flexible"
+    ],
+    "etica": "Al ser open source, su uso puede exponer datos sensibles y generar sesgos si los datos de entrenamiento están sesgados.",
+    "compania": "Intellect-4",
+    "id": "intellect-4-e5c3c1",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito incluye el modelo completo sin coste, pero puede requerir recursos computacionales significativos."
+  },
+  {
+    "nombre": "GemJam",
+    "companio": "Google Creative Lab",
+    "tipo": "Generación de audio",
+    "precio": "Gratuito",
+    "descripcion": "Paquete open‑source con ocho habilidades que permiten a los agentes IA aprender teoría musical y procesar audio en el navegador.",
+    "web": "https://github.com/GoogleCreativeLab",
+    "funciones": [
+      "Aprender teoría musical",
+      "Procesar audio",
+      "Generar música",
+      "Interactuar con navegador",
+      "Capacitar agentes IA"
+    ],
+    "caracteristicas": [
+      "Código abierto",
+      "Ocho habilidades incluidas",
+      "Funciona en navegador",
+      "Sin instalación",
+      "Enfocado en IA agentes"
+    ],
+    "etica": "El procesamiento de audio puede capturar conversaciones sin consentimiento, generando preocupaciones de privacidad.",
+    "compania": "GemJam",
+    "id": "gemjam-7a4a8a",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito ofrece el paquete completo sin limitaciones de uso."
+  },
+  {
+    "nombre": "Lelu",
+    "companio": "Lelu",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "descripcion": "Herramienta de guardrails que protege y regula las salidas de Claude Code, Codex y otros agentes de IA.",
+    "web": "https://lelu.ai",
+    "funciones": [
+      "Filtrar contenido",
+      "Controlar APIs",
+      "Validar respuestas",
+      "Monitorear uso",
+      "Aplicar políticas"
+    ],
+    "caracteristicas": [
+      "Integración sencilla",
+      "Soporte multi‑agente",
+      "Personalizable",
+      "Código abierto",
+      "Compatibilidad con Claude"
+    ],
+    "etica": "Al limitar las salidas, puede introducir sesgos y reducir la libertad de expresión de los usuarios.",
+    "compania": "Lelu",
+    "id": "lelu-80f874",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito permite uso básico con un número limitado de llamadas y funciones."
+  },
+  {
+    "nombre": "Friend’s AI pendant",
+    "companio": "Friend",
+    "tipo": "Asistente personal / Wearable",
+    "precio": "Pago",
+    "descripcion": "Péndulo AI que permite a los usuarios ejecutar tareas, navegar la web y realizar compras mediante comandos de voz.",
+    "web": "https://friend.com",
+    "funciones": [
+      "Realizar compras",
+      "Navegar web",
+      "Ejecutar tareas",
+      "Control por voz",
+      "Integración con servicios"
+    ],
+    "caracteristicas": [
+      "Diseño wearable",
+      "Precio mensual alto",
+      "Capacidad de compra",
+      "Navegación web",
+      "Control por voz"
+    ],
+    "etica": "Recopila datos de ubicación y transacciones, lo que plantea riesgos de privacidad y posibles sesgos en recomendaciones.",
+    "compania": "Friend’s AI",
+    "id": "friend-s-ai-pendant-b9e963",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "No tiene plan gratuito; requiere una suscripción mensual de $999."
+  },
+  {
+    "nombre": "EFF tool",
+    "companio": "Electronic Frontier Foundation",
+    "tipo": "Bloqueador de IA",
+    "precio": "Gratuito",
+    "descripcion": "Herramienta gratuita que impide que los motores de búsqueda muestren resúmenes generados por IA.",
+    "web": "https://www.eff.org",
+    "funciones": [
+      "Bloquear resúmenes IA",
+      "Filtrar contenido",
+      "Proteger privacidad",
+      "Mejorar experiencia de búsqueda",
+      "Compatible con varios motores"
+    ],
+    "caracteristicas": [
+      "Código abierto",
+      "Sin registro",
+      "Funciona en cualquier navegador",
+      "Actualizaciones frecuentes",
+      "Sin coste"
+    ],
+    "etica": "Al bloquear IA, protege la privacidad del usuario, pero también limita el acceso a información que podría ser útil.",
+    "compania": "Electronic Frontier Foundation",
+    "id": "eff-tool-257f4b",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito ofrece bloqueo completo sin restricciones ni registro."
+  },
+  {
+    "nombre": "Model Specializer",
+    "companio": "Google Research",
+    "tipo": "Herramienta de ajuste fino",
+    "precio": "Freemium",
+    "descripcion": "Sistema experimental que permite ajuste fino de LLM mediante routing entre SFT y optimización de prompts, con auditoría de métricas.",
+    "web": "https://research.google",
+    "funciones": [
+      "Ajuste fino de modelos",
+      "Routing entre SFT y prompts",
+      "Auditoría de métricas",
+      "Optimización de prompts",
+      "Soporte multi‑entorno"
+    ],
+    "caracteristicas": [
+      "Experimental",
+      "Soporte SFT y prompt",
+      "Auditoría integrada",
+      "Flexibilidad",
+      "Código abierto"
+    ],
+    "etica": "El uso de datos para auditoría y ajuste puede exponer información sensible, requiriendo manejo cuidadoso.",
+    "compania": "Model Specializer",
+    "id": "model-specializer-60bf19",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito brinda acceso limitado a funciones de auditoría y ajuste, con posibles cuotas de uso."
+  },
+  {
+    "nombre": "Muse Glimmer 1.5",
+    "descripcion": "Es un modelo de lenguaje de pesos abiertos de 30 mil millones de parámetros diseñado para ejecutarse localmente y crear agentes de código.",
+    "precio": "Gratuito",
+    "funciones": [
+      "Generación de código",
+      "Debugging automático",
+      "Creación de agentes",
+      "Traducción de comentarios"
+    ],
+    "caracteristicas": [
+      "Peso 30B parámetros",
+      "Ejecución en dispositivos locales",
+      "Modularidad de agentes",
+      "Compatibilidad con Python y JavaScript"
+    ],
+    "etica": "El modelo se puede ejecutar en tu propio hardware, reduciendo dependencias de la nube y mejorando la privacidad de datos. No obstante, los sesgos pueden heredarse del conjunto de entrenamiento original.",
+    "web": "https://www.producthunt.com/products/muse-by-meta",
+    "tipo": "Agentes IA",
+    "compania": "Desconocida",
+    "id": "muse-glimmer-1-5-e08fd7",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Permite descargar e instalar el modelo en tu computadora o teléfono sin necesidad de pagar.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "YoLearn Live Tutor",
+    "descripcion": "Un tutor AI en directo que habla, dibuja y enseña utilizando tus libros de texto.",
+    "precio": "Freemium",
+    "funciones": [
+      "Conversación en tiempo real",
+      "Dibujo interactivo",
+      "Explicación de conceptos",
+      "Adaptación al nivel del alumno"
+    ],
+    "caracteristicas": [
+      "Transmisión en vivo",
+      "Integración con libros de texto",
+      "Generación de ilustraciones",
+      "Retroalimentación inmediata"
+    ],
+    "etica": "Protege la privacidad mediante transmisiones cifradas; puede reproducir sesgos en contenidos educativos si los libros de texto tienen ellos.",
+    "web": "https://www.producthunt.com/products/yolearn-voice-tutor",
+    "tipo": "Chatbot / Asistente",
+    "compania": "Desconocida",
+    "id": "yolearn-live-tutor-195d78",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "El plan gratuito solo incluye sesiones de prueba de 15 minutos; las clases completas requieren suscripción.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Things MCP",
+    "descripcion": "Permite a tu asistente de IA organizar tus tareas diarias dentro de la aplicación Things.",
+    "precio": "Freemium",
+    "funciones": [
+      "Creación de listas de tareas",
+      "Priorización automática",
+      "Sincronización con Things",
+      "Recordatorios de plazos"
+    ],
+    "caracteristicas": [
+      "Compatibilidad con Things",
+      "Gestión de todos",
+      "API de integración",
+      "Notificaciones personalizadas"
+    ],
+    "etica": "Mejora la eficiencia y reduce la pérdida de información; sin embargo, depende de la configuración de la app Things y puede propagar errores de entrada.",
+    "web": "https://www.producthunt.com/products/things",
+    "tipo": "Productividad",
+    "compania": "Desconocida",
+    "id": "things-mcp-45279c",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Incluye organización básica de tareas sin costo; funciones avanzadas están disponibles bajo suscripción.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "edie",
+    "descripcion": "Edie es un editor de video agente que permite modificar contenido audiovisual simplemente describiendo los cambios deseados en lenguaje natural. La herramienta interpreta las instrucciones y aplica cortes, transiciones y efectos de forma automática.",
+    "compania": "Edie AI",
+    "tipo": "Edición de vídeo",
+    "precio": "Freemium",
+    "funciones": [
+      "Edición de video mediante instrucciones de texto",
+      "Detección automática de escenas y recortes",
+      "Aplicación de transiciones y efectos visuales",
+      "Ajuste de audio y sincronización",
+      "Exportación en múltiples resoluciones"
+    ],
+    "caracteristicas": [
+      "Interfaz basada en lenguaje natural",
+      "Edición agente autónoma",
+      "Procesamiento en la nube",
+      "Vista previa en tiempo real",
+      "Compatibilidad con formatos MP4 y MOV"
+    ],
+    "etica": "El procesamiento de videos en la nube puede implicar el almacenamiento temporal de contenido subido por el usuario, por lo que se recomienda revisar sus políticas de privacidad. Los resultados pueden reflejar sesgos presentes en los datos de entrenamiento del modelo subyacente.",
+    "limite_gratis": "El plan gratuito permite editar videos de hasta 5 minutos con marca de agua y exportación en resolución 720p, limitando el acceso a funciones avanzadas y la duración del contenido.",
+    "web": "https://www.producthunt.com/products/edie",
+    "id": "edie-46669b",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-24",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1
