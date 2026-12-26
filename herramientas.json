@@ -5383,7 +5383,7 @@
       "Optimización de presupuestos"
     ],
     "etica": "Promueve prácticas de marketing transparentes y evita manipulación de datos.",
-    "web": "https://www.airtop.ai/",
+    "web": "",
     "tipo": "Marketing",
     "compania": "Airtop",
     "id": "mark-by-airtop-933e3a",
@@ -10864,7 +10864,7 @@
       "Alertas personalizables."
     ],
     "etica": "La herramienta procesa datos de anuncios, por lo que es crucial garantizar el cumplimiento del RGPD y el consentimiento del usuario. El modelo de optimización puede favorecer campañas con mayor presupuesto, lo que podría sesgar los resultados hacia anunciantes con más recursos.",
-    "web": "https://www.airtop.ai/",
+    "web": "",
     "tipo": "Productividad",
     "compania": "Airtop",
     "id": "airtop-for-google-ads-automation-f21a36",
@@ -14995,7 +14995,7 @@
     "tipo": "Plataforma de construcción de agentes IA",
     "precio": "Freemium",
     "descripcion": "Plataforma para construir agentes de IA capaces de autocurarse y repararse automáticamente durante su ejecución.",
-    "web": "https://airtop.ai",
+    "web": "",
     "funciones": [
       "Constructor visual de agentes sin código",
       "Mecanismos de autocuración en tiempo real",
@@ -15015,7 +15015,8 @@
     "pago": true,
     "fecha_agregado": "2026-09-04",
     "auto_detectado": true,
-    "pendiente_revision": false
+    "pendiente_revision": false,
+    "intentos_web": 1
   },
   {
     "nombre": "OneRail",
@@ -18015,7 +18016,7 @@
     ],
     "etica": "Las voces generadas pueden ser usadas para deepfakes; se recomienda uso ético y consentimiento.",
     "limite_gratis": "Plan gratuito permite conversiones ilimitadas con limitación de voces disponibles.",
-    "web": "https://lisen.com/",
+    "web": "",
     "id": "lisen-0b7776",
     "gratis": true,
     "pago": false,
@@ -20048,14 +20049,14 @@
     ],
     "etica": "Promueve el uso abierto de protocolos y garantiza la seguridad en el desarrollo de servidores MCP.",
     "limite_gratis": "El plan gratuito permite crear hasta 3 servidores MCP y 10 pruebas mensuales.",
-    "web": "https://nitrostack.ai/",
+    "web": "",
     "id": "nitrostack-633665",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-10-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 5
+    "intentos_web": 1
   },
   {
     "nombre": "Train with Pasta",
@@ -20270,7 +20271,7 @@
     "fecha_agregado": "2026-10-20",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Own 1",
@@ -28052,7 +28053,7 @@
     "tipo": "Productividad",
     "precio": "Freemium",
     "descripcion": "Herramienta de guardrails que protege y regula las salidas de Claude Code, Codex y otros agentes de IA.",
-    "web": "https://lelu.ai",
+    "web": "",
     "funciones": [
       "Filtrar contenido",
       "Controlar APIs",
@@ -28075,7 +28076,8 @@
     "fecha_agregado": "2026-12-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "limite_gratis": "El plan gratuito permite uso básico con un número limitado de llamadas y funciones."
+    "limite_gratis": "El plan gratuito permite uso básico con un número limitado de llamadas y funciones.",
+    "intentos_web": 1
   },
   {
     "nombre": "Friend’s AI pendant",
@@ -28197,7 +28199,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Permite descargar e instalar el modelo en tu computadora o teléfono sin necesidad de pagar.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "YoLearn Live Tutor",
@@ -28226,7 +28228,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "El plan gratuito solo incluye sesiones de prueba de 15 minutos; las clases completas requieren suscripción.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Things MCP",
@@ -28255,7 +28257,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Incluye organización básica de tareas sin costo; funciones avanzadas están disponibles bajo suscripción.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "edie",
@@ -28286,6 +28288,321 @@
     "fecha_agregado": "2026-12-24",
     "auto_detectado": true,
     "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Diffkind",
+    "companio": "Diffkind",
+    "tipo": "Productividad",
+    "precio": "Freemium",
+    "descripcion": "Detecta endpoints API rotos y crea automáticamente pull requests de borrador para actualizar la integración.",
+    "web": "",
+    "funciones": [
+      "Detección automática de llamadas API fallecidas",
+      "Generación de pull requests de borrador",
+      "Sugerencia de cambios de código",
+      "Notificación de cambios a los desarrolladores",
+      "Mantenimiento de historial de detecciones"
+    ],
+    "caracteristicas": [
+      "Integración con GitHub/GitLab",
+      "Soporte multi‑repositorio",
+      "Actualizaciones en tiempo real",
+      "Código abierto y personalizable",
+      "Compatibilidad con múltiples lenguajes"
+    ],
+    "etica": "Los datos permanecen en los repositorios del usuario y no se entrenan modelos externos, reduciendo riesgos de exposición de código.\nEvita sesgos al centrarse exclusivamente en la lógica de la API.",
+    "compania": "Open Source",
+    "id": "diffkind-48db42",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite detectar y generar PR en repositorios públicos y privados con límite de 5 repositorios y 10 PR al mes."
+  },
+  {
+    "nombre": "Agensh 1.5",
+    "companio": "Microsoft Research",
+    "tipo": "Agentes IA",
+    "precio": "Gratuito",
+    "descripcion": "Orquesta varios agentes de IA sin un agente central, permitiendo que colaboren para completar tareas complejas.",
+    "web": "",
+    "funciones": [
+      "Coordinación descentralizada de múltiples agentes",
+      "Ejecución de tareas complejas mediante colaboración",
+      "Gestión de dependencias entre agentes",
+      "Extensibilidad mediante plugins",
+      "Sin punto único de falla"
+    ],
+    "caracteristicas": [
+      "Código abierto bajo licencia permissiva",
+      "Arquitectura sin agente principal",
+      "Soporte para cualquier LLM compatible",
+      "API de mensajería flexible",
+      "Comunidad activa que contribuye con mejoras"
+    ],
+    "etica": "Al ser descentralizado, reduce riesgos de censura y control central, pero requiere revisión de los agentes para evitar sesgos.\nLos datos intercambiados entre agentes permanecen bajo el control del usuario.",
+    "compania": "Comunidad Open Source",
+    "id": "agensh-1-5-f38805",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito incluye acceso ilimitado a la orquestación y a los agentes, con limitaciones de recursos de cómputo según la infraestructura del usuario."
+  },
+  {
+    "nombre": "nano-code2video",
+    "companio": "Nvidia",
+    "tipo": "Generación de vídeo",
+    "precio": "Gratuito",
+    "descripcion": "Convierte fragmentos de código en escenas 3D editables dentro de Blender, permitiendo visualizar y modificar la lógica de forma interactiva.",
+    "web": "",
+    "funciones": [
+      "Conversión de código a modelos 3D en Blender",
+      "Edición interactiva de la escena",
+      "Renderizado en tiempo real",
+      "Exportación de assets 3D",
+      "Demostración de casos de uso (ej. conducción)"
+    ],
+    "caracteristicas": [
+      "Software libre y ejecutable local",
+      "Soporte nativo para Blender",
+      "Motor de renderizado en tiempo real",
+      "Ejemplos predefinidos (conducción, etc.)",
+      "API para personalizar la generación"
+    ],
+    "etica": "Todo el procesamiento ocurre en la máquina del usuario, sin enviar datos a servidores externos, preservando la privacidad.\nNo introduce sesgos inherentes, ya que depende del código proporcionado.",
+    "compania": "Open Source",
+    "id": "nano-code2video-6ce0f0",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite convertir y editar escenas en Blender sin coste, con limitación de resolución máxima de 1080p y sin soporte oficial."
+  },
+  {
+    "nombre": "GPT-6.2 Cyber",
+    "companio": "OpenAI",
+    "tipo": "Modelo de IA",
+    "precio": "Pago",
+    "descripcion": "Modelo especializado en detección de vulnerabilidades, parcheo automático de binarios y auto‑validación de correcciones, con alta precisión en pruebas de exploits.",
+    "web": "",
+    "funciones": [
+      "Detección de exploits en código y binarios",
+      "Generación automática de parches",
+      "Auto‑test de correcciones propuestas",
+      "Evaluación de riesgo y reporte detallado",
+      "Integración con pipelines CI/CD"
+    ],
+    "caracteristicas": [
+      "Alta precisión (82.7% en ExploitBench Plus)",
+      "Modelo de OpenAI con actualizaciones frecuentes",
+      "Soporte multi‑lenguaje",
+      "Acceso mediante API REST",
+      "Capacidad de auto‑corrección y validación"
+    ],
+    "etica": "Los datos de análisis se envían a los servidores de OpenAI, lo que puede generar preocupaciones de privacidad y exposición de código sensible.\nEl modelo puede introducir sesgos si se entrena con datos sesgados, afectando la detección de ciertos tipos de vulnerabilidades.",
+    "compania": "OpenAI",
+    "id": "gpt-6-2-cyber-d01166",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "No ofrece plan gratuito; requiere suscripción paga para acceder a la API y a las capacidades de parcheo."
+  },
+  {
+    "nombre": "HeyMint",
+    "companio": "Desconocida",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Gratuito",
+    "descripcion": "Asistente de voz que se integra en la barra de menús de macOS, ofreciendo comandos y consultas mediante voz.",
+    "web": "",
+    "funciones": [
+      "Reconocimiento y respuesta por voz",
+      "Ejecución de comandos del sistema",
+      "Integración con APIs externas",
+      "Respuestas contextuales y personalizadas",
+      "Modo offline para mayor privacidad"
+    ],
+    "caracteristicas": [
+      "Interfaz en el notch de la barra de menús",
+      "Código abierto y ejecutable en macOS",
+      "Procesamiento local de audio",
+      "Extensible mediante plugins",
+      "Soporte multilingüe"
+    ],
+    "etica": "Los datos de voz se procesan localmente, evitando transmisión a terceros y reduciendo riesgos de filtración.\nMinimiza sesgos al usar modelos entrenados con datos diversos y representativos.",
+    "compania": "Open Source",
+    "id": "heymint-7d035b",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito ofrece funcionalidades básicas de voz y texto, con limitación de comandos por hora y sin sincronización en la nube."
+  },
+  {
+    "nombre": "Fixa 2.0",
+    "companio": "Desconocida",
+    "tipo": "Herramienta de trabajo en equipo",
+    "precio": "Pago",
+    "descripcion": "Herramienta que te asigna trabajo como un compañero y devuelve un pull request.",
+    "web": "",
+    "funciones": [
+      "Asignar trabajo",
+      "Trabajar como compañero",
+      "Generar pull requests",
+      "Colaboración",
+      "Automatización"
+    ],
+    "caracteristicas": [
+      "Asignación de tareas",
+      "Pull requests",
+      "Trabajo en equipo",
+      "Automatización",
+      "2.0"
+    ],
+    "etica": "La automatización de trabajo puede afectar privacidad de datos. Los agentes pueden tener sesgos en priorización de tareas.",
+    "compania": "Desconocida",
+    "id": "fixa-2-0-b817a7",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "LangChain raven-1",
+    "descripcion": "Herramienta para evaluar y rastrear las trayectorias de agentes de IA, vinculando sus respuestas a evidencias verificables.",
+    "precio": "Freemium",
+    "funciones": [
+      "Evaluación de trayectorias de agentes",
+      "Vinculación de respuestas a evidencias",
+      "Monitoreo de decisiones de IA",
+      "Depuración de prompts",
+      "Generación de reportes de rendimiento"
+    ],
+    "caracteristicas": [
+      "Integración nativa con LangChain",
+      "Rastreo en tiempo real",
+      "Validación basada en evidencia",
+      "Interfaz visual de flujos",
+      "Compatibilidad con múltiples modelos de lenguaje"
+    ],
+    "etica": "Promueve la transparencia en las decisiones de IA al conectar respuestas con evidencias verificables, ayudando a identificar y mitigar sesgos en las trayectorias de los agentes.",
+    "web": "https://www.producthunt.com/products/langchain",
+    "tipo": "Evaluación de agentes IA",
+    "compania": "LangChain Inc.",
+    "id": "langchain-raven-1-dbcc2f",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito permite un número limitado de evaluaciones de trayectorias al mes, con acceso básico a rastreo y reportes.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Pushary for Partners",
+    "descripcion": "Herramienta para re-engajar a usuarios y obtener su aprobación cuando un agente de IA necesita su consentimiento.",
+    "precio": "Freemium",
+    "funciones": [
+      "Solicitud de aprobación de usuario",
+      "Re-engagement de usuarios inactivos",
+      "Gestión de consentimiento en tiempo real",
+      "Notificaciones push personalizadas",
+      "Registro de aprobaciones"
+    ],
+    "caracteristicas": [
+      "Interfaz sencilla para agentes IA",
+      "Integración con múltiples plataformas",
+      "Historial de interacciones",
+      "Alertas automáticas",
+      "Personalización de mensajes de consentimiento"
+    ],
+    "etica": "Facilita la obtención transparente de consentimiento del usuario en interacciones con IA, respetando la privacidad y cumpliendo con regulaciones de protección de datos.",
+    "web": "https://www.producthunt.com/products/pushary",
+    "tipo": "Chatbot / Asistente",
+    "compania": "Pushary",
+    "id": "pushary-for-partners-025fba",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito incluye un número limitado de solicitudes de aprobación por mes, con acceso a funciones básicas de notificación y registro.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Vercel Drives",
+    "descripcion": "Solución de almacenamiento persistente para agentes de IA, permitiendo guardar y acceder a archivos más allá de las limitaciones de sandbox.",
+    "precio": "Freemium",
+    "funciones": [
+      "Almacenamiento de archivos persistente",
+      "Acceso sin restricciones de sandbox",
+      "Gestión de versiones de archivos",
+      "Integración con APIs de IA",
+      "Seguridad y cifrado de datos"
+    ],
+    "caracteristicas": [
+      "Compatibilidad con múltiples agentes",
+      "APIs RESTful",
+      "Escalabilidad automática",
+      "Interfaz de dashboard",
+      "Historial de cambios y accesos"
+    ],
+    "etica": "Garantiza la seguridad y privacidad de los datos almacenados por agentes de IA, con transparencia sobre la ubicación y acceso a los archivos, cumpliendo con normativas de protección de datos.",
+    "web": "https://www.producthunt.com/products/vercel",
+    "tipo": "Agentes IA",
+    "compania": "Vercel Inc.",
+    "id": "vercel-drives-6cbe48",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito ofrece almacenamiento básico con límites de capacidad y número de agentes, con opciones de upgrade para planes mayores.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Apps in ElevenCreative",
+    "descripcion": "Convierte el trabajo creativo repetitivo en herramientas de un solo clic para optimizar flujos de trabajo creativos.",
+    "precio": "Freemium",
+    "funciones": [
+      "Conversión de tareas repetitivas en herramientas un solo clic",
+      "Automatización de flujos de trabajo creativos",
+      "Interfaz intuitiva para configuración sin código",
+      "Integración con plataformas de creación",
+      "Generación de resultados optimizados"
+    ],
+    "caracteristicas": [
+      "Diseño sin código",
+      "Plantillas predefinidas para creativos",
+      "Exportación en múltiples formatos",
+      "Historial de usos y automatizaciones",
+      "Personalización de flujos de trabajo"
+    ],
+    "etica": "Fomenta la creatividad humana al automatizar tareas monótonas, con transparencia sobre el uso de herramientas generativas y sus límites.",
+    "web": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+    "tipo": "Productividad",
+    "compania": "ElevenCreative",
+    "id": "apps-in-elevencreative-88edc3",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-26",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito permite crear un número limitado de herramientas un solo clic, con acceso a plantillas básicas y exportaciones limitadas.",
     "intentos_web": 1
   }
 ]

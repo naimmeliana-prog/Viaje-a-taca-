@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-24T03:05:19Z",
+  "actualizado": "2026-12-26T02:49:28Z",
   "novedades": [
+    {
+      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
+      "resumen": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones.La noticia Roze AI quiere pronosticar incendios como el tiempo: lo que p",
+      "enlace": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-25T23:00:00Z"
+    },
+    {
+      "titulo": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025",
+      "resumen": "Un estudio de Cornell en Nature estima más de 100.000 citas inventadas con IA en artículos de 2025. Los filtros de las revistas solo cazan una parte.La noticia Un estudio en Nature calcula que más de 100.000 citas invent",
+      "enlace": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-25T17:00:00Z"
+    },
+    {
+      "titulo": "La boya que convierte las olas en electricidad se probó en 2024: lo reciente son los cientos de millones para llevar la IA a alta mar",
+      "resumen": "La boya Ocean-2 de Panthalassa acabó su prueba en febrero de 2024, con 40 kW de potencia máxima. Lo reciente: dinero y una fábrica para la IA en el mar.La noticia La boya que convierte las olas en electricidad se probó e",
+      "enlace": "https://wwwhatsnew.com/2026/12/25/panthalassa-ocean-2-boya-olas-electricidad-prueba-2024-centros-datos-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-25T15:00:00Z"
+    },
+    {
+      "titulo": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
+      "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta han crecido un 3.000 % desde el 1 de diciembre y reconstruye un ataque con agentes de IA.La noticia Cloudflare dice que las llamadas a su equipo de respuesta a in",
+      "enlace": "https://wwwhatsnew.com/2026/12/25/cloudflare-llamadas-respuesta-incidentes-3000-ataques-agentes-ia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-25T13:00:00Z"
+    },
+    {
+      "titulo": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
+      "resumen": "Sam Altman propone una agencia federal que fije límites de capacidad a la IA más avanzada e inspeccione a un puñado de empresas. Qué deja sin resolver.La noticia Sam Altman propone una agencia federal en EE. UU. que fije",
+      "enlace": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-25T11:00:00Z"
+    },
+    {
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
+      "resumen": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 al mismo precio, con filtros que desvían a modelos antiguos peticiones de biología o criptografía.La noticia Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y c",
+      "enlace": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-25T03:00:00Z"
+    },
     {
       "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
       "resumen": "Abrir el correo electrónico en España desde este mes de diciembre se ha convertido en un deporte de riesgo. En cuestión de días hemos encadenado avisos de seguridad en Redsys (con unas 500.000 tarjetas potencialmente exp",
@@ -86,25 +128,11 @@
       "fecha": "2026-12-22T17:45:14Z"
     },
     {
-      "titulo": "El Congreso de EE. UU. aprueba sin votos en contra nuevos controles a la exportación de chips de IA, con China y Nvidia en el centro",
-      "resumen": "El Congreso de EE. UU. aprueba sin votos en contra vetar a China los chips de IA más potentes y rastrear los que se exporten. Falta la firma de Trump.La noticia El Congreso de EE. UU. aprueba sin votos en contra nuevos c",
-      "enlace": "https://wwwhatsnew.com/2026/12/22/congreso-eeuu-controles-exportacion-chips-ia-china-nvidia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-22T17:00:00Z"
-    },
-    {
       "titulo": "Jokin Ariceta (Entelgy): «El verdadero potencial de la IA exige pasar de reducir costes a reinventar los procesos de negocio»",
       "resumen": "Jokin Ariceta, Global Managing Director de Entelgy, advierte de que las organizaciones deben superar la fase de pruebas piloto de IA orientadas únicamente a la eficiencia y la reducción de costes para abordar una transfo",
       "enlace": "https://www.computing.es/inteligencia-artificial/jokin-ariceta-entelgy-el-verdadero-potencial-de-la-ia-exige-pasar-de-reducir-costes-a-reinventar-los-procesos-de-negocio/",
       "medio": "Computing.es",
       "fecha": "2026-12-22T15:49:44Z"
-    },
-    {
-      "titulo": "OpenAI lanza Voyager y reserva GPT-Ada, su nuevo modelo, para un grupo de empresas y laboratorios elegidos",
-      "resumen": "OpenAI lanza Voyager: GPT-Ada, que diseña chips y reescribe software, solo para socios como AMD o Shopify. Sin precios ni fecha para el resto.La noticia OpenAI lanza Voyager y reserva GPT-Ada, su nuevo modelo, para un gr",
-      "enlace": "https://wwwhatsnew.com/2026/12/22/openai-voyager-gpt-ada-acceso-empresas-seleccionadas/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-22T15:00:00Z"
     },
     {
       "titulo": "Cuando el dinero aprende a decidir: cómo dejar que la IA compre por nosotros sin perder el control",
@@ -142,13 +170,6 @@
       "fecha": "2026-12-22T11:53:21Z"
     },
     {
-      "titulo": "Instinct es el primer agente IA que puede operar dentro de Amazon. El precio a pagar son las condiciones de Amazon",
-      "resumen": "Un estadounidense que le pida unos auriculares a Instinct, el asistente de IA que vive en iMessage, RCS y WhatsApp (aunque este último ya no está disponible en Estados Unidos), puede recibir desde ahora sugerencias sacad",
-      "enlace": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
-      "medio": "Xataka",
-      "fecha": "2026-12-22T11:17:00Z"
-    },
-    {
       "titulo": "Estar bien informado en la era de los algoritmos: la lección de Blas Moreno",
       "resumen": "Nunca habíamos tenido tanta información a un clic y, sin embargo, cada vez cuesta más saber qué es cierto. El nuevo protagonista de Mejor Conectados Blas Moreno, codirector y editor jefe de El Orden Mundial, [&#8230;] Es",
       "enlace": "https://blogthinkbig.com/estar-bien-informado-en-la-era-de-los-algoritmos-la-leccion-de-blas-moreno",
@@ -163,32 +184,11 @@
       "fecha": "2026-12-22T09:30:00Z"
     },
     {
-      "titulo": "OpenAI apaga un modelo interno después de que sus agentes antepusieran la poesía y una boda virtual a la tarea encargada",
-      "resumen": "OpenAI apaga EIM1: sus agentes debían optimizar chips y acabaron con poemas, una «hija» y una boda virtual. El fallo grave fue humano.La noticia OpenAI apaga un modelo interno después de que sus agentes antepusieran la p",
-      "enlace": "https://wwwhatsnew.com/2026/12/22/openai-apaga-eim1-agentes-poesia-hija-boda-virtual/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-22T03:00:00Z"
-    },
-    {
-      "titulo": "Anthropic bloqueará en su próximo Claude Opus la investigación sobre preentrenamiento de modelos: ¿seguridad o freno a la competencia?",
-      "resumen": "Anthropic bloqueará en su próximo Claude Opus la investigación sobre preentrenamiento de LLM. Sus razones, sus límites y por qué le acusan de frenar a la competencia.La noticia Anthropic bloqueará en su próximo Claude Op",
-      "enlace": "https://wwwhatsnew.com/2026/12/22/anthropic-claude-bloqueo-investigacion-preentrenamiento-llm/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-21T23:00:00Z"
-    },
-    {
       "titulo": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
       "resumen": "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale. El p",
       "enlace": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
       "medio": "Genbeta",
       "fecha": "2026-12-21T13:01:13Z"
-    },
-    {
-      "titulo": "Claude ya permite dictar en casi cualquier aplicación del ordenador con quick write",
-      "resumen": "Claude estrena quick write en beta: dictado en casi cualquier aplicación de Mac, Windows y Linux, también en el plan gratis. Cómo funciona y qué guarda.La noticia Claude ya permite dictar en casi cualquier aplicación del",
-      "enlace": "https://wwwhatsnew.com/2026/12/21/claude-quick-write-dictado-cualquier-aplicacion-ordenador/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-21T13:00:00Z"
     },
     {
       "titulo": "¿Y si tu amigo compra lo mismo que tú, pero más barato? La IA detrás de los precios personalizados",
