@@ -5383,7 +5383,7 @@
       "Optimización de presupuestos"
     ],
     "etica": "Promueve prácticas de marketing transparentes y evita manipulación de datos.",
-    "web": "",
+    "web": "https://www.airtop.ai/mark/ai-growth-marketer",
     "tipo": "Marketing",
     "compania": "Airtop",
     "id": "mark-by-airtop-933e3a",
@@ -5393,7 +5393,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Acceso limitado a herramientas de análisis avanzado.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "N71",
@@ -10864,7 +10864,7 @@
       "Alertas personalizables."
     ],
     "etica": "La herramienta procesa datos de anuncios, por lo que es crucial garantizar el cumplimiento del RGPD y el consentimiento del usuario. El modelo de optimización puede favorecer campañas con mayor presupuesto, lo que podría sesgar los resultados hacia anunciantes con más recursos.",
-    "web": "",
+    "web": "https://www.airtop.ai/google-ads",
     "tipo": "Productividad",
     "compania": "Airtop",
     "id": "airtop-for-google-ads-automation-f21a36",
@@ -10874,7 +10874,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "El plan gratuito permite hasta 3 campañas activas y acceso limitado a informes básicos.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Qwen3.8-Max",
@@ -15016,7 +15016,7 @@
     "fecha_agregado": "2026-09-04",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "OneRail",
@@ -18023,7 +18023,7 @@
     "fecha_agregado": "2026-09-28",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "GoodSocials",
@@ -20049,14 +20049,14 @@
     ],
     "etica": "Promueve el uso abierto de protocolos y garantiza la seguridad en el desarrollo de servidores MCP.",
     "limite_gratis": "El plan gratuito permite crear hasta 3 servidores MCP y 10 pruebas mensuales.",
-    "web": "",
+    "web": "https://nitrostack.ai/",
     "id": "nitrostack-633665",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-10-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Train with Pasta",
@@ -28053,7 +28053,7 @@
     "tipo": "Productividad",
     "precio": "Freemium",
     "descripcion": "Herramienta de guardrails que protege y regula las salidas de Claude Code, Codex y otros agentes de IA.",
-    "web": "",
+    "web": "https://lelu-ai.com/",
     "funciones": [
       "Filtrar contenido",
       "Controlar APIs",
@@ -28077,7 +28077,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "El plan gratuito permite uso básico con un número limitado de llamadas y funciones.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Friend’s AI pendant",
@@ -28281,14 +28281,14 @@
     ],
     "etica": "El procesamiento de videos en la nube puede implicar el almacenamiento temporal de contenido subido por el usuario, por lo que se recomienda revisar sus políticas de privacidad. Los resultados pueden reflejar sesgos presentes en los datos de entrenamiento del modelo subyacente.",
     "limite_gratis": "El plan gratuito permite editar videos de hasta 5 minutos con marca de agua y exportación en resolución 720p, limitando el acceso a funciones avanzadas y la duración del contenido.",
-    "web": "https://www.producthunt.com/products/edie",
+    "web": "https://edie.video/",
     "id": "edie-46669b",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-12-24",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Diffkind",
@@ -28296,7 +28296,7 @@
     "tipo": "Productividad",
     "precio": "Freemium",
     "descripcion": "Detecta endpoints API rotos y crea automáticamente pull requests de borrador para actualizar la integración.",
-    "web": "",
+    "web": "https://diffkind.com/",
     "funciones": [
       "Detección automática de llamadas API fallecidas",
       "Generación de pull requests de borrador",
@@ -28319,7 +28319,7 @@
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito permite detectar y generar PR en repositorios públicos y privados con límite de 5 repositorios y 10 PR al mes."
   },
   {
@@ -28351,7 +28351,7 @@
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito incluye acceso ilimitado a la orquestación y a los agentes, con limitaciones de recursos de cómputo según la infraestructura del usuario."
   },
   {
@@ -28383,7 +28383,7 @@
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito permite convertir y editar escenas en Blender sin coste, con limitación de resolución máxima de 1080p y sin soporte oficial."
   },
   {
@@ -28415,7 +28415,7 @@
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "No ofrece plan gratuito; requiere suscripción paga para acceder a la API y a las capacidades de parcheo."
   },
   {
@@ -28447,39 +28447,40 @@
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito ofrece funcionalidades básicas de voz y texto, con limitación de comandos por hora y sin sincronización en la nube."
   },
   {
     "nombre": "Fixa 2.0",
     "companio": "Desconocida",
-    "tipo": "Herramienta de trabajo en equipo",
+    "tipo": "Asistente de programación",
     "precio": "Pago",
-    "descripcion": "Herramienta que te asigna trabajo como un compañero y devuelve un pull request.",
+    "descripcion": "Asigna automáticamente tareas de desarrollo como un compañero y genera pull requests listos para revisión.",
     "web": "",
     "funciones": [
-      "Asignar trabajo",
-      "Trabajar como compañero",
-      "Generar pull requests",
-      "Colaboración",
-      "Automatización"
+      "Asignar tareas a desarrolladores mediante IA.",
+      "Generar código y crear pull requests en GitHub/GitLab.",
+      "Ejecutar pruebas automáticas antes de crear el PR.",
+      "Sugerir mejoras y revisiones de código.",
+      "Integrar con herramientas de gestión de proyectos."
     ],
     "caracteristicas": [
-      "Asignación de tareas",
-      "Pull requests",
-      "Trabajo en equipo",
-      "Automatización",
-      "2.0"
+      "Actúa como asistente virtual de equipo.",
+      "Soporte para múltiples lenguajes y frameworks.",
+      "Interfaz web y CLI para fácil uso.",
+      "Historial de asignaciones y PRs para trazabilidad.",
+      "Capacidad de aprendizaje a partir de feedback humano."
     ],
-    "etica": "La automatización de trabajo puede afectar privacidad de datos. Los agentes pueden tener sesgos en priorización de tareas.",
-    "compania": "Desconocida",
+    "etica": "El código generado puede contener errores o vulnerabilidades, requiriendo revisión humana cuidadosa. Se deben considerar cuestiones de propiedad intelectual y licencias al usar código generado.",
+    "compania": "Fix AI",
     "id": "fixa-2-0-b817a7",
     "gratis": false,
     "pago": true,
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite 3 asignaciones de tareas y 1 pull request al mes, con funcionalidades limitadas y sin soporte prioritario."
   },
   {
     "nombre": "LangChain raven-1",
@@ -28603,6 +28604,254 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito permite crear un número limitado de herramientas un solo clic, con acceso a plantillas básicas y exportaciones limitadas.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Reverse API Engineer",
+    "compania": "Reverse AI",
+    "tipo": "Generación de código",
+    "precio": "Freemium",
+    "descripcion": "Convierte sitios web en clientes API tipados automáticamente, facilitando la integración de frontends con backends.",
+    "web": "https://reverseapi.dev/",
+    "funciones": [
+      "Transforma páginas web en clientes API con tipado estático.",
+      "Genera código en múltiples lenguajes de programación.",
+      "Sincroniza automáticamente con repositorios y actualiza el cliente.",
+      "Provee documentación y pruebas unitarias integradas.",
+      "Ofrece modo CLI y SDK para integración continua."
+    ],
+    "caracteristicas": [
+      "Motor de IA especializado en análisis de UI.",
+      "Soporte para React, Vue, Angular y sitios estáticos.",
+      "Generación de código TypeScript y Python.",
+      "Actualizaciones en tiempo real mediante nube.",
+      "Interfaz web y CLI."
+    ],
+    "etica": "Los datos de los sitios web se procesan en servidores seguros y no se almacenan de forma permanente. El modelo puede reflejar sesgos del contenido web, requiriendo revisión de los clientes generados.",
+    "id": "reverse-api-engineer-a9d7d9",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite generar hasta 5 clientes API por mes con funcionalidades básicas y limitación de soporte."
+  },
+  {
+    "nombre": "T3 Code",
+    "compania": "T3 Technologies",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "descripcion": "Ejecuta y gestiona agentes de código autónomos desde una aplicación de código abierto, permitiendo automatizar tareas de desarrollo.",
+    "web": "https://t3.codes/",
+    "funciones": [
+      "Lanzar agentes de código con configuraciones personalizadas.",
+      "Monitorear ejecución y registrar logs en tiempo real.",
+      "Integrar con repositorios Git para ejecución basada en commits.",
+      "Depurar automáticamente errores durante la ejecución.",
+      "Escalar agentes mediante recursos cloud."
+    ],
+    "caracteristicas": [
+      "Núcleo open-source disponible en GitHub.",
+      "Ejecutión en la nube con soporte para Docker.",
+      "Dashboard visual para gestión de agentes.",
+      "API REST para control programático.",
+      "Compatibilidad con Python, JavaScript y Go."
+    ],
+    "etica": "Los agentes pueden ejecutar código arbitrario, por lo que es necesario implementar controles de seguridad y revisión humana. Se protege la privacidad al no enviar código fuente a terceros sin consentimiento explícito.",
+    "id": "t3-code-8f522b",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito incluye 10 horas de ejecución de agentes al mes y acceso a la versión open-source, con limitaciones en soporte y características avanzadas."
+  },
+  {
+    "nombre": "Tower of HN",
+    "compania": "Tower AI",
+    "tipo": "Chatbot / Asistente",
+    "precio": "Gratuito",
+    "descripcion": "Lee en voz alta los hilos y comentarios de Hacker News, ofreciendo una experiencia de audio interactiva.",
+    "web": "",
+    "funciones": [
+      "Obtener hilos de HN mediante API pública.",
+      "Convertir texto a voz con voces personalizables.",
+      "Filtrar y buscar comentarios por palabras clave.",
+      "Guardar audioclips localmente o en la nube.",
+      "Integración como extensión de navegador."
+    ],
+    "caracteristicas": [
+      "Soporte multilingüe para TTS.",
+      "Modo offline para reproducción sin conexión.",
+      "Interfaz minimalista y rápida.",
+      "Actualizaciones en tiempo real de nuevos hilos.",
+      "Opciones de velocidad y tono de voz."
+    ],
+    "etica": "Los comentarios pueden contener contenido no moderado, lo que puede resultar ofensivo. No se almacenan datos personales de los usuarios, preservando la privacidad.",
+    "id": "tower-of-hn-0bb119",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "La versión gratuita ofrece escucha ilimitada con voces básicas; funciones avanzadas como filtros y descargas están reservadas para suscriptores premium."
+  },
+  {
+    "nombre": "Qwen4 harness adapters",
+    "compania": "Qwen Labs",
+    "tipo": "Agentes IA",
+    "precio": "Freemium",
+    "descripcion": "Adaptadores LoRA que potencian el harness Qwen4, habilitando razonamiento avanzado para tareas de coding agente.",
+    "web": "",
+    "funciones": [
+      "Integrar adaptadores LoRA al harness Qwen4.",
+      "Mejorar capacidad de razonamiento paso a paso en código.",
+      "Optimizar inferencia para reducir coste computacional.",
+      "Soporte para múltiples lenguajes de programación.",
+      "Permitir ajustes de comportamiento mediante configuración."
+    ],
+    "caracteristicas": [
+      "Compatibilidad directa con el modelo Qwen4.",
+      "Modularidad para añadir o remover adaptadores.",
+      "Bajo consumo de recursos comparado con modelos completos.",
+      "Documentación y ejemplos en Python y JavaScript.",
+      "Actualizaciones automáticas mediante pipeline de CI."
+    ],
+    "etica": "Los adaptadores pueden introducir sesgos o comportamientos inesperados heredados del modelo base. Se recomienda validar las salidas y limitar el acceso a entornos críticos.",
+    "id": "qwen4-harness-adapters-080728",
+    "gratis": true,
+    "pago": false,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito brinda acceso a los adaptadores básicos con límite de tokens y sin soporte técnico premium."
+  },
+  {
+    "nombre": "Learning Loop Lab",
+    "descripcion": "Herramienta de IA que genera diagramas animados para explicar conceptos de forma visual.",
+    "precio": "Freemium",
+    "funciones": [
+      "Genera diagramas animados",
+      "Permite personalizar el movimiento de los elementos",
+      "Ofrece plantillas temáticas",
+      "Exporta diagramas en varios formatos",
+      "Integra descripciones de texto en visuales"
+    ],
+    "caracteristicas": [
+      "Interfaz web",
+      "Generación basada en texto",
+      "Animaciones automáticas",
+      "Soporte en español",
+      "Colaboración en tiempo real"
+    ],
+    "etica": "Se deben revisar los sesgos en los diagramas generados para evitar representaciones estereotipadas o incorrectas.",
+    "web": "https://www.producthunt.com/products/learning-loop-lab",
+    "tipo": "Productividad",
+    "compania": "Desconocida",
+    "id": "learning-loop-lab-01feac",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito con funciones básicas y límites de exportación",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "KineForge Walker",
+    "descripcion": "Experimento interactivo donde observas cómo un pequeño robot aprende a caminar mediante ensayos en un entorno simulado.",
+    "precio": "Gratuito",
+    "funciones": [
+      "Simulación en vivo de un robot",
+      "Aprendizaje por prueba y error",
+      "Ver la evolución del robot",
+      "Ajuste de parámetros",
+      "Exploración en el navegador"
+    ],
+    "caracteristicas": [
+      "Ejecución en navegador",
+      "Aprendizaje adaptativo",
+      "Interfaz visual",
+      "Sin instalación",
+      "Acceso inmediato"
+    ],
+    "etica": "El experimento debe evitar contenido dañino; el aprendizaje se limita a movimiento básico.",
+    "web": "https://www.producthunt.com/products/kineforge-walker",
+    "tipo": "Agentes IA",
+    "compania": "Desconocida",
+    "id": "kineforge-walker-98f145",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Acceso gratuito en el navegador sin necesidad de registro",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Canva Dream Lab",
+    "descripcion": "Estudio de IA de Canva que permite crear imágenes, vídeos y audio con herramientas integradas.",
+    "precio": "Freemium",
+    "funciones": [
+      "Generar imágenes",
+      "Generar y editar vídeos",
+      "Generar audio",
+      "Plantillas de diseño",
+      "Herramientas de edición"
+    ],
+    "caracteristicas": [
+      "Integrado con Canva",
+      "Acceso web",
+      "Modelos de difusión",
+      "Biblioteca de plantillas",
+      "Colaboración"
+    ],
+    "etica": "Se deben revisar los sesgos en los contenidos generados y respetar los derechos de autor de los materiales.",
+    "web": "https://www.producthunt.com/products/canva",
+    "tipo": "Generación de medios de IA",
+    "compania": "Desconocida",
+    "id": "canva-dream-lab-2f8314",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Plan gratuito con funciones básicas y créditos limitados",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Second Brain for AI 4.2",
+    "descripcion": "Memoria abierta y unificada para conectar Claude, ChatGPT y Cursor en un mismo contexto.",
+    "precio": "Gratuito",
+    "funciones": [
+      "Memoria compartida",
+      "Integración con Claude, ChatGPT y Cursor",
+      "Almacenamiento abierto",
+      "Búsqueda semántica",
+      "Sincronización entre asistentes"
+    ],
+    "caracteristicas": [
+      "Código abierto",
+      "Multi-asistente",
+      "Privacidad local",
+      "Sin nube obligatoria",
+      "Flexibilidad de configuración"
+    ],
+    "etica": "Debe garantizar la privacidad de los datos al ser código abierto y permitir control local.",
+    "web": "https://www.thesecondbrain.dev/",
+    "tipo": "Chatbot / Asistente",
+    "compania": "Desconocida",
+    "id": "second-brain-for-ai-4-2-d5034d",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-28",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Acceso completo sin costo, con dependencia de la instalación local",
     "intentos_web": 1
   }
 ]

@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-26T02:49:28Z",
+  "actualizado": "2026-12-28T02:39:03Z",
   "novedades": [
+    {
+      "titulo": "Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste, según un estudio en Science",
+      "resumen": "Estudio en Science: tres modelos de IA dieron un consejo médico seguro al inicio en el 95,6 % de las pruebas y el 82,6 % lo abandonó ante la insistencia.La noticia Los modelos de IA dan consejos médicos seguros y los aba",
+      "enlace": "https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-27T17:00:00Z"
+    },
+    {
+      "titulo": "Seis situaciones en las que puedes aprovechar la función Visual Intelligence en tu iPhone",
+      "resumen": "Sí, los iPhone tienen IA más allá de Siri AI, que sigue limitada fuera de la Unión Europea (salvo en los Mac). Y Visual Intelligence (o Inteligencia Visual) es probablemente la mejor de todas, ya que te permite usar func",
+      "enlace": "https://www.applesfera.com/trucos/seis-situaciones-que-puedes-aprovechar-funcion-visual-intelligence-tu-iphone",
+      "medio": "Applesfera",
+      "fecha": "2026-12-27T16:00:26Z"
+    },
+    {
+      "titulo": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera",
+      "resumen": "iOS 27 añade descripciones con IA, resúmenes y control por voz natural. En español de España llegan las dos primeras; Siri AI no llega al iPhone en la UE.La noticia iOS 27 lleva la IA a la accesibilidad del iPhone, pero ",
+      "enlace": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-26T19:00:00Z"
+    },
     {
       "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
       "resumen": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones.La noticia Roze AI quiere pronosticar incendios como el tiempo: lo que p",
@@ -58,20 +79,6 @@
       "fecha": "2026-12-23T14:30:26Z"
     },
     {
-      "titulo": "Adiós a tomar notas: cómo la IA está cambiando las reuniones de trabajo",
-      "resumen": "Grabar, transcribir y resumir una reunión sin que nadie apunte nada: cómo funciona la IA que toma notas, qué se gana y qué conviene revisar.La noticia Adiós a tomar notas: cómo la IA está cambiando las reuniones de traba",
-      "enlace": "https://wwwhatsnew.com/2026/12/23/ia-reuniones-trabajo-adios-tomar-notas/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-23T14:02:57Z"
-    },
-    {
-      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
-      "resumen": "Meta estrena Muse Network: tu agente de IA se coordina con los de familia y amigos. Qué comparte, cómo se protege y por qué hay recelos.La noticia Meta lanza Muse Network: los agentes de IA de varias personas ya pueden h",
-      "enlace": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-23T13:00:00Z"
-    },
-    {
       "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
       "resumen": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto proyectos muy informativos, vi",
       "enlace": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
@@ -84,13 +91,6 @@
       "enlace": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
       "medio": "Xataka",
       "fecha": "2026-12-23T12:00:30Z"
-    },
-    {
-      "titulo": "OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seguridad y los parchea incluso sin tener el código fuente",
-      "resumen": "GPT-6.2 Cyber encuentra fallos, parchea binarios sin código fuente y, según OpenAI, logra un 82,7 % en ExploitBench Plus. Acceso restringido.La noticia OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seg",
-      "enlace": "https://wwwhatsnew.com/2026/12/23/openai-gpt-6-2-cyber-parchea-binarios-sin-codigo-fuente-daybreak/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-23T11:00:00Z"
     },
     {
       "titulo": "Anthropic presenta Opus y Sonnet 5.6 y regalará tokens en fiestas",
@@ -112,13 +112,6 @@
       "enlace": "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record",
       "medio": "Xataka",
       "fecha": "2026-12-23T08:00:00Z"
-    },
-    {
-      "titulo": "GPT-Ada ayuda a físicos a avanzar en dos problemas abiertos desde hace décadas: qué hay demostrado y qué no",
-      "resumen": "GPT-Ada ayuda a físicos en dos avances en teoría M y en el Modelo Estándar. Son preprints sin revisar y con autores afiliados a OpenAI.La noticia GPT-Ada ayuda a físicos a avanzar en dos problemas abiertos desde hace déc",
-      "enlace": "https://wwwhatsnew.com/2026/12/23/gpt-ada-fisica-teoria-m-modelo-estandar-red-preprints/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-22T23:00:00Z"
     },
     {
       "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
@@ -210,6 +203,13 @@
       "enlace": "https://blogthinkbig.com/dario-amodei-claude-niega-tener-una-ia-demasiado-peligrosa-para-lanzarla-justo-cuando-anthropic-demuestra-lo-contrario",
       "medio": "Think Big",
       "fecha": "2026-12-21T11:01:00Z"
+    },
+    {
+      "titulo": "Una oferta de trabajo de Apple deja ver hacia dónde va Siri",
+      "resumen": "La inteligencia artificial está llegando a su siguiente nivel. Hablar con un chat es algo que hacemos todos desde que ChatGPT se estrenó a finales de 2022. Ahora todo gira en torno a los agentes, ya sean los de ChatGPT, ",
+      "enlace": "https://www.applesfera.com/apple-1/apple-confirma-que-esta-creando-proxima-generacion-agentes-para-siri",
+      "medio": "Applesfera",
+      "fecha": "2026-12-21T10:00:00Z"
     }
   ],
   "etica": [
@@ -277,55 +277,6 @@
       "fecha": "2026-08-31T21:55:00Z"
     },
     {
-      "titulo": "Conversaciones compartidas de Claude aparecen indexadas en Google.",
-      "resumen": "Cientos de conversaciones compartidas de Claude aparecieron indexadas en Google Cómo revisar y revocar tus propios enlaces compartidos. The post Conversaciones compartidas de Claude aparecen indexadas en Google. appeared",
-      "enlace": "https://derechodelared.com/2026/07/28/conversaciones-compartidas-de-claude-aparecen-indexadas-en-google/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-28T20:10:23Z"
-    },
-    {
-      "titulo": "El índice de seguridad de IA de 2026: nadie aprueba con nota, y hay un dato que incomoda",
-      "resumen": "El Índice de Seguridad de IA del Future of Life Institute da un C+ como mejor nota de toda la industria, y no es a Mistral que suspende pese a operar bajo la regulación más estricta del mundo. The post El índice de segur",
-      "enlace": "https://derechodelared.com/2026/07/21/indice-de-seguridad-ia-2026/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-21T19:27:26Z"
-    },
-    {
-      "titulo": "Hugging Face hackeada por un agente de IA autónomo.",
-      "resumen": "Y cuando la empresa quiso investigar el ataque, sus propios modelos de IA se negaron a analizarlo The post Hugging Face hackeada por un agente de IA autónomo. appeared first on Derecho de la Red.",
-      "enlace": "https://derechodelared.com/2026/07/20/hugging-face-hackeada-por-un-agente-de-ia-autonomo/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-20T19:11:50Z"
-    },
-    {
-      "titulo": "pentest-ai: la herramienta de código abierto que usa IA para poner a prueba la seguridad de una web",
-      "resumen": "pentest-ai automatiza el pentesting con IA coordinando herramientas ofensivas reales. Con un matiz: solo con un modelo local los datos quedan completamente aislados de terceros The post pentest-ai: la herramienta de códi",
-      "enlace": "https://derechodelared.com/2026/07/19/pentes-ai-herramienta-codigo-abierto-pentest-ia/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-19T09:56:47Z"
-    },
-    {
-      "titulo": "xAI demanda a un usuario por usar Grok para generar deepfakes sexuales de menores",
-      "resumen": "xAI, la empresa de IA de Elon Musk, demanda a un hombre que usó Grok para crear deepfakes sexuales de menores. The post xAI demanda a un usuario por usar Grok para generar deepfakes sexuales de menores appeared first on ",
-      "enlace": "https://derechodelared.com/2026/07/17/xai-demanda-a-un-usuario-por-usar-grok-para-generar-deepfakes-sexuales-de-menores/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-17T16:30:06Z"
-    },
-    {
-      "titulo": "Bruselas obliga a Google a abrir Android a asistentes de IA rivales de Gemini",
-      "resumen": "La Comisión Europea impone a Google dos medidas de la DMA: abrir funciones clave de Android a asistentes de IA rivales y compartir sus datos de búsqueda con motores de la competencia. The post Bruselas obliga a Google a ",
-      "enlace": "https://derechodelared.com/2026/07/16/bruselas-obliga-a-google-a-abrir-android-a-asistentes-de-ia-rivales-de-gemini/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-16T20:27:53Z"
-    },
-    {
-      "titulo": "Cómo borrar tus datos de Claude: guía completa de memoria, historial y privacidad",
-      "resumen": "Aprende a borrar tus datos de Claude: qué guarda la memoria, cómo verla y eliminarla, y cómo evitar que tus chats entrenen los modelos. The post Cómo borrar tus datos de Claude: guía completa de memoria, historial y priv",
-      "enlace": "https://derechodelared.com/2026/07/14/como-borrar-tus-datos-claude/",
-      "medio": "Derecho de la Red",
-      "fecha": "2026-07-14T16:59:30Z"
-    },
-    {
       "titulo": "China acaba de regular algo que realmente importa: que la IA acabe siendo nuestra amiga o nuestra novia",
       "resumen": "China ha decidido poner límites a un tipo muy concreto de IA: aquella diseñada para parecer una persona. Doubao (ByteDance) y Qwen (Alibaba) han anunciado que desactivarán sus agentes de IA personalizados antes de que la",
       "enlace": "https://www.xataka.com/robotica-e-ia/china-acaba-regular-algo-que-realmente-importa-que-ia-acabe-siendo-nuestra-amiga-nuestra-novia",
@@ -352,6 +303,55 @@
       "enlace": "https://www.genbeta.com/actualidad/creadores-baliza-v16-dgt-que-vodafone-vende-responden-al-escandalo-privacidad-que-experto-ha-destapado",
       "medio": "Genbeta",
       "fecha": "2025-12-11T12:32:00Z"
+    },
+    {
+      "titulo": "Corea del Sur ha destapado un caso de vigilancia masiva mediante webcams por parte de hackers que se lucraban con vídeos sexuales",
+      "resumen": "Si hace un año nos hacíamos eco de que en Corea del Sur el porno deepfake se había convertido en una \"epidemia\", hoy la noticia son un puñado de coreanos que prefería ver desnudas a personas reales... y para eso montaron",
+      "enlace": "https://www.genbeta.com/seguridad/120-000-webcams-caseras-han-sido-pirateadas-corea-sur-para-elaborar-vender-videos-sexuales-hay-cuatro-detenidos",
+      "medio": "Genbeta",
+      "fecha": "2025-12-03T07:41:00Z"
+    },
+    {
+      "titulo": "Cómo Stanford y Google están creando clones de personalidad con IA tras entrevistas de dos horas",
+      "resumen": "La inteligencia artificial sigue rompiendo barreras, y la última colaboración entre Stanford y Google lleva la tecnología a un terreno fascinante y también preocupante. En un estudio reciente titulado «Simulaciones de ag",
+      "enlace": "https://wwwhatsnew.com/2025/01/11/como-stanford-y-google-estan-creando-clones-de-personalidad-con-ia-tras-entrevistas-de-dos-horas/",
+      "medio": "WWWhat's new",
+      "fecha": "2025-01-10T23:00:43Z"
+    },
+    {
+      "titulo": "Recolección de datos sin permiso: El caso de Anthropic y las preocupaciones éticas",
+      "resumen": "Recientemente, varios actores importantes en el campo de la inteligencia artificial han sido acusados de recopilar datos sin la debida autorización para entrenar sus modelos de lenguaje. El último caso involucra a Anthro",
+      "enlace": "https://wwwhatsnew.com/2024/08/01/recoleccion-de-datos-sin-permiso-el-caso-de-anthropic-y-las-preocupaciones-eticas/",
+      "medio": "WWWhat's new",
+      "fecha": "2024-07-31T22:00:14Z"
+    },
+    {
+      "titulo": "OpenAI retrasa lanzamiento de funciones de voz y emociones en ChatGPT",
+      "resumen": "OpenAI ha decidido retrasar el lanzamiento de las esperadas funciones de voz y lectura de emociones para su chatbot ChatGPT. Aunque estas características estaban programadas para debutar este mes, la empresa ha indicado ",
+      "enlace": "https://wwwhatsnew.com/2024/06/27/openai-retrasa-lanzamiento-de-funciones-de-voz-y-emociones-en-chatgpt/",
+      "medio": "WWWhat's new",
+      "fecha": "2024-06-27T06:00:42Z"
+    },
+    {
+      "titulo": "Nuevas polémicas sobre el uso de Inteligencia artificial en el periodismo",
+      "resumen": "Al adentrarnos en la evolución constante del periodismo, nos encontramos en un punto de inflexión donde la inteligencia artificial (IA) se ha convertido en una herramienta tan omnipresente como controvertida. La noticia ",
+      "enlace": "https://wwwhatsnew.com/2023/11/08/nuevas-polemicas-sobre-el-uso-de-inteligencia-artificial-en-el-periodismo/",
+      "medio": "WWWhat's new",
+      "fecha": "2023-11-08T12:00:08Z"
+    },
+    {
+      "titulo": "Google y Amazon apuestan fuerte en la carrera de la inteligencia artificial con inversiones multimillonarias en Anthropic",
+      "resumen": "Google y Amazon han decidido realizar inversiones multimillonarias en Anthropic, una startup que se centra en la seguridad de la IA. Este movimiento estratégico llega justo cuando la administración Biden anuncia cambios ",
+      "enlace": "https://wwwhatsnew.com/2023/11/01/google-y-amazon-apuestan-fuerte-en-la-carrera-de-la-inteligencia-artificial-con-inversiones-multimillonarias-en-anthropic/",
+      "medio": "WWWhat's new",
+      "fecha": "2023-11-01T17:00:23Z"
+    },
+    {
+      "titulo": "Inteligencia Artificial en el periodismo: oportunidades y desafíos",
+      "resumen": "La Inteligencia Artificial (IA) está dejando su huella en numerosos sectores, y el periodismo es una de las que más siente su efecto. Este artículo explora cómo la IA está reconfigurando el paisaje mediático, desde las r",
+      "enlace": "https://wwwhatsnew.com/2023/10/30/inteligencia-artificial-en-el-periodismo-oportunidades-y-desafios/",
+      "medio": "WWWhat's new",
+      "fecha": "2023-10-30T14:00:47Z"
     }
   ]
 }
