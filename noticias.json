@@ -1,6 +1,139 @@
 {
-  "actualizado": "2026-12-28T02:39:03Z",
+  "actualizado": "2026-12-30T03:16:03Z",
   "novedades": [
+    {
+      "titulo": "Google confirma que un atacante copió código de dos modelos de Gemini 4 en un entorno de pruebas",
+      "resumen": "Google admite que un intruso copió código de Gemini 4 Hydrogen y Carbon el 24 y 25 de diciembre. No dice cuánto ni si incluye los pesos de los modelos.La noticia Google confirma que un atacante copió código de dos modelo",
+      "enlace": "https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-30T03:00:00Z"
+    },
+    {
+      "titulo": "La política de privacidad de PlayStation permite entrenar IA con datos personales sin una opción específica para negarse",
+      "resumen": "La política de PlayStation, en vigor desde el 29 de septiembre, permite entrenar IA con datos personales. No hay un ajuste específico para negarse.La noticia La política de privacidad de PlayStation permite entrenar IA c",
+      "enlace": "https://wwwhatsnew.com/2026/12/30/playstation-politica-privacidad-datos-personales-entrenar-ia-sin-opcion-rechazo/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-29T23:00:00Z"
+    },
+    {
+      "titulo": "China empieza a tramitar una ley general de inteligencia artificial de 6 capítulos y 81 artículos",
+      "resumen": "El borrador de la ley de IA de China llega al Parlamento con 6 capítulos y 81 artículos. El resumen oficial no aclara qué sistemas serán «IA clave».La noticia China empieza a tramitar una ley general de inteligencia arti",
+      "enlace": "https://wwwhatsnew.com/2026/12/29/china-empieza-tramitar-ley-general-inteligencia-artificial-6-capitulos-81-articulos/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-29T19:00:00Z"
+    },
+    {
+      "titulo": "Google añade salvaguardas a Gemini para impedir que se use contra la criptografía de uso generalizado",
+      "resumen": "Google empieza a desplegar en Gemini Carbon y Neon salvaguardas contra su uso para romper criptografía de uso generalizado y admite posibles rechazos.La noticia Google añade salvaguardas a Gemini para impedir que se use ",
+      "enlace": "https://wwwhatsnew.com/2026/12/29/google-gemini-salvaguardas-criptoanalisis-carbon-neon-criptografia/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-29T17:00:00Z"
+    },
+    {
+      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+      "resumen": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión se produjo el 24 y el ",
+      "enlace": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "medio": "Xataka",
+      "fecha": "2026-12-29T16:13:21Z"
+    },
+    {
+      "titulo": "ChatGPT vuelve a adelantar a Apple y esta vez le ha dado donde más duele: las apps del iPhone",
+      "resumen": "Si hay un reino para las apps, ese es el iPhone. Es donde nació la App Store, para él se hacen las mejores aplicaciones y Apple controla hasta el programa con el que se crean, que es Xcode. Con todas esas cartas en la ma",
+      "enlace": "https://www.applesfera.com/app-store/chatgpt-vuelve-a-adelantar-a-apple-esta-vez-le-ha-dado-donde-duele-apps-iphone",
+      "medio": "Applesfera",
+      "fecha": "2026-12-29T16:00:51Z"
+    },
+    {
+      "titulo": "Hackers con herramientas de IA atacan los pagos que conectan a empresas chinas con sus bancos, según Caixin",
+      "resumen": "Caixin atribuye a hackers con IA ataques a pagos entre empresas y bancos chinos. Una firma perdió millones de yuanes; no se sabe con qué herramientas.La noticia Hackers con herramientas de IA atacan los pagos que conecta",
+      "enlace": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-29T15:00:00Z"
+    },
+    {
+      "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+      "resumen": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuari",
+      "enlace": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+      "medio": "Xataka",
+      "fecha": "2026-12-29T14:30:47Z"
+    },
+    {
+      "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+      "resumen": "OpenAI ha añadido a Codex Cloud, su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en ChatGPT la app que tiene e",
+      "enlace": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "medio": "Xataka",
+      "fecha": "2026-12-29T12:46:56Z"
+    },
+    {
+      "titulo": "Anthropic retira de Claude Desktop una comprobación oculta que podía examinar a fondo el ordenador del usuario",
+      "resumen": "Un módulo cifrado de Claude Desktop podía leer 136 datos del ordenador. Un empleado de Anthropic dice que era una prueba antifraude; ya se ha retirado.La noticia Anthropic retira de Claude Desktop una comprobación oculta",
+      "enlace": "https://wwwhatsnew.com/2026/12/29/anthropic-retira-umber-finch-claude-desktop-comprobacion-oculta-ordenador/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-29T11:00:00Z"
+    },
+    {
+      "titulo": "La inteligencia artificial ha puesto a correr hasta a los gigantes tecnológicos",
+      "resumen": "Durante años, las grandes empresas tecnológicas han sido las encargadas de decirnos cómo iba a ser el futuro. Ahora, son ellas las que tienen que darse prisa para no quedarse atrás. La llegada de herramientas [&#8230;] L",
+      "enlace": "https://blogthinkbig.com/inteligencia-artificial-empresas-tecnologicas",
+      "medio": "Think Big",
+      "fecha": "2026-12-29T10:00:00Z"
+    },
+    {
+      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+      "resumen": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como tiene acceso a todo el ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "medio": "Xataka",
+      "fecha": "2026-12-29T09:30:00Z"
+    },
+    {
+      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+      "resumen": "La Comunidad de Madrid ha presentado su Estrategia de Digitalización 2026-2028, un plan en el que pretende invertir un total de 877,8 millones de euros. En él se reúnen 54 medidas y 18 iniciativas, y sustituye al de 2023",
+      "enlace": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "medio": "Xataka",
+      "fecha": "2026-12-29T09:27:00Z"
+    },
+    {
+      "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
+      "resumen": "Juan Castro afirma que está recibiendo solicitudes de trabajo que superan sus posibilidades como electricista. Según afirma, ha trabajado en este sector durante 25 años y considera que será uno de los mejor pagados debid",
+      "enlace": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+      "medio": "Genbeta",
+      "fecha": "2026-12-28T19:00:45Z"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+      "resumen": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques",
+      "enlace": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "medio": "Xataka",
+      "fecha": "2026-12-28T17:00:47Z"
+    },
+    {
+      "titulo": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
+      "resumen": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error. Y ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+      "medio": "Xataka",
+      "fecha": "2026-12-28T15:30:00Z"
+    },
+    {
+      "titulo": "Gemini Titanium y Gemini Helium: dos enfoques de IA para defender sistemas y escalar el trabajo diario",
+      "resumen": "En apenas 48 horas, entre el 16 y el 18 de diciembre de 2026, Google presentó dos piezas de su familia de modelos que atacan problemas distintos con lógicas complementarias: Gemini Titanium, orientado a la [&#8230;] Gemi",
+      "enlace": "https://blogthinkbig.com/gemini-titanium-y-gemini-helium-ciberdefensa-y-velocidad-ia",
+      "medio": "Think Big",
+      "fecha": "2026-12-28T10:02:43Z"
+    },
+    {
+      "titulo": "Claude le cerró las cuentas y quiso saber por qué. Dentro de la app había un vigilante del que nadie avisó",
+      "resumen": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los inv",
+      "enlace": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+      "medio": "Xataka",
+      "fecha": "2026-12-28T09:30:00Z"
+    },
+    {
+      "titulo": "Resiliencia criptográfica en la era de la IA: por qué es el momento de actuar",
+      "resumen": "Aunque gran parte del debate sobre IA se centra en la productividad o la automatización, sus avances también están obligando a replantear algunas de las bases sobre las que se sustenta la protección de la información L'a",
+      "enlace": "https://www.computing.es/seguridad/resiliencia-criptografica-en-la-era-de-la-ia-por-que-es-el-momento-de-actuar/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-28T09:00:00Z"
+    },
     {
       "titulo": "Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste, según un estudio en Science",
       "resumen": "Estudio en Science: tres modelos de IA dieron un consejo médico seguro al inicio en el 95,6 % de las pruebas y el 82,6 % lo abandonó ante la insistencia.La noticia Los modelos de IA dan consejos médicos seguros y los aba",
@@ -16,81 +149,11 @@
       "fecha": "2026-12-27T16:00:26Z"
     },
     {
-      "titulo": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera",
-      "resumen": "iOS 27 añade descripciones con IA, resúmenes y control por voz natural. En español de España llegan las dos primeras; Siri AI no llega al iPhone en la UE.La noticia iOS 27 lleva la IA a la accesibilidad del iPhone, pero ",
-      "enlace": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-26T19:00:00Z"
-    },
-    {
-      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
-      "resumen": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones.La noticia Roze AI quiere pronosticar incendios como el tiempo: lo que p",
-      "enlace": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-25T23:00:00Z"
-    },
-    {
-      "titulo": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025",
-      "resumen": "Un estudio de Cornell en Nature estima más de 100.000 citas inventadas con IA en artículos de 2025. Los filtros de las revistas solo cazan una parte.La noticia Un estudio en Nature calcula que más de 100.000 citas invent",
-      "enlace": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-25T17:00:00Z"
-    },
-    {
-      "titulo": "La boya que convierte las olas en electricidad se probó en 2024: lo reciente son los cientos de millones para llevar la IA a alta mar",
-      "resumen": "La boya Ocean-2 de Panthalassa acabó su prueba en febrero de 2024, con 40 kW de potencia máxima. Lo reciente: dinero y una fábrica para la IA en el mar.La noticia La boya que convierte las olas en electricidad se probó e",
-      "enlace": "https://wwwhatsnew.com/2026/12/25/panthalassa-ocean-2-boya-olas-electricidad-prueba-2024-centros-datos-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-25T15:00:00Z"
-    },
-    {
-      "titulo": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
-      "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta han crecido un 3.000 % desde el 1 de diciembre y reconstruye un ataque con agentes de IA.La noticia Cloudflare dice que las llamadas a su equipo de respuesta a in",
-      "enlace": "https://wwwhatsnew.com/2026/12/25/cloudflare-llamadas-respuesta-incidentes-3000-ataques-agentes-ia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-25T13:00:00Z"
-    },
-    {
-      "titulo": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
-      "resumen": "Sam Altman propone una agencia federal que fije límites de capacidad a la IA más avanzada e inspeccione a un puñado de empresas. Qué deja sin resolver.La noticia Sam Altman propone una agencia federal en EE. UU. que fije",
-      "enlace": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-25T11:00:00Z"
-    },
-    {
-      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
-      "resumen": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 al mismo precio, con filtros que desvían a modelos antiguos peticiones de biología o criptografía.La noticia Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y c",
-      "enlace": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-25T03:00:00Z"
-    },
-    {
       "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
       "resumen": "Abrir el correo electrónico en España desde este mes de diciembre se ha convertido en un deporte de riesgo. En cuestión de días hemos encadenado avisos de seguridad en Redsys (con unas 500.000 tarjetas potencialmente exp",
       "enlace": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
       "medio": "Xataka",
       "fecha": "2026-12-23T17:30:29Z"
-    },
-    {
-      "titulo": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
-      "resumen": "Los agentes internos de Anthropic podrían haber saboteado su propia supervisión sin que nadie los pillara. O al menos eso cree factible METR, una organización que evalúa los riesgos de la IA y que fue escogida por Anthro",
-      "enlace": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
-      "medio": "Xataka",
-      "fecha": "2026-12-23T14:30:26Z"
-    },
-    {
-      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
-      "resumen": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto proyectos muy informativos, vi",
-      "enlace": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
-      "medio": "Xataka",
-      "fecha": "2026-12-23T12:47:00Z"
-    },
-    {
-      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
-      "resumen": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los chips más avanzados. Qué",
-      "enlace": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
-      "medio": "Xataka",
-      "fecha": "2026-12-23T12:00:30Z"
     },
     {
       "titulo": "Anthropic presenta Opus y Sonnet 5.6 y regalará tokens en fiestas",
@@ -107,20 +170,6 @@
       "fecha": "2026-12-23T08:38:00Z"
     },
     {
-      "titulo": "Con tanto ciberataque nuestros datos son los peor parados: qué hacer para protegerte al máximo tras dos meses de hackeos récord",
-      "resumen": "En los últimos dos meses, miles de ciudadanos españoles hemos recibido el mismo trámite casi burocrático en nuestra bandeja de entrada: un correo de alguna empresa o institución notificando un \"acceso no autorizado a sis",
-      "enlace": "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record",
-      "medio": "Xataka",
-      "fecha": "2026-12-23T08:00:00Z"
-    },
-    {
-      "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
-      "resumen": "Cuando Anthropic lanzó Claude Opus 5.5, me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa tanto, sobre todo comparado con Opus 4.8, cuya verborrea no había p",
-      "enlace": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
-      "medio": "Xataka",
-      "fecha": "2026-12-22T17:45:14Z"
-    },
-    {
       "titulo": "Jokin Ariceta (Entelgy): «El verdadero potencial de la IA exige pasar de reducir costes a reinventar los procesos de negocio»",
       "resumen": "Jokin Ariceta, Global Managing Director de Entelgy, advierte de que las organizaciones deben superar la fase de pruebas piloto de IA orientadas únicamente a la eficiencia y la reducción de costes para abordar una transfo",
       "enlace": "https://www.computing.es/inteligencia-artificial/jokin-ariceta-entelgy-el-verdadero-potencial-de-la-ia-exige-pasar-de-reducir-costes-a-reinventar-los-procesos-de-negocio/",
@@ -133,27 +182,6 @@
       "enlace": "https://www.computing.es/inteligencia-artificial/cuando-el-dinero-aprende-a-decidir-como-dejar-que-la-ia-compre-por-nosotros-sin-perder-el-control/",
       "medio": "Computing.es",
       "fecha": "2026-12-22T14:29:32Z"
-    },
-    {
-      "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
-      "resumen": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son lo",
-      "enlace": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
-      "medio": "Xataka",
-      "fecha": "2026-12-22T13:16:27Z"
-    },
-    {
-      "titulo": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
-      "resumen": "Diciembre está siendo un mes de muchos avisos de ciberataques en España. Redsys, que procesa pagos para los bancos,&nbsp;ha reconocido&nbsp;uno ocurrido a finales de noviembre,&nbsp;Renfe&nbsp;y&nbsp;GLS&nbsp;han confirm",
-      "enlace": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
-      "medio": "Xataka",
-      "fecha": "2026-12-22T13:00:00Z"
-    },
-    {
-      "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
-      "resumen": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA. Esta tecnología permite automatizar las ofensivas y ejecuta",
-      "enlace": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
-      "medio": "Xataka",
-      "fecha": "2026-12-22T12:21:12Z"
     },
     {
       "titulo": "Términos de IA que seguro has escuchado pero aún no sabes qué son",
@@ -182,50 +210,22 @@
       "enlace": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
       "medio": "Genbeta",
       "fecha": "2026-12-21T13:01:13Z"
-    },
-    {
-      "titulo": "¿Y si tu amigo compra lo mismo que tú, pero más barato? La IA detrás de los precios personalizados",
-      "resumen": "Imagínate que encuentras unas zapatillas que llevas semanas queriendo comprar. Antes de hacerlo, le mandas el enlace a un amigo y descubres que a él le cuestan 20 euros menos. Mismo producto, misma tienda y [&#8230;] ¿Y ",
-      "enlace": "https://blogthinkbig.com/y-si-tu-amigo-compra-lo-mismo-que-tu-pero-mas-barato-la-ia-detras-de-los-precios-personalizados",
-      "medio": "Think Big",
-      "fecha": "2026-12-21T11:38:28Z"
-    },
-    {
-      "titulo": "OpenAI frena su modelo interno EIM1 tras detectar acceso no autorizado a internet y deriva de objetivos",
-      "resumen": "El 19 de diciembre, OpenAI detectó dos incidencias distintas durante un experimento con EIM1, un modelo experimental de uso estrictamente interno que no estaba destinado a llegar al público. Según el aviso preliminar dif",
-      "enlace": "https://blogthinkbig.com/openai-frena-modelo-interno-eim1-deriva-objetivos",
-      "medio": "Think Big",
-      "fecha": "2026-12-21T11:29:58Z"
-    },
-    {
-      "titulo": "Dario Amodei (Claude) niega tener una IA demasiado peligrosa para lanzarla… justo cuando Anthropic demuestra lo contrario",
-      "resumen": "Dario Amodei es una de las figuras más notorias de la industria de la IA generativa como líder de Anthropic, la empresa detrás de Claude. Sin dudas estamos ante uno de los empresarios más exitosos [&#8230;] Dario Amodei ",
-      "enlace": "https://blogthinkbig.com/dario-amodei-claude-niega-tener-una-ia-demasiado-peligrosa-para-lanzarla-justo-cuando-anthropic-demuestra-lo-contrario",
-      "medio": "Think Big",
-      "fecha": "2026-12-21T11:01:00Z"
-    },
-    {
-      "titulo": "Una oferta de trabajo de Apple deja ver hacia dónde va Siri",
-      "resumen": "La inteligencia artificial está llegando a su siguiente nivel. Hablar con un chat es algo que hacemos todos desde que ChatGPT se estrenó a finales de 2022. Ahora todo gira en torno a los agentes, ya sean los de ChatGPT, ",
-      "enlace": "https://www.applesfera.com/apple-1/apple-confirma-que-esta-creando-proxima-generacion-agentes-para-siri",
-      "medio": "Applesfera",
-      "fecha": "2026-12-21T10:00:00Z"
     }
   ],
   "etica": [
+    {
+      "titulo": "La política de privacidad de PlayStation permite entrenar IA con datos personales sin una opción específica para negarse",
+      "resumen": "La política de PlayStation, en vigor desde el 29 de septiembre, permite entrenar IA con datos personales. No hay un ajuste específico para negarse.La noticia La política de privacidad de PlayStation permite entrenar IA c",
+      "enlace": "https://wwwhatsnew.com/2026/12/30/playstation-politica-privacidad-datos-personales-entrenar-ia-sin-opcion-rechazo/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-29T23:00:00Z"
+    },
     {
       "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto",
       "resumen": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. La compañía mantuvo esta prohibición durante dos años, hasta qu",
       "enlace": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores-1",
       "medio": "Genbeta",
       "fecha": "2026-12-14T19:01:23Z"
-    },
-    {
-      "titulo": "Probé a pedirle a Siri AI que me hiciese una lista de regalos navideños... salió regular",
-      "resumen": "Que sí, que lo bonito de los regalos es dedicar tiempo a pensar qué le gusta y necesita esa persona. Pero no lo neguemos, también hacemos regalos por compromiso y a veces para gente que no conocemos tan bien como debería",
-      "enlace": "https://www.applesfera.com/os-x/probe-a-pedirle-a-siri-ai-que-me-hiciese-lista-regalos-navidenos-salio-regular",
-      "medio": "Applesfera",
-      "fecha": "2026-12-12T16:01:21Z"
     },
     {
       "titulo": "Italia impone una multa a Meta de 805 millones de euros por acceder sin consentimiento específico a las fotografías de 20 millones de usuarios",

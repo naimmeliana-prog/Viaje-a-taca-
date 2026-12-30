@@ -5393,7 +5393,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Acceso limitado a herramientas de análisis avanzado.",
-    "intentos_web": 2
+    "intentos_web": 1
   },
   {
     "nombre": "N71",
@@ -10864,7 +10864,7 @@
       "Alertas personalizables."
     ],
     "etica": "La herramienta procesa datos de anuncios, por lo que es crucial garantizar el cumplimiento del RGPD y el consentimiento del usuario. El modelo de optimización puede favorecer campañas con mayor presupuesto, lo que podría sesgar los resultados hacia anunciantes con más recursos.",
-    "web": "https://www.airtop.ai/google-ads",
+    "web": "",
     "tipo": "Productividad",
     "compania": "Airtop",
     "id": "airtop-for-google-ads-automation-f21a36",
@@ -10874,7 +10874,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "El plan gratuito permite hasta 3 campañas activas y acceso limitado a informes básicos.",
-    "intentos_web": 2
+    "intentos_web": 1
   },
   {
     "nombre": "Qwen3.8-Max",
@@ -12464,7 +12464,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "La versión gratuita permite hasta 5 tareas diarias y sincroniza un calendario.",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Attyn",
@@ -13022,7 +13022,7 @@
     ],
     "etica": "Debe asegurar que los agentes cumplan con normas de uso responsable y evite la venta de modelos sesgados.",
     "limite_gratis": "El plan gratuito permite listar hasta 5 agentes y realizar transacciones de bajo valor; el plan pago elimina estas restricciones.",
-    "web": "https://www.omnivibe.me/",
+    "web": "",
     "id": "omnivibe-2ea2b4",
     "gratis": true,
     "pago": true,
@@ -14995,7 +14995,7 @@
     "tipo": "Plataforma de construcción de agentes IA",
     "precio": "Freemium",
     "descripcion": "Plataforma para construir agentes de IA capaces de autocurarse y repararse automáticamente durante su ejecución.",
-    "web": "",
+    "web": "https://www.airtop.ai/agent-builder",
     "funciones": [
       "Constructor visual de agentes sin código",
       "Mecanismos de autocuración en tiempo real",
@@ -15016,7 +15016,7 @@
     "fecha_agregado": "2026-09-04",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "OneRail",
@@ -20049,14 +20049,14 @@
     ],
     "etica": "Promueve el uso abierto de protocolos y garantiza la seguridad en el desarrollo de servidores MCP.",
     "limite_gratis": "El plan gratuito permite crear hasta 3 servidores MCP y 10 pruebas mensuales.",
-    "web": "https://nitrostack.ai/",
+    "web": "",
     "id": "nitrostack-633665",
     "gratis": true,
     "pago": true,
     "fecha_agregado": "2026-10-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 1
   },
   {
     "nombre": "Train with Pasta",
@@ -28456,7 +28456,7 @@
     "tipo": "Asistente de programación",
     "precio": "Pago",
     "descripcion": "Asigna automáticamente tareas de desarrollo como un compañero y genera pull requests listos para revisión.",
-    "web": "",
+    "web": "https://fixa.dev/",
     "funciones": [
       "Asignar tareas a desarrolladores mediante IA.",
       "Generar código y crear pull requests en GitHub/GitLab.",
@@ -28479,7 +28479,7 @@
     "fecha_agregado": "2026-12-26",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito permite 3 asignaciones de tareas y 1 pull request al mes, con funcionalidades limitadas y sin soporte prioritario."
   },
   {
@@ -28511,7 +28511,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito permite un número limitado de evaluaciones de trayectorias al mes, con acceso básico a rastreo y reportes.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Pushary for Partners",
@@ -28532,7 +28532,7 @@
       "Personalización de mensajes de consentimiento"
     ],
     "etica": "Facilita la obtención transparente de consentimiento del usuario en interacciones con IA, respetando la privacidad y cumpliendo con regulaciones de protección de datos.",
-    "web": "https://www.producthunt.com/products/pushary",
+    "web": "https://pushary.com/",
     "tipo": "Chatbot / Asistente",
     "compania": "Pushary",
     "id": "pushary-for-partners-025fba",
@@ -28542,7 +28542,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito incluye un número limitado de solicitudes de aprobación por mes, con acceso a funciones básicas de notificación y registro.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Vercel Drives",
@@ -28563,7 +28563,7 @@
       "Historial de cambios y accesos"
     ],
     "etica": "Garantiza la seguridad y privacidad de los datos almacenados por agentes de IA, con transparencia sobre la ubicación y acceso a los archivos, cumpliendo con normativas de protección de datos.",
-    "web": "https://www.producthunt.com/products/vercel",
+    "web": "https://vercel.com/ai-sdk",
     "tipo": "Agentes IA",
     "compania": "Vercel Inc.",
     "id": "vercel-drives-6cbe48",
@@ -28573,7 +28573,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito ofrece almacenamiento básico con límites de capacidad y número de agentes, con opciones de upgrade para planes mayores.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Apps in ElevenCreative",
@@ -28604,7 +28604,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito permite crear un número limitado de herramientas un solo clic, con acceso a plantillas básicas y exportaciones limitadas.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Reverse API Engineer",
@@ -28696,7 +28696,7 @@
     "fecha_agregado": "2026-12-28",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "La versión gratuita ofrece escucha ilimitada con voces básicas; funciones avanzadas como filtros y descargas están reservadas para suscriptores premium."
   },
   {
@@ -28727,7 +28727,7 @@
     "fecha_agregado": "2026-12-28",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1,
+    "intentos_web": 2,
     "limite_gratis": "El plan gratuito brinda acceso a los adaptadores básicos con límite de tokens y sin soporte técnico premium."
   },
   {
@@ -28759,7 +28759,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito con funciones básicas y límites de exportación",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "KineForge Walker",
@@ -28790,7 +28790,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Acceso gratuito en el navegador sin necesidad de registro",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Canva Dream Lab",
@@ -28821,7 +28821,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito con funciones básicas y créditos limitados",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "Second Brain for AI 4.2",
@@ -28853,5 +28853,133 @@
     "pendiente_revision": false,
     "limite_gratis": "Acceso completo sin costo, con dependencia de la instalación local",
     "intentos_web": 1
+  },
+  {
+    "nombre": "Nuko",
+    "descripcion": "Herramienta de diseño de movimiento basada en el navegador que utiliza IA para crear animaciones y gráficos en movimiento sin necesidad de instalar software.",
+    "precio": "Freemium",
+    "funciones": [
+      "Creación de animaciones con IA",
+      "Edición de gráficos en movimiento",
+      "Exportación de vídeo y GIF",
+      "Colaboración en tiempo real",
+      "Plantillas personalizables"
+    ],
+    "caracteristicas": [
+      "Interfaz basada en navegador",
+      "Asistencia de IA para keyframes",
+      "Soporte para capas y efectos",
+      "Vista previa instantánea",
+      "Integración con activos multimedia"
+    ],
+    "etica": "Los datos de los proyectos se procesan en la nube, por lo que se recomienda revisar la política de privacidad antes de subir contenido sensible. La IA puede reproducir estilos predominantes en sus datos de entrenamiento.",
+    "web": "https://nuko.design/",
+    "tipo": "Generación de vídeo",
+    "compania": "Nuko Labs",
+    "id": "nuko-9b3df3",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-30",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite crear proyectos con resolución limitada y exportaciones con marca de agua."
+  },
+  {
+    "nombre": "Roque",
+    "descripcion": "Espacio de trabajo unificado que brinda memoria compartida a todos los agentes de IA de un equipo, facilitando la coordinación y el intercambio de contexto.",
+    "precio": "Freemium",
+    "funciones": [
+      "Memoria compartida entre agentes",
+      "Gestión de flujos de trabajo multiagente",
+      "Colaboración en equipo",
+      "Integración con modelos de IA externos",
+      "Historial de conversaciones y tareas"
+    ],
+    "caracteristicas": [
+      "Workspace centralizado",
+      "Memoria persistente y contextual",
+      "Control de accesos por roles",
+      "API para conectar agentes personalizados",
+      "Interfaz de chat unificada"
+    ],
+    "etica": "La memoria compartida puede contener información sensible de la empresa, por lo que el cifrado y los permisos de acceso son críticos. Los agentes pueden heredar sesgos de los modelos subyacentes.",
+    "web": "https://roque.ai/",
+    "tipo": "Agentes IA",
+    "compania": "Roque AI",
+    "id": "roque-1be790",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-30",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito incluye un número limitado de agentes y capacidad de memoria reducida para equipos pequeños."
+  },
+  {
+    "nombre": "Neuralis",
+    "descripcion": "Sistema operativo de IA autoalojado diseñado para equipos y agentes, que permite ejecutar flujos de trabajo autónomos sobre infraestructura propia.",
+    "precio": "Freemium",
+    "funciones": [
+      "Autoalojamiento de modelos de IA",
+      "Orquestación de agentes autónomos",
+      "Gestión de equipos y permisos",
+      "Ejecución de flujos de trabajo personalizados",
+      "Interfaz de administración centralizada"
+    ],
+    "caracteristicas": [
+      "Despliegue en servidores propios",
+      "Soberanía de datos",
+      "Escalabilidad horizontal",
+      "Compatibilidad con modelos de código abierto",
+      "Panel de monitoreo de agentes"
+    ],
+    "etica": "Al ser autoalojado, el control de los datos recae totalmente en el usuario, reduciendo riesgos de terceros. La configuración inadecuada puede exponer vulnerabilidades de seguridad.",
+    "web": "https://www.neuralisai.com/",
+    "tipo": "Agentes IA",
+    "compania": "Neuralis Systems",
+    "id": "neuralis-0beb64",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-30",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1,
+    "limite_gratis": "La versión comunitaria gratuita ofrece funcionalidades básicas con límite de usuarios y sin soporte prioritario."
+  },
+  {
+    "nombre": "ClipStyles",
+    "descripcion": "Editor de vídeo integrado con Claude que automatiza la creación de reels terminados listos para publicar en redes sociales.",
+    "precio": "Freemium",
+    "funciones": [
+      "Edición automática de reels con IA",
+      "Integración con Claude para guiones y subtítulos",
+      "Plantillas de formato vertical",
+      "Exportación optimizada para redes sociales",
+      "Ajuste de música y transiciones"
+    ],
+    "caracteristicas": [
+      "Asistente de IA conversacional",
+      "Enfoque en contenido corto (reels)",
+      "Interfaz simplificada para no editores",
+      "Renderizado en la nube",
+      "Vista previa en tiempo real"
+    ],
+    "etica": "El uso de IA para editar vídeo puede generar dudas sobre la autoría y los derechos de autor del contenido resultante. Las sugerencias de Claude pueden reflejar sesgos culturales.",
+    "web": "https://www.producthunt.com/products/clipstyles",
+    "tipo": "Generación de vídeo",
+    "compania": "ClipStyles AI",
+    "id": "clipstyles-4ee287",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2026-12-30",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "intentos_auto": 1,
+    "intentos_web": 1,
+    "limite_gratis": "El plan gratuito permite editar un número limitado de reels al mes con exportación en resolución estándar y marca de agua."
   }
 ]
