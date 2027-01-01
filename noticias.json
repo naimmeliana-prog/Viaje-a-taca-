@@ -1,6 +1,97 @@
 {
-  "actualizado": "2026-12-30T03:16:03Z",
+  "actualizado": "2027-01-01T03:28:30Z",
   "novedades": [
+    {
+      "titulo": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
+      "resumen": "Un banquero norteamericano y apasionado por las matemáticas lleva desde hace más de tres décadas esperando que alguien logre demostrar el denominado problema de Beal. Y quien pueda conseguirlo puede ganarse un premio de ",
+      "enlace": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+      "medio": "Genbeta",
+      "fecha": "2026-12-31T16:00:49Z"
+    },
+    {
+      "titulo": "La RAM seguirá disparada en 2027. Mala señal para el próximo iPhone",
+      "resumen": "Comprar un iPhone, un iPad o un Mac es más caro que hace un año y buena parte de la culpa la tiene la memoria RAM. Los fabricantes dedican cada vez más producción a los servidores de inteligencia artificial. Así que la d",
+      "enlace": "https://www.applesfera.com/apple-1/ram-seguira-disparada-2027-mala-senal-para-proximo-iphone",
+      "medio": "Applesfera",
+      "fecha": "2026-12-31T15:00:48Z"
+    },
+    {
+      "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+      "resumen": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus predicciones sobre la",
+      "enlace": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+      "medio": "Xataka",
+      "fecha": "2026-12-31T13:30:49Z"
+    },
+    {
+      "titulo": "España presenta su candidatura a una gigafactoría europea de IA con Móra la Nova como sede y Madrid pendiente de los socios",
+      "resumen": "España registra su oferta para una gigafactoría europea de IA: Móra la Nova es la sede propuesta y Madrid queda supeditada a los socios.La noticia España presenta su candidatura a una gigafactoría europea de IA con Móra ",
+      "enlace": "https://wwwhatsnew.com/2026/12/31/espana-candidatura-gigafactoria-ia-mora-la-nova-eurohpc-lote-2/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-31T11:00:00Z"
+    },
+    {
+      "titulo": "The New York Times: ingenieros de SpaceX usaron Claude más de un año para mejorar Grok, y Musk le resta importancia",
+      "resumen": "The New York Times afirma que SpaceX usó Claude más de un año para mejorar Grok. Musk dice que la disputa con Anthropic se resolvió rápido.La noticia The New York Times: ingenieros de SpaceX usaron Claude más de un año p",
+      "enlace": "https://wwwhatsnew.com/2026/12/31/spacex-claude-entrenar-grok-destilacion-new-york-times-musk/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-31T09:00:00Z"
+    },
+    {
+      "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+      "resumen": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times. Esta práctica de usar a Claude como profesor se prolongó durante más de un año y en ese periodo ",
+      "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+      "medio": "Xataka",
+      "fecha": "2026-12-31T08:29:00Z"
+    },
+    {
+      "titulo": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
+      "resumen": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST",
+      "enlace": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+      "medio": "Xataka",
+      "fecha": "2026-12-31T06:49:00Z"
+    },
+    {
+      "titulo": "Un modelo de IA detectó en muestras de heces el 90 % de los cánceres colorrectales en un estudio de 2025",
+      "resumen": "Un modelo de la Universidad de Ginebra detectó con IA el 90 % de los cánceres colorrectales en heces. Es un estudio de 2025 y no jubila la colonoscopia.La noticia Un modelo de IA detectó en muestras de heces el 90 % de l",
+      "enlace": "https://wwwhatsnew.com/2026/12/31/modelo-ia-heces-cancer-colorrectal-estudio-2025-universidad-ginebra/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-30T23:00:00Z"
+    },
+    {
+      "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+      "resumen": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día",
+      "enlace": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "medio": "Xataka",
+      "fecha": "2026-12-30T15:13:48Z"
+    },
+    {
+      "titulo": "Google sufre un ciberataque en Navidad: los hackers van a por su inteligencia artificial",
+      "resumen": "Mientras muchos estábamos celebrando la Navidad, alguien tenía otros planes: entrar en un entorno de pruebas de Google y hacerse con parte del código de su inteligencia artificial. La compañía ha confirmado que sufrió un",
+      "enlace": "https://blogthinkbig.com/ciberataque-gemini-google",
+      "medio": "Think Big",
+      "fecha": "2026-12-30T11:30:00Z"
+    },
+    {
+      "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
+      "resumen": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Som",
+      "enlace": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+      "medio": "Xataka",
+      "fecha": "2026-12-30T11:07:25Z"
+    },
+    {
+      "titulo": "El Congreso de EE. UU. cita a Altman, Amodei, Musk, Pichai y Zuckerberg el 9 de febrero para hablar de IA",
+      "resumen": "Los consejeros delegados de Anthropic, Google, Meta, OpenAI y SpaceX están citados el 9 de febrero ante un comité de la Cámara de Representantes.La noticia El Congreso de EE. UU. cita a Altman, Amodei, Musk, Pichai y Zuc",
+      "enlace": "https://wwwhatsnew.com/2026/12/30/audiencia-ia-congreso-eeuu-9-febrero-altman-amodei-musk-pichai-zuckerberg/",
+      "medio": "WWWhat's new",
+      "fecha": "2026-12-30T11:00:00Z"
+    },
+    {
+      "titulo": "Alguien entró sin permiso en la DGT y hubo coches que se quedaron salir del concesionario. El rastro ha llevado hasta Barcelona",
+      "resumen": "Matricular un coche nuevo está siendo una pesadilla en España: tras el ciberataque sufrido por la DGT, las matriculaciones han estado paralizadas. Por lo tanto, los coches que se vendían no podían circular porque el trám",
+      "enlace": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
+      "medio": "Xataka",
+      "fecha": "2026-12-30T09:00:00Z"
+    },
     {
       "titulo": "Google confirma que un atacante copió código de dos modelos de Gemini 4 en un entorno de pruebas",
       "resumen": "Google admite que un intruso copió código de Gemini 4 Hydrogen y Carbon el 24 y 25 de diciembre. No dice cuánto ni si incluye los pesos de los modelos.La noticia Google confirma que un atacante copió código de dos modelo",
@@ -51,11 +142,11 @@
       "fecha": "2026-12-29T15:00:00Z"
     },
     {
-      "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+      "titulo": "Facebook me devolvió a mis amigos del instituto y acabé intentando usarla lo menos posible. Con Claude me está pasando lo mismo",
       "resumen": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuari",
       "enlace": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
       "medio": "Xataka",
-      "fecha": "2026-12-29T14:30:47Z"
+      "fecha": "2026-12-29T14:30:00Z"
     },
     {
       "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
@@ -65,13 +156,6 @@
       "fecha": "2026-12-29T12:46:56Z"
     },
     {
-      "titulo": "Anthropic retira de Claude Desktop una comprobación oculta que podía examinar a fondo el ordenador del usuario",
-      "resumen": "Un módulo cifrado de Claude Desktop podía leer 136 datos del ordenador. Un empleado de Anthropic dice que era una prueba antifraude; ya se ha retirado.La noticia Anthropic retira de Claude Desktop una comprobación oculta",
-      "enlace": "https://wwwhatsnew.com/2026/12/29/anthropic-retira-umber-finch-claude-desktop-comprobacion-oculta-ordenador/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-29T11:00:00Z"
-    },
-    {
       "titulo": "La inteligencia artificial ha puesto a correr hasta a los gigantes tecnológicos",
       "resumen": "Durante años, las grandes empresas tecnológicas han sido las encargadas de decirnos cómo iba a ser el futuro. Ahora, son ellas las que tienen que darse prisa para no quedarse atrás. La llegada de herramientas [&#8230;] L",
       "enlace": "https://blogthinkbig.com/inteligencia-artificial-empresas-tecnologicas",
@@ -79,18 +163,11 @@
       "fecha": "2026-12-29T10:00:00Z"
     },
     {
-      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+      "titulo": "Mientras miles de personas le hacían preguntas a Claude, Claude se las hacía a sus ordenadores. Ya sabemos para qué",
       "resumen": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como tiene acceso a todo el ",
       "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
       "medio": "Xataka",
       "fecha": "2026-12-29T09:30:00Z"
-    },
-    {
-      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
-      "resumen": "La Comunidad de Madrid ha presentado su Estrategia de Digitalización 2026-2028, un plan en el que pretende invertir un total de 877,8 millones de euros. En él se reúnen 54 medidas y 18 iniciativas, y sustituye al de 2023",
-      "enlace": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
-      "medio": "Xataka",
-      "fecha": "2026-12-29T09:27:00Z"
     },
     {
       "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
@@ -100,32 +177,11 @@
       "fecha": "2026-12-28T19:00:45Z"
     },
     {
-      "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-      "resumen": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques",
-      "enlace": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "medio": "Xataka",
-      "fecha": "2026-12-28T17:00:47Z"
-    },
-    {
-      "titulo": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
-      "resumen": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error. Y ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
-      "medio": "Xataka",
-      "fecha": "2026-12-28T15:30:00Z"
-    },
-    {
       "titulo": "Gemini Titanium y Gemini Helium: dos enfoques de IA para defender sistemas y escalar el trabajo diario",
       "resumen": "En apenas 48 horas, entre el 16 y el 18 de diciembre de 2026, Google presentó dos piezas de su familia de modelos que atacan problemas distintos con lógicas complementarias: Gemini Titanium, orientado a la [&#8230;] Gemi",
       "enlace": "https://blogthinkbig.com/gemini-titanium-y-gemini-helium-ciberdefensa-y-velocidad-ia",
       "medio": "Think Big",
       "fecha": "2026-12-28T10:02:43Z"
-    },
-    {
-      "titulo": "Claude le cerró las cuentas y quiso saber por qué. Dentro de la app había un vigilante del que nadie avisó",
-      "resumen": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los inv",
-      "enlace": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
-      "medio": "Xataka",
-      "fecha": "2026-12-28T09:30:00Z"
     },
     {
       "titulo": "Resiliencia criptográfica en la era de la IA: por qué es el momento de actuar",
@@ -135,25 +191,11 @@
       "fecha": "2026-12-28T09:00:00Z"
     },
     {
-      "titulo": "Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste, según un estudio en Science",
-      "resumen": "Estudio en Science: tres modelos de IA dieron un consejo médico seguro al inicio en el 95,6 % de las pruebas y el 82,6 % lo abandonó ante la insistencia.La noticia Los modelos de IA dan consejos médicos seguros y los aba",
-      "enlace": "https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-27T17:00:00Z"
-    },
-    {
       "titulo": "Seis situaciones en las que puedes aprovechar la función Visual Intelligence en tu iPhone",
       "resumen": "Sí, los iPhone tienen IA más allá de Siri AI, que sigue limitada fuera de la Unión Europea (salvo en los Mac). Y Visual Intelligence (o Inteligencia Visual) es probablemente la mejor de todas, ya que te permite usar func",
       "enlace": "https://www.applesfera.com/trucos/seis-situaciones-que-puedes-aprovechar-funcion-visual-intelligence-tu-iphone",
       "medio": "Applesfera",
       "fecha": "2026-12-27T16:00:26Z"
-    },
-    {
-      "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
-      "resumen": "Abrir el correo electrónico en España desde este mes de diciembre se ha convertido en un deporte de riesgo. En cuestión de días hemos encadenado avisos de seguridad en Redsys (con unas 500.000 tarjetas potencialmente exp",
-      "enlace": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
-      "medio": "Xataka",
-      "fecha": "2026-12-23T17:30:29Z"
     },
     {
       "titulo": "Anthropic presenta Opus y Sonnet 5.6 y regalará tokens en fiestas",
@@ -168,48 +210,6 @@
       "enlace": "https://www.computing.es/erp/julian-soler-aplica-inteligencia-artificial-para-optimizar-sus-formulaciones-y-mejorar-la-eficiencia-de-la-produccion/",
       "medio": "Computing.es",
       "fecha": "2026-12-23T08:38:00Z"
-    },
-    {
-      "titulo": "Jokin Ariceta (Entelgy): «El verdadero potencial de la IA exige pasar de reducir costes a reinventar los procesos de negocio»",
-      "resumen": "Jokin Ariceta, Global Managing Director de Entelgy, advierte de que las organizaciones deben superar la fase de pruebas piloto de IA orientadas únicamente a la eficiencia y la reducción de costes para abordar una transfo",
-      "enlace": "https://www.computing.es/inteligencia-artificial/jokin-ariceta-entelgy-el-verdadero-potencial-de-la-ia-exige-pasar-de-reducir-costes-a-reinventar-los-procesos-de-negocio/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-22T15:49:44Z"
-    },
-    {
-      "titulo": "Cuando el dinero aprende a decidir: cómo dejar que la IA compre por nosotros sin perder el control",
-      "resumen": "Del recibo de la luz al asistente que compra a las tres de la madrugada L'articolo Cuando el dinero aprende a decidir: cómo dejar que la IA compre por nosotros sin perder el control proviene da Computing.",
-      "enlace": "https://www.computing.es/inteligencia-artificial/cuando-el-dinero-aprende-a-decidir-como-dejar-que-la-ia-compre-por-nosotros-sin-perder-el-control/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-22T14:29:32Z"
-    },
-    {
-      "titulo": "Términos de IA que seguro has escuchado pero aún no sabes qué son",
-      "resumen": "La inteligencia artificial ha pasado de los laboratorios a cualquier sobremesa, pero su vocabulario sigue sonando a jerga reservada para ingenieros. Entre titulares de lanzamientos, debates sobre consumo eléctrico y conv",
-      "enlace": "https://blogthinkbig.com/terminos-de-ia-que-significan",
-      "medio": "Think Big",
-      "fecha": "2026-12-22T11:53:21Z"
-    },
-    {
-      "titulo": "Estar bien informado en la era de los algoritmos: la lección de Blas Moreno",
-      "resumen": "Nunca habíamos tenido tanta información a un clic y, sin embargo, cada vez cuesta más saber qué es cierto. El nuevo protagonista de Mejor Conectados Blas Moreno, codirector y editor jefe de El Orden Mundial, [&#8230;] Es",
-      "enlace": "https://blogthinkbig.com/estar-bien-informado-en-la-era-de-los-algoritmos-la-leccion-de-blas-moreno",
-      "medio": "Think Big",
-      "fecha": "2026-12-22T11:00:00Z"
-    },
-    {
-      "titulo": "El tráfico de IA crece 6,5 veces más rápido que el humano y descontrola los presupuestos en el 93% de las empresas",
-      "resumen": "Un nuevo marco de análisis sobre la gestión de la inteligencia artificial revela que el tráfico generado por sistemas automatizados y modelos de lenguaje ya representa casi la mitad de todas las peticiones en internet y ",
-      "enlace": "https://www.computing.es/inteligencia-artificial/el-trafico-de-ia-crece-65-veces-mas-rapido-que-el-humano-y-descontrola-los-presupuestos-en-el-93-de-las-empresas/",
-      "medio": "Computing.es",
-      "fecha": "2026-12-22T09:30:00Z"
-    },
-    {
-      "titulo": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
-      "resumen": "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale. El p",
-      "enlace": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
-      "medio": "Genbeta",
-      "fecha": "2026-12-21T13:01:13Z"
     }
   ],
   "etica": [
