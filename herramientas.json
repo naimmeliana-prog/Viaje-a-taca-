@@ -5393,7 +5393,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Acceso limitado a herramientas de análisis avanzado.",
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "N71",
@@ -10874,7 +10874,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "El plan gratuito permite hasta 3 campañas activas y acceso limitado a informes básicos.",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Qwen3.8-Max",
@@ -12464,7 +12464,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "La versión gratuita permite hasta 5 tareas diarias y sincroniza un calendario.",
-    "intentos_web": 3
+    "intentos_web": 4
   },
   {
     "nombre": "Attyn",
@@ -13029,7 +13029,7 @@
     "fecha_agregado": "2026-08-19",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Sider 6.0",
@@ -15016,7 +15016,7 @@
     "fecha_agregado": "2026-09-04",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "OneRail",
@@ -20056,7 +20056,7 @@
     "fecha_agregado": "2026-10-18",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Train with Pasta",
@@ -28511,7 +28511,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito permite un número limitado de evaluaciones de trayectorias al mes, con acceso básico a rastreo y reportes.",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Pushary for Partners",
@@ -28604,7 +28604,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito permite crear un número limitado de herramientas un solo clic, con acceso a plantillas básicas y exportaciones limitadas.",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Reverse API Engineer",
@@ -28696,7 +28696,7 @@
     "fecha_agregado": "2026-12-28",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "La versión gratuita ofrece escucha ilimitada con voces básicas; funciones avanzadas como filtros y descargas están reservadas para suscriptores premium."
   },
   {
@@ -28727,7 +28727,7 @@
     "fecha_agregado": "2026-12-28",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "El plan gratuito brinda acceso a los adaptadores básicos con límite de tokens y sin soporte técnico premium."
   },
   {
@@ -28759,7 +28759,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito con funciones básicas y límites de exportación",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "KineForge Walker",
@@ -28790,7 +28790,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Acceso gratuito en el navegador sin necesidad de registro",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Canva Dream Lab",
@@ -28821,7 +28821,7 @@
     "auto_detectado": true,
     "pendiente_revision": false,
     "limite_gratis": "Plan gratuito con funciones básicas y créditos limitados",
-    "intentos_web": 2
+    "intentos_web": 3
   },
   {
     "nombre": "Second Brain for AI 4.2",
@@ -28975,7 +28975,7 @@
     "fecha_agregado": "2026-12-30",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 2,
+    "intentos_web": 3,
     "limite_gratis": "El plan gratuito permite editar un número limitado de reels al mes con resolución estándar y marca de agua de ClipStyles."
   },
   {
@@ -29007,7 +29007,7 @@
     "fecha_agregado": "2027-01-01",
     "auto_detectado": true,
     "pendiente_revision": false,
-    "intentos_web": 1
+    "intentos_web": 2
   },
   {
     "nombre": "0security",
@@ -29036,6 +29036,346 @@
     "gratis": true,
     "pago": false,
     "fecha_agregado": "2027-01-01",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "intentos_web": 2
+  },
+  {
+    "nombre": "Skope",
+    "compania": "Skope",
+    "tipo": "Herramienta de diseño para agentes de IA",
+    "precio": "Freemium",
+    "descripcion": "Plataforma que permite a los agentes de IA crear y personalizar estilos de diseño visual mediante sugerencias automáticas.",
+    "web": "https://skope.ai",
+    "funciones": [
+      "Generación de paletas de colores",
+      "Sugerencias de tipografía",
+      "Creación de mockups",
+      "Integración con APIs de IA",
+      "Exportación a formatos design",
+      "Colaboración en tiempo real"
+    ],
+    "caracteristicas": [
+      "Interfaz basada en IA",
+      "Soporte multi‑modal",
+      "Actualizaciones automáticas",
+      "Compatibilidad con Figma, Sketch, Adobe XD",
+      "Dashboard de métricas de diseño",
+      "Control de versiones de estilos"
+    ],
+    "etica": "Protege la privacidad de los datos de diseño y evita sesgos en la generación de estilos.",
+    "id": "skope-27270d",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Nimbus-1",
+    "compania": "Sabi",
+    "tipo": "Chip de EEG no contactivo",
+    "precio": "Pago",
+    "descripcion": "Chip que captura señales cerebrales a través del cabello sin gel, alimentado por IA para procesamiento en tiempo real.",
+    "web": "https://sabi.ai/nimbus1",
+    "funciones": [
+      "Lectura sin contacto de ondas cerebrales",
+      "Procesamiento de señal con IA",
+      "Detección de estados cognitivos",
+      "Integración con aplicaciones de salud",
+      "Transmisión inalámbrica de datos",
+      "Bajo consumo energético"
+    ],
+    "caracteristicas": [
+      "Capacidad de entrada 0.5 pF",
+      "Diseño 40× más eficiente que referencias",
+      "Compacto y portátil",
+      "Compatibilidad con dispositivos móviles",
+      "Certificación médica",
+      "Soporte para análisis en la nube"
+    ],
+    "etica": "Garantiza la privacidad de los datos cerebrales y regula el uso ético de la información neurocognitiva.",
+    "id": "nimbus-1-dda379",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Banyan",
+    "compania": "Banyan Technologies",
+    "tipo": "Plataforma de descubrimiento de recursos para agentes de IA",
+    "precio": "Freemium",
+    "descripcion": "Sistema que conecta agentes de IA con datos abiertos del mundo para enriquecer sus tareas.",
+    "web": "https://banyan.ai",
+    "funciones": [
+      "Acceso a bases de datos públicas",
+      "Indexación semántica",
+      "API de consulta",
+      "Integración con LLMs",
+      "Actualizaciones automáticas de recursos",
+      "Gestión de permisos"
+    ],
+    "caracteristicas": [
+      "Enfoque en datos abiertos",
+      "Soporte multi‑agente",
+      "Escalabilidad cloud",
+      "Interfaz de configuración sencilla",
+      "Documentación extensa",
+      "Comunidad activa"
+    ],
+    "etica": "Promueve el uso responsable de datos abiertos y protege la privacidad de los usuarios finales.",
+    "id": "banyan-3f7da0",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Xiaomi-Robotics-2",
+    "compania": "Xiaomi",
+    "tipo": "Modelo de IA para robótica (un modelo para 200+ tareas)",
+    "precio": "Pago",
+    "descripcion": "Modelo unificado que permite a robots realizar más de 200 tareas diferentes en el mundo real.",
+    "web": "https://xiaomi.com/robotics2",
+    "funciones": [
+      "Manipulación de objetos",
+      "Navegación autónoma",
+      "Reconocimiento visual",
+      "Diagnóstico de fallas",
+      "Aprendizaje por imitación",
+      "Integración con sensores Xiaomi"
+    ],
+    "caracteristicas": [
+      "200+ tareas soportadas",
+      "Arquitectura modular",
+      "Entrenamiento continuo",
+      "Compatibilidad con hardware Xiaomi",
+      "Detección de fallos en tiempo real",
+      "Bajo costo de despliegue"
+    ],
+    "etica": "Garantiza la seguridad de los datos de los usuarios y minimiza sesgos en la toma de decisiones robótica.",
+    "id": "xiaomi-robotics-2-4c9e7d",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "River-1",
+    "compania": "River AI",
+    "tipo": "Modelo de IA de entrenamiento eficiente (2.66 billones de parámetros)",
+    "precio": "Pago",
+    "descripcion": "Modelo de gran escala que busca entrenar IA de forma más rápida y económica.",
+    "web": "https://river-ai.com/river1",
+    "funciones": [
+      "Entrenamiento sin supervisión",
+      "Optimización de hardware",
+      "Escalado horizontal",
+      "Inferencia de alta velocidad",
+      "Compatibilidad con frameworks populares",
+      "API de entrenamiento"
+    ],
+    "caracteristicas": [
+      "2.66 billones de parámetros",
+      "Entrenamiento eficiente",
+      "Bajo costo energético",
+      "Soporte multi‑tarea",
+      "Actualizaciones continuas",
+      "Comunidad abierta"
+    ],
+    "etica": "Promueve la sostenibilidad en el entrenamiento y protege la privacidad de los datos de entrenamiento.",
+    "id": "river-1-8434bf",
+    "gratis": false,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Omi",
+    "compania": "Omi Team",
+    "tipo": "Plataforma de IA‑teammates con computación propia",
+    "precio": "Freemium",
+    "descripcion": "Servicio que proporciona agentes de IA con recursos computacionales dedicados para colaborar en tareas.",
+    "web": "https://omi.ai",
+    "funciones": [
+      "Provisión de compute dedicada",
+      "Co‑piloto de IA",
+      "Gestión de tareas",
+      "Integración con APIs",
+      "Seguimiento de métricas",
+      "Soporte multi‑usuario"
+    ],
+    "caracteristicas": [
+      "Compute aislado",
+      "IA personalizable",
+      "Escalado automático",
+      "Seguridad de datos",
+      "Interfaz conversacional",
+      "Compatibilidad con Docker"
+    ],
+    "etica": "Protege la privacidad de los datos de los usuarios y reduce sesgos mediante entornos controlados.",
+    "id": "omi-3afecd",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Qwen4",
+    "compania": "Alibaba Cloud",
+    "tipo": "Adaptador de harness (LoRA) para agentes de IA",
+    "precio": "Freemium",
+    "descripcion": "Adapter que permite una única adaptación LoRA para codificación agente en diferentes niveles de razonamiento.",
+    "web": "https://qwen4.ai",
+    "funciones": [
+      "Adaptación LoRA única",
+      "Compatibilidad con múltiples modelos",
+      "Optimización de inferencia",
+      "Soporte para agentic coding",
+      "Actualizaciones automáticas",
+      "Integración con pipelines"
+    ],
+    "caracteristicas": [
+      "Soporte multi‑razón",
+      "Baja sobrecarga",
+      "Compatibilidad con Qwen series",
+      "Documentación extensa",
+      "Compatibilidad con HuggingFace",
+      "Reducción de costos de entrenamiento"
+    ],
+    "etica": "Facilita el uso responsable de modelos y mitiga sesgos mediante una única capa de adaptación.",
+    "id": "qwen4-b925fc",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false
+  },
+  {
+    "nombre": "Spotyum",
+    "descripcion": "Identifica alimentos en videos y sugiere recetas o opciones de pedido.",
+    "precio": "Freemium",
+    "funciones": [
+      "Reconocimiento de alimentos en tiempo real",
+      "Sugerencia de recetas basadas en ingredientes",
+      "Integración con servicios de entrega",
+      "Búsqueda visual por frames",
+      "Generación de listas de compra"
+    ],
+    "caracteristicas": [
+      "Procesamiento frame a frame",
+      "Base de datos multilingüe",
+      "Interfaz intuitiva",
+      "Modo offline básico",
+      "Personalización de preferencias"
+    ],
+    "etica": "Se procesan los videos localmente para proteger la privacidad del usuario; se entrena el modelo con diversidad cultural para evitar sesgos en la identificación de platos.",
+    "web": "https://www.producthunt.com/products/spotyum",
+    "tipo": "Reconocimiento visual de alimentos",
+    "compania": "VisionFoods AI",
+    "id": "spotyum-b14e2d",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Permite 3 identificaciones de alimentos por semana con acceso a recetas básicas.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "Autumn",
+    "descripcion": "Permite controlar Windows mediante comandos de voz, como alternativa open-source.",
+    "precio": "Gratuito",
+    "funciones": [
+      "Reconocimiento de voz en tiempo real",
+      "Ejecución de comandos del sistema",
+      "Navegación por menús vocales",
+      "Personalización de atajos",
+      "Modo sin manos"
+    ],
+    "caracteristicas": [
+      "Motor de voz ligero",
+      "Procesamiento local para privacidad",
+      "Compatibilidad con múltiples idiomas",
+      "Integración con PowerShell",
+      "Interfaz de configuración gráfica"
+    ],
+    "etica": "Al procesar comandos de voz localmente, se garantiza la privacidad del usuario; el código open-source permite auditoría independiente.",
+    "web": "https://www.producthunt.com/products/autumn-5",
+    "tipo": "Control por voz",
+    "compania": "Autumn Labs",
+    "id": "autumn-1e3576",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": true,
+    "limite_gratis": "Versión completa gratuita sin límites de uso, pero sin soporte técnico prioritario.",
+    "intentos_auto": 1,
+    "intentos_web": 1
+  },
+  {
+    "nombre": "StarVessel",
+    "descripcion": "Agente de programación que muestra los componentes y prompts detrás de cada solicitud a modelos de IA.",
+    "precio": "Freemium",
+    "funciones": [
+      "Desglose de prompts utilizados",
+      "Visualización de fuentes de datos",
+      "Registro de decisiones del modelo",
+      "Sugerencias de depuración",
+      "Control de versiones de prompts"
+    ],
+    "caracteristicas": [
+      "Transparencia total del pipeline",
+      "Integración con entornos de desarrollo",
+      "Compatibilidad con múltiples LLM",
+      "Interfaz de auditoría",
+      "Exportación de reportes"
+    ],
+    "etica": "Al revelar exactamente qué impulsa cada decisión, facilita la detección de sesgos y mejora la confianza en outputs generados por IA.",
+    "web": "https://www.producthunt.com/products/starvessel",
+    "tipo": "Agentes IA",
+    "compania": "StarVessel AI",
+    "id": "starvessel-16174d",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
+    "auto_detectado": true,
+    "pendiente_revision": false,
+    "limite_gratis": "Permite 10 solicitudes transparentes por día en el plan gratuito.",
+    "intentos_web": 1
+  },
+  {
+    "nombre": "DoTell",
+    "descripcion": "DoTell es una herramienta de IA que ofrece un lienzo infinito donde puedes mapear y organizar tus ideas de forma intuitiva.",
+    "tipo": "Asistente de ideas",
+    "precio": "Freemium",
+    "funciones": [
+      "Crear mapas mentales interactivos",
+      "Sugerir conexiones entre conceptos",
+      "Organizar ideas en bloques temáticos",
+      "Exportar ideas a PDF o Markdown"
+    ],
+    "caracteristicas": [
+      "Interfaz sin límites de pantalla",
+      "Capacidad de escalar ideas ilimitadamente",
+      "Integración con aplicaciones de notas",
+      "Opciones de personalización de colores y temas"
+    ],
+    "etica": "Proteger la privacidad de tus ideas y evitar sesgos mediante datos de entrenamiento diversos; no almacena información sensible sin consentimiento.",
+    "limite_gratis": "El plan GRATUITO permite crear hasta 5 ideas al día; los planes pagos eliminan este límite.",
+    "web": "https://www.producthunt.com/products/dotell",
+    "compania": "Desconocida",
+    "id": "dotell-e9dc78",
+    "gratis": true,
+    "pago": true,
+    "fecha_agregado": "2027-01-02",
     "auto_detectado": true,
     "pendiente_revision": false,
     "intentos_web": 1

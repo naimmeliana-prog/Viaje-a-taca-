@@ -1,6 +1,20 @@
 {
-  "actualizado": "2027-01-01T03:28:30Z",
+  "actualizado": "2027-01-02T03:07:26Z",
   "novedades": [
+    {
+      "titulo": "Anthropic admite que envió durante más de dos años títulos de chats de Claude a Sift, su proveedor antifraude",
+      "resumen": "Anthropic reconoce que envió sin querer títulos de chats de Claude a la firma antifraude Sift entre junio de 2024 y diciembre de 2026.La noticia Anthropic admite que envió durante más de dos años títulos de chats de Clau",
+      "enlace": "https://wwwhatsnew.com/2027/01/02/anthropic-admite-envio-titulos-chats-claude-sift-proveedor-antifraude/",
+      "medio": "WWWhat's new",
+      "fecha": "2027-01-02T03:00:00Z"
+    },
+    {
+      "titulo": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+      "resumen": "La inteligencia artificial es la gran tecnología de los últimos años sin lugar a dudas y, según a quién le preguntes, también el mayor peligro. Dicho esto, grandes personajes de la tecnología como Bill Gates ya han adela",
+      "enlace": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "medio": "Xataka",
+      "fecha": "2027-01-01T11:00:48Z"
+    },
     {
       "titulo": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
       "resumen": "Un banquero norteamericano y apasionado por las matemáticas lleva desde hace más de tres décadas esperando que alguien logre demostrar el denominado problema de Beal. Y quien pueda conseguirlo puede ganarse un premio de ",
@@ -93,34 +107,6 @@
       "fecha": "2026-12-30T09:00:00Z"
     },
     {
-      "titulo": "Google confirma que un atacante copió código de dos modelos de Gemini 4 en un entorno de pruebas",
-      "resumen": "Google admite que un intruso copió código de Gemini 4 Hydrogen y Carbon el 24 y 25 de diciembre. No dice cuánto ni si incluye los pesos de los modelos.La noticia Google confirma que un atacante copió código de dos modelo",
-      "enlace": "https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-30T03:00:00Z"
-    },
-    {
-      "titulo": "La política de privacidad de PlayStation permite entrenar IA con datos personales sin una opción específica para negarse",
-      "resumen": "La política de PlayStation, en vigor desde el 29 de septiembre, permite entrenar IA con datos personales. No hay un ajuste específico para negarse.La noticia La política de privacidad de PlayStation permite entrenar IA c",
-      "enlace": "https://wwwhatsnew.com/2026/12/30/playstation-politica-privacidad-datos-personales-entrenar-ia-sin-opcion-rechazo/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-29T23:00:00Z"
-    },
-    {
-      "titulo": "China empieza a tramitar una ley general de inteligencia artificial de 6 capítulos y 81 artículos",
-      "resumen": "El borrador de la ley de IA de China llega al Parlamento con 6 capítulos y 81 artículos. El resumen oficial no aclara qué sistemas serán «IA clave».La noticia China empieza a tramitar una ley general de inteligencia arti",
-      "enlace": "https://wwwhatsnew.com/2026/12/29/china-empieza-tramitar-ley-general-inteligencia-artificial-6-capitulos-81-articulos/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-29T19:00:00Z"
-    },
-    {
-      "titulo": "Google añade salvaguardas a Gemini para impedir que se use contra la criptografía de uso generalizado",
-      "resumen": "Google empieza a desplegar en Gemini Carbon y Neon salvaguardas contra su uso para romper criptografía de uso generalizado y admite posibles rechazos.La noticia Google añade salvaguardas a Gemini para impedir que se use ",
-      "enlace": "https://wwwhatsnew.com/2026/12/29/google-gemini-salvaguardas-criptoanalisis-carbon-neon-criptografia/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-29T17:00:00Z"
-    },
-    {
       "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
       "resumen": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión se produjo el 24 y el ",
       "enlace": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
@@ -133,13 +119,6 @@
       "enlace": "https://www.applesfera.com/app-store/chatgpt-vuelve-a-adelantar-a-apple-esta-vez-le-ha-dado-donde-duele-apps-iphone",
       "medio": "Applesfera",
       "fecha": "2026-12-29T16:00:51Z"
-    },
-    {
-      "titulo": "Hackers con herramientas de IA atacan los pagos que conectan a empresas chinas con sus bancos, según Caixin",
-      "resumen": "Caixin atribuye a hackers con IA ataques a pagos entre empresas y bancos chinos. Una firma perdió millones de yuanes; no se sabe con qué herramientas.La noticia Hackers con herramientas de IA atacan los pagos que conecta",
-      "enlace": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
-      "medio": "WWWhat's new",
-      "fecha": "2026-12-29T15:00:00Z"
     },
     {
       "titulo": "Facebook me devolvió a mis amigos del instituto y acabé intentando usarla lo menos posible. Con Claude me está pasando lo mismo",
@@ -161,13 +140,6 @@
       "enlace": "https://blogthinkbig.com/inteligencia-artificial-empresas-tecnologicas",
       "medio": "Think Big",
       "fecha": "2026-12-29T10:00:00Z"
-    },
-    {
-      "titulo": "Mientras miles de personas le hacían preguntas a Claude, Claude se las hacía a sus ordenadores. Ya sabemos para qué",
-      "resumen": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como tiene acceso a todo el ",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-      "medio": "Xataka",
-      "fecha": "2026-12-29T09:30:00Z"
     },
     {
       "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
@@ -210,15 +182,50 @@
       "enlace": "https://www.computing.es/erp/julian-soler-aplica-inteligencia-artificial-para-optimizar-sus-formulaciones-y-mejorar-la-eficiencia-de-la-produccion/",
       "medio": "Computing.es",
       "fecha": "2026-12-23T08:38:00Z"
+    },
+    {
+      "titulo": "Jokin Ariceta (Entelgy): «El verdadero potencial de la IA exige pasar de reducir costes a reinventar los procesos de negocio»",
+      "resumen": "Jokin Ariceta, Global Managing Director de Entelgy, advierte de que las organizaciones deben superar la fase de pruebas piloto de IA orientadas únicamente a la eficiencia y la reducción de costes para abordar una transfo",
+      "enlace": "https://www.computing.es/inteligencia-artificial/jokin-ariceta-entelgy-el-verdadero-potencial-de-la-ia-exige-pasar-de-reducir-costes-a-reinventar-los-procesos-de-negocio/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-22T15:49:44Z"
+    },
+    {
+      "titulo": "Cuando el dinero aprende a decidir: cómo dejar que la IA compre por nosotros sin perder el control",
+      "resumen": "Del recibo de la luz al asistente que compra a las tres de la madrugada L'articolo Cuando el dinero aprende a decidir: cómo dejar que la IA compre por nosotros sin perder el control proviene da Computing.",
+      "enlace": "https://www.computing.es/inteligencia-artificial/cuando-el-dinero-aprende-a-decidir-como-dejar-que-la-ia-compre-por-nosotros-sin-perder-el-control/",
+      "medio": "Computing.es",
+      "fecha": "2026-12-22T14:29:32Z"
+    },
+    {
+      "titulo": "Términos de IA que seguro has escuchado pero aún no sabes qué son",
+      "resumen": "La inteligencia artificial ha pasado de los laboratorios a cualquier sobremesa, pero su vocabulario sigue sonando a jerga reservada para ingenieros. Entre titulares de lanzamientos, debates sobre consumo eléctrico y conv",
+      "enlace": "https://blogthinkbig.com/terminos-de-ia-que-significan",
+      "medio": "Think Big",
+      "fecha": "2026-12-22T11:53:21Z"
+    },
+    {
+      "titulo": "Estar bien informado en la era de los algoritmos: la lección de Blas Moreno",
+      "resumen": "Nunca habíamos tenido tanta información a un clic y, sin embargo, cada vez cuesta más saber qué es cierto. El nuevo protagonista de Mejor Conectados Blas Moreno, codirector y editor jefe de El Orden Mundial, [&#8230;] Es",
+      "enlace": "https://blogthinkbig.com/estar-bien-informado-en-la-era-de-los-algoritmos-la-leccion-de-blas-moreno",
+      "medio": "Think Big",
+      "fecha": "2026-12-22T11:00:00Z"
     }
   ],
   "etica": [
     {
-      "titulo": "La política de privacidad de PlayStation permite entrenar IA con datos personales sin una opción específica para negarse",
-      "resumen": "La política de PlayStation, en vigor desde el 29 de septiembre, permite entrenar IA con datos personales. No hay un ajuste específico para negarse.La noticia La política de privacidad de PlayStation permite entrenar IA c",
-      "enlace": "https://wwwhatsnew.com/2026/12/30/playstation-politica-privacidad-datos-personales-entrenar-ia-sin-opcion-rechazo/",
+      "titulo": "Anthropic admite que envió durante más de dos años títulos de chats de Claude a Sift, su proveedor antifraude",
+      "resumen": "Anthropic reconoce que envió sin querer títulos de chats de Claude a la firma antifraude Sift entre junio de 2024 y diciembre de 2026.La noticia Anthropic admite que envió durante más de dos años títulos de chats de Clau",
+      "enlace": "https://wwwhatsnew.com/2027/01/02/anthropic-admite-envio-titulos-chats-claude-sift-proveedor-antifraude/",
       "medio": "WWWhat's new",
-      "fecha": "2026-12-29T23:00:00Z"
+      "fecha": "2027-01-02T03:00:00Z"
+    },
+    {
+      "titulo": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+      "resumen": "La inteligencia artificial es la gran tecnología de los últimos años sin lugar a dudas y, según a quién le preguntes, también el mayor peligro. Dicho esto, grandes personajes de la tecnología como Bill Gates ya han adela",
+      "enlace": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "medio": "Xataka",
+      "fecha": "2027-01-01T11:00:48Z"
     },
     {
       "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto",
@@ -345,13 +352,6 @@
       "enlace": "https://wwwhatsnew.com/2023/11/01/google-y-amazon-apuestan-fuerte-en-la-carrera-de-la-inteligencia-artificial-con-inversiones-multimillonarias-en-anthropic/",
       "medio": "WWWhat's new",
       "fecha": "2023-11-01T17:00:23Z"
-    },
-    {
-      "titulo": "Inteligencia Artificial en el periodismo: oportunidades y desafíos",
-      "resumen": "La Inteligencia Artificial (IA) está dejando su huella en numerosos sectores, y el periodismo es una de las que más siente su efecto. Este artículo explora cómo la IA está reconfigurando el paisaje mediático, desde las r",
-      "enlace": "https://wwwhatsnew.com/2023/10/30/inteligencia-artificial-en-el-periodismo-oportunidades-y-desafios/",
-      "medio": "WWWhat's new",
-      "fecha": "2023-10-30T14:00:47Z"
     }
   ]
 }
